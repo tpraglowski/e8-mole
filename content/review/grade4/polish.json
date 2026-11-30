@@ -295,7 +295,8 @@
           "answer": true
         }
       ],
-      "explanation": "Mikołajek to mały chłopiec, który sam opowiada o szkole, kolegach i domu – jest narratorem. Alcest, jego kolega, prawie zawsze coś je."
+      "explanation": "Mikołajek to mały chłopiec, który sam opowiada o szkole, kolegach i domu – jest narratorem. Alcest, jego kolega, prawie zawsze coś je.",
+      "lektura": "René Goscinny, Jean-Jacques Sempé, „Mikołajek”"
     },
     {
       "id": "r4-pol-015",
@@ -454,7 +455,8 @@
         "Alojzy Bąbel"
       ],
       "answer": 0,
-      "explanation": "Historię opowiada uczeń Akademii, Adaś Niezgódka. Ambroży Kleks to dyrektor Akademii, a Mateusz – jego mówiący szpak."
+      "explanation": "Historię opowiada uczeń Akademii, Adaś Niezgódka. Ambroży Kleks to dyrektor Akademii, a Mateusz – jego mówiący szpak.",
+      "lektura": "Jan Brzechwa, „Akademia pana Kleksa”"
     },
     {
       "id": "r4-pol-024",
@@ -478,7 +480,8 @@
           "answer": false
         }
       ],
-      "explanation": "„Akademię pana Kleksa” napisał Jan Brzechwa. Uczniami byli chłopcy o imionach na A (np. Adaś, Anatol). Mateusz to szpak, nie pies."
+      "explanation": "„Akademię pana Kleksa” napisał Jan Brzechwa. Uczniami byli chłopcy o imionach na A (np. Adaś, Anatol). Mateusz to szpak, nie pies.",
+      "lektura": "Jan Brzechwa, „Akademia pana Kleksa”"
     },
     {
       "id": "r4-pol-025",

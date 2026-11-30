@@ -1155,5 +1155,26 @@
         }
       ]
     }
-  ]
+  ],
+  "lektury": {
+    "zemsta-plot": "Aleksander Fredro, „Zemsta”",
+    "zemsta-characters": "Aleksander Fredro, „Zemsta”"
+  },
+  "refresher": {
+    "title": "fabułę i bohaterów „Zemsty” oraz pojęcia o dramacie",
+    "pages": [
+      {
+        "title": "O czym jest komedia?",
+        "text": "Akcja toczy się w zamku podzielonym na dwie części. W jednej mieszka Cześnik Raptusiewicz, w drugiej – Rejent Milczek. Sąsiedzi od dawna się nie znoszą, a powodem kłótni jest mur graniczny, który Cześnik chce naprawić.\n\nKomedia kończy się zgodą sąsiadów i ślubem Klary z Wacławem."
+      },
+      {
+        "title": "Bohaterowie",
+        "text": "• Cześnik – porywczy i szczery, powtarza „mocium panie”.\n• Rejent – pozornie pokorny, a naprawdę przebiegły; powtarza „niech się dzieje wola nieba”.\n• Papkin – tchórzliwy samochwała, posłaniec Cześnika.\n• Klara (synowica Cześnika) i Wacław (syn Rejenta) kochają się mimo sporu rodzin.\n• Podstolina – wdowa, z którą chce się ożenić Cześnik."
+      },
+      {
+        "title": "Dramat i komizm",
+        "text": "• „Zemsta” to dramat, a dokładniej komedia.\n• Tekst główny to wypowiedzi postaci (dialogi, monologi), tekst poboczny to didaskalia.\n• Dramat dzieli się na akty i sceny.\n• Komizm sytuacyjny – śmieszne sytuacje; słowny – śmieszne wypowiedzi; postaci – śmieszne cechy (np. Papkin)."
+      }
+    ]
+  }
 }

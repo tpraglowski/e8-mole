@@ -1372,5 +1372,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "sposoby mówienia o przyszłości i zaproszenia",
+    "pages": [
+      {
+        "title": "Trzy sposoby na przyszłość",
+        "text": "• be going to – plany i przewidywania na podstawie tego, co widać: I’m going to visit Gran. Look at the clouds – it’s going to rain.\n• will – szybkie decyzje, obietnice, przypuszczenia: I’ll help you! I think it will be sunny.\n• Present Continuous – ustalone plany z datą: I’m meeting Tom on Friday."
+      },
+      {
+        "title": "Zaproszenia",
+        "text": "• Zapraszanie: Would you like to…? Do you want to…? Shall we…?\n• Zgoda: I’d love to! Sounds great!\n• Odmowa: Sorry, I can’t. I’m busy on Saturday."
+      }
+    ]
+  }
 }

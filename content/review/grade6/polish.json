@@ -606,5 +606,11 @@
       "answer": 0,
       "explanation": "Podróż i niebezpieczeństwa są typowe także dla powieści przygodowej (np. „W pustyni i w puszczy”). Fantasy wyróżnia wymyślony świat z magią, smokami, elfami itp."
     }
-  ]
+  ],
+  "lektury": {
+    "g6-pol-hobbit": "J.R.R. Tolkien, „Hobbit, czyli tam i z powrotem”",
+    "g6-pol-w-pustyni": "Henryk Sienkiewicz, „W pustyni i w puszczy”",
+    "g6-pol-felix": "Rafał Kosik, „Felix, Net i Nika oraz Gang Niewidzialnych Ludzi”",
+    "g6-pol-krasicki": "Ignacy Krasicki, „Bajki” (wybór)"
+  }
 }

@@ -1061,5 +1061,26 @@
         }
       ]
     }
-  ]
+  ],
+  "lektury": {
+    "narnia-plot": "C.S. Lewis, „Opowieści z Narnii. Lew, czarownica i stara szafa”",
+    "narnia-characters": "C.S. Lewis, „Opowieści z Narnii. Lew, czarownica i stara szafa”"
+  },
+  "refresher": {
+    "title": "fabułę i bohaterów lektury „Lew, czarownica i stara szafa”",
+    "pages": [
+      {
+        "title": "O czym jest ta książka?",
+        "text": "W czasie II wojny światowej czworo rodzeństwa – Piotr, Zuzanna, Edmund i Łucja Pevensie – zostaje wysłanych z Londynu do domu profesora Kirke’a na wsi.\n\nNajmłodsza Łucja odkrywa, że stara szafa w pustym pokoju prowadzi do Narnii – krainy, w której Biała Czarownica sprawiła, że zawsze jest zima, a nigdy nie ma Bożego Narodzenia."
+      },
+      {
+        "title": "Najważniejsze wydarzenia",
+        "text": "• Łucja poznaje fauna, pana Tumnusa.\n• Edmund, skuszony rachatłukum i obietnicą władzy, zdradza rodzeństwo Czarownicy.\n• Państwo Bobrowie prowadzą dzieci do lwa Aslana – prawdziwego króla Narnii.\n• Aslan oddaje życie za Edmunda na Kamiennym Stole, ale wraca do życia dzięki głębszej magii.\n• Armia Czarownicy zostaje pokonana, a dzieci zostają królami i królowymi w Ker-Paravelu.\n• Po latach, goniąc Białego Jelenia, wracają przez szafę – znów jako dzieci."
+      },
+      {
+        "title": "Bohaterowie i pojęcia",
+        "text": "• Piotr Wspaniały, Zuzanna Łagodna, Edmund Sprawiedliwy, Łucja Mężna.\n• Edmund to bohater dynamiczny – ze zdrajcy staje się odważnym królem.\n• Gatunek: powieść fantasy. Narracja trzecioosobowa; narrator czasem zwraca się do czytelnika.\n• Motywy: walka dobra ze złem, przemiana, poświęcenie."
+      }
+    ]
+  }
 }

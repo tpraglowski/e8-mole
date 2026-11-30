@@ -1071,5 +1071,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "wyrażenia algebraiczne i rozwiązywanie równań",
+    "pages": [
+      {
+        "title": "Wyrażenia algebraiczne",
+        "text": "• Liczba o 5 większa od x: x + 5; liczba 3 razy większa od x: 3x\n• Wartość wyrażenia: wstaw liczbę za literę: 2x + 5 dla x = 3 to 11\n• Wyrazy podobne mają tę samą część literową: 3x + 2x = 5x\n• Nawias: 4(2x − 3) = 8x − 12; minus przed nawiasem zmienia znaki: −(a − 5) = −a + 5"
+      },
+      {
+        "title": "Równania",
+        "text": "• Rozwiązanie równania to liczba, która spełnia równość.\n• Wykonuj te same działania po obu stronach: 2x + 6 = 14 → 2x = 8 → x = 4\n• Sprawdź: 2 · 4 + 6 = 14 – zgadza się.\n• Zadanie tekstowe: oznacz niewiadomą (x), ułóż równanie, rozwiąż je i napisz odpowiedź."
+      }
+    ]
+  }
 }

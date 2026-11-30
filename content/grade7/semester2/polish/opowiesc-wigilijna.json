@@ -1114,5 +1114,28 @@
         }
       ]
     }
-  ]
+  ],
+  "lektury": {
+    "wig-plot": "Charles Dickens, „Opowieść wigilijna”",
+    "wig-spirits": "Charles Dickens, „Opowieść wigilijna”",
+    "wig-characters": "Charles Dickens, „Opowieść wigilijna”",
+    "wig-change": "Charles Dickens, „Opowieść wigilijna”"
+  },
+  "refresher": {
+    "title": "fabułę „Opowieści wigilijnej” i przemianę Scrooge’a",
+    "pages": [
+      {
+        "title": "O czym jest ta książka?",
+        "text": "Ebenezer Scrooge to bogaty, samotny i skąpy londyński kupiec. W Wigilię nie chce dać nic na ubogich, a swojego pisarza Boba Cratchita traktuje surowo.\n\nTej nocy odwiedza go duch zmarłego wspólnika, Jakuba Marleya, i zapowiada wizyty trzech duchów."
+      },
+      {
+        "title": "Trzy duchy",
+        "text": "• Duch Wigilijnej Przeszłości pokazuje dzieciństwo i młodość Scrooge’a – samotność, wesołe święta u pana Fezziwiga, utraconą miłość.\n• Duch Wigilijnej Teraźniejszości pokazuje święta u ubogich Cratchitów (i chorego małego Tima) oraz u siostrzeńca Freda.\n• Duch Wigilijnej Przyszłości pokazuje samotną śmierć Scrooge’a, którą nikt się nie przejmuje."
+      },
+      {
+        "title": "Przemiana",
+        "text": "Rano Scrooge budzi się odmieniony: posyła Cratchitom wielkiego indyka, daje pieniądze na ubogich, idzie na świąteczny obiad do Freda i podnosi pensję Bobowi.\n\nTo przemiana wewnętrzna – Scrooge jest bohaterem dynamicznym. Przesłanie: nigdy nie jest za późno, by stać się lepszym człowiekiem."
+      }
+    ]
+  }
 }

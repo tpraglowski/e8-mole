@@ -1321,5 +1321,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "czas Past Simple i słownictwo o podróżach",
+    "pages": [
+      {
+        "title": "Past Simple",
+        "text": "Mówimy o zakończonych wydarzeniach z przeszłości: yesterday, last week, two days ago, in 2020.\n• Czasowniki regularne: + -ed: visit → visited, stop → stopped, study → studied\n• Nieregularne trzeba znać na pamięć: go → went, see → saw, have → had, buy → bought, fly → flew"
+      },
+      {
+        "title": "Pytania, przeczenia, słówka",
+        "text": "• Did you go…? – Yes, I did. / No, I didn’t.\n• Przeczenie: didn’t + forma podstawowa: I didn’t see it (nie: didn’t saw).\n• Podróże: luggage (bagaż), passport, boarding pass (karta pokładowa), departure (odlot), arrival (przylot), book a room (zarezerwować pokój)."
+      }
+    ]
+  }
 }

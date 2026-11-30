@@ -1291,5 +1291,28 @@
         }
       ]
     }
-  ]
+  ],
+  "lektury": {
+    "kam-plot": "Aleksander Kamiński, „Kamienie na szaniec”",
+    "kam-characters": "Aleksander Kamiński, „Kamienie na szaniec”",
+    "kam-context": "Aleksander Kamiński, „Kamienie na szaniec”",
+    "kam-values": "Aleksander Kamiński, „Kamienie na szaniec”"
+  },
+  "refresher": {
+    "title": "fabułę i bohaterów „Kamieni na szaniec” oraz budowę rozprawki",
+    "pages": [
+      {
+        "title": "O czym jest ta książka?",
+        "text": "Książka opowiada o prawdziwych harcerzach z Szarych Szeregów w okupowanej Warszawie: Janku Bytnarze „Rudym”, Aleksym Dawidowskim „Alku” i Tadeuszu Zawadzkim „Zośce”. Przyjaźnią się od czasów szkolnych i harcerstwa.\n\nGatunek: literatura faktu (gawęda). Książka powstała w czasie wojny i ukazała się w 1943 roku."
+      },
+      {
+        "title": "Najważniejsze wydarzenia",
+        "text": "• Mały sabotaż: napisy na murach, zrywanie niemieckich flag i tablic (Alek zdejmuje tablicę z pomnika Kopernika).\n• Akcje dywersyjne, m.in. pod Wawrem.\n• Rudy zostaje aresztowany i torturowany przez Gestapo – nikogo nie wydaje.\n• Akcja pod Arsenałem: przyjaciele odbijają Rudego. Rudy umiera z powodu tortur, a Alek – z ran odniesionych w akcji.\n• Zośka ginie później w akcji pod Sieczychami."
+      },
+      {
+        "title": "Wartości i rozprawka",
+        "text": "• Wartości: przyjaźń, braterstwo, odwaga, poświęcenie, patriotyzm.\n• Rozprawka: wstęp z tezą → argumenty (każdy w osobnym akapicie) z przykładami, np. z lektury → zakończenie potwierdzające tezę.\n• Charakterystyka: przedstawienie postaci → cechy z przykładami → ocena."
+      }
+    ]
+  }
 }

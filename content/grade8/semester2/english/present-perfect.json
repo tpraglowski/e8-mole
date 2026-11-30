@@ -1645,5 +1645,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "czas Present Perfect i różnicę z Past Simple",
+    "pages": [
+      {
+        "title": "Present Perfect",
+        "text": "have / has + III forma czasownika (visited, seen, been).\nMówimy o doświadczeniach i o skutkach widocznych teraz: I have been to London. She has lost her keys.\n• ever / never: Have you ever…? I’ve never…\n• just, already – w zdaniach twierdzących; yet – w pytaniach i przeczeniach, na końcu zdania."
+      },
+      {
+        "title": "for / since i Past Simple",
+        "text": "• for + okres czasu: for two years\n• since + początek: since 2020, since Monday\n• Present Perfect – bez konkretnego czasu: I’ve seen this film.\n• Past Simple – z konkretnym czasem: I saw it yesterday."
+      }
+    ]
+  }
 }

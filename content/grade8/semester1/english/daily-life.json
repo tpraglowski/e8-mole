@@ -1256,5 +1256,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "czas Present Simple i przysłówki częstotliwości",
+    "pages": [
+      {
+        "title": "Present Simple",
+        "text": "Mówimy o zwyczajach i stałych faktach.\n• I / you / we / they play\n• he / she / it plays\n• -es po -s, -sh, -ch, -x, -o: watches, goes\n• spółgłoska + y → -ies: study → studies\n• have → has"
+      },
+      {
+        "title": "Pytania, przeczenia, jak często?",
+        "text": "• Do you…? Does she…? – Yes, she does. / No, they don’t.\n• Przeczenie: don’t / doesn’t + czasownik bez -s: She doesn’t like milk.\n• always, usually, often, sometimes, rarely, never stoją przed czasownikiem: I often read.\n• Ale po „be”: She is often late."
+      }
+    ]
+  }
 }

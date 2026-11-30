@@ -591,5 +591,11 @@
       "answer": 0,
       "explanation": "Wyraz dźwiękonaśladowczy naśladuje odgłos – „chlup” brzmi jak plusk wody."
     }
-  ]
+  ],
+  "lektury": {
+    "g5-pol-boys": "Ferenc Molnár, „Chłopcy z Placu Broni”",
+    "g5-pol-narnia": "C.S. Lewis, „Opowieści z Narnii. Lew, czarownica i stara szafa”",
+    "g5-pol-myth": "Mity greckie (wybór)",
+    "g5-pol-parable": "Przypowieści biblijne (wybór)"
+  }
 }

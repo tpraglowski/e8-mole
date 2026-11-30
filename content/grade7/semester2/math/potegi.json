@@ -1170,5 +1170,18 @@
         }
       ]
     }
-  ]
+  ],
+  "refresher": {
+    "title": "potęgi, notację wykładniczą i pierwiastki",
+    "pages": [
+      {
+        "title": "Potęgi",
+        "text": "• aⁿ to a pomnożone przez siebie n razy: 2⁵ = 2·2·2·2·2 = 32\n• (−2)³ = −8, ale −3² = −9 (do kwadratu podnosimy tylko 3)\n• Mnożenie potęg o tej samej podstawie: dodajemy wykładniki: 2³ · 2⁴ = 2⁷\n• Dzielenie: odejmujemy wykładniki: 7⁸ : 7⁵ = 7³\n• Potęga potęgi: mnożymy wykładniki: (2³)² = 2⁶"
+      },
+      {
+        "title": "Notacja wykładnicza i pierwiastki",
+        "text": "• 4 500 000 = 4,5 · 10⁶ (pierwsza liczba od 1 do 10)\n• √49 = 7, bo 7² = 49\n• ∛27 = 3, bo 3³ = 27\n• √2 · √8 = √16 = 4\n• Uwaga: √(9 + 16) = 5, a √9 + √16 = 7 – to nie to samo!"
+      }
+    ]
+  }
 }
