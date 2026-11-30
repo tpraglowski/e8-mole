@@ -1,0 +1,610 @@
+{
+  "id": "review-g6-polish",
+  "grade": 6,
+  "subject": "polish",
+  "title": "Powtórka z klasy 6 – język polski",
+  "topics": {
+    "g6-pol-hobbit": "„Hobbit, czyli tam i z powrotem”",
+    "g6-pol-w-pustyni": "„W pustyni i w puszczy”",
+    "g6-pol-felix": "„Felix, Net i Nika oraz Gang Niewidzialnych Ludzi”",
+    "g6-pol-krasicki": "Bajki Ignacego Krasickiego",
+    "g6-pol-sentence-parts": "Części zdania",
+    "g6-pol-sentences": "Zdanie pojedyncze i złożone",
+    "g6-pol-participles": "Imiesłowy – wstęp",
+    "g6-pol-word-formation": "Słowotwórstwo",
+    "g6-pol-phraseology": "Frazeologia",
+    "g6-pol-forms": "Formy wypowiedzi",
+    "g6-pol-theory": "Teoria literatury"
+  },
+  "questions": [
+    {
+      "id": "r6-pol-001",
+      "type": "single_choice",
+      "topic": "g6-pol-hobbit",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Jak nazywał się smok, który strzegł skarbu w Samotnej Górze w „Hobbicie”?",
+      "options": [
+        "Smaug",
+        "Gollum",
+        "Thorin",
+        "Elrond"
+      ],
+      "answer": 0,
+      "explanation": "Smaug zagarnął skarb krasnoludów i zamieszkał w Samotnej Górze. Gollum to stwór z podziemnego jeziora, a Thorin – przywódca krasnoludów."
+    },
+    {
+      "id": "r6-pol-002",
+      "type": "match_pairs",
+      "topic": "g6-pol-hobbit",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Połącz postać z „Hobbita” z jej opisem.",
+      "pairs": [
+        [
+          "Bilbo Baggins",
+          "hobbit, główny bohater"
+        ],
+        [
+          "Gandalf",
+          "czarodziej"
+        ],
+        [
+          "Thorin",
+          "przywódca krasnoludów"
+        ],
+        [
+          "Gollum",
+          "stwór z podziemnego jeziora"
+        ]
+      ],
+      "explanation": "Gandalf namawia Bilba do udziału w wyprawie krasnoludów pod wodzą Thorina. W podziemiach Bilbo spotyka Golluma."
+    },
+    {
+      "id": "r6-pol-003",
+      "type": "true_false",
+      "topic": "g6-pol-hobbit",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oceń, czy zdania o „Hobbicie” są prawdziwe.",
+      "statements": [
+        {
+          "text": "Autorem powieści jest J.R.R. Tolkien.",
+          "answer": true
+        },
+        {
+          "text": "Bilbo znajduje pierścień, który czyni niewidzialnym.",
+          "answer": true
+        },
+        {
+          "text": "Bilbo wyrusza na wyprawę zupełnie sam.",
+          "answer": false
+        }
+      ],
+      "explanation": "Bilbo wędruje z trzynastoma krasnoludami i (przez część drogi) z Gandalfem. Pierścień znaleziony w podziemiach pozwala mu stawać się niewidzialnym."
+    },
+    {
+      "id": "r6-pol-004",
+      "type": "single_choice",
+      "topic": "g6-pol-w-pustyni",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Jak nazywał się słoń, z którym zaprzyjaźnili się Staś i Nel w powieści „W pustyni i w puszczy”?",
+      "options": [
+        "King",
+        "Saba",
+        "Kali",
+        "Fatma"
+      ],
+      "answer": 0,
+      "explanation": "Słonia Kinga Staś uwolnił z uwięzienia w wąwozie. Saba to pies Nel, Kali – chłopiec z Afryki, a Fatma – kobieta zamieszana w porwanie dzieci."
+    },
+    {
+      "id": "r6-pol-005",
+      "type": "match_pairs",
+      "topic": "g6-pol-w-pustyni",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Połącz bohatera „W pustyni i w puszczy” z jego opisem.",
+      "pairs": [
+        [
+          "Staś Tarkowski",
+          "czternastoletni Polak, główny bohater"
+        ],
+        [
+          "Nel Rawlison",
+          "ośmioletnia Angielka"
+        ],
+        [
+          "Kali",
+          "chłopiec z plemienia Wa-hima"
+        ],
+        [
+          "Mea",
+          "dziewczynka z plemienia Dinka"
+        ]
+      ],
+      "explanation": "Staś opiekuje się młodszą Nel podczas wędrówki przez Afrykę. Kali i Mea dołączają do nich po uwolnieniu z niewoli."
+    },
+    {
+      "id": "r6-pol-006",
+      "type": "true_false",
+      "topic": "g6-pol-w-pustyni",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oceń, czy zdania o powieści „W pustyni i w puszczy” są prawdziwe.",
+      "statements": [
+        {
+          "text": "Autorem powieści jest Henryk Sienkiewicz.",
+          "answer": true
+        },
+        {
+          "text": "Akcja toczy się w Afryce.",
+          "answer": true
+        },
+        {
+          "text": "Nel jest starsza od Stasia.",
+          "answer": false
+        }
+      ],
+      "explanation": "Powieść Henryka Sienkiewicza opowiada o wędrówce dzieci przez Egipt, Sudan i dalsze tereny Afryki. Staś ma 14 lat, a Nel – 8."
+    },
+    {
+      "id": "r6-pol-007",
+      "type": "single_choice",
+      "topic": "g6-pol-felix",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Kto jest autorem powieści „Felix, Net i Nika oraz Gang Niewidzialnych Ludzi”?",
+      "options": [
+        "Rafał Kosik",
+        "Henryk Sienkiewicz",
+        "Ignacy Krasicki",
+        "Kornel Makuszyński"
+      ],
+      "answer": 0,
+      "explanation": "Powieść napisał współczesny polski pisarz Rafał Kosik. To pierwsza część cyklu o trojgu przyjaciołach."
+    },
+    {
+      "id": "r6-pol-008",
+      "type": "single_choice",
+      "topic": "g6-pol-krasicki",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Jaki morał płynie z bajki Ignacego Krasickiego „Kruk i lis”?",
+      "options": [
+        "Kto lubi pochlebstwa, łatwo daje się oszukać.",
+        "Praca zawsze popłaca.",
+        "Nie należy chodzić samemu po lesie.",
+        "Silniejszy zawsze przegrywa."
+      ],
+      "answer": 0,
+      "explanation": "Lis chwali kruka, aż ten otwiera dziób, by zaśpiewać, i wypuszcza ser. Bajka ostrzega przed pochlebcami."
+    },
+    {
+      "id": "r6-pol-009",
+      "type": "single_choice",
+      "topic": "g6-pol-krasicki",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Co pokazuje bajka Krasickiego „Jagnię i wilcy”?",
+      "options": [
+        "Kto chce kogoś skrzywdzić, zawsze znajdzie pretekst.",
+        "Dobre argumenty zawsze chronią słabszych.",
+        "Wilki są przyjaciółmi owiec.",
+        "Warto dzielić się jedzeniem."
+      ],
+      "answer": 0,
+      "explanation": "Wilki szukają powodu, by pożreć jagnię, a gdy ono się broni – po prostu je zjadają. Bajka mówi o bezsilności słabszego wobec silniejszego, który szuka pretekstu."
+    },
+    {
+      "id": "r6-pol-010",
+      "type": "flashcard",
+      "topic": "g6-pol-krasicki",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "bajka",
+      "back": "krótki utwór, zwykle wierszowany, w którym zwierzęta mają ludzkie cechy; kończy się pouczeniem – morałem",
+      "explanation": "Zwierzęta w bajkach to typy ludzkie, np. lis – spryt, kruk – próżność. Morał może być podany wprost albo trzeba go odczytać."
+    },
+    {
+      "id": "r6-pol-011",
+      "type": "match_pairs",
+      "topic": "g6-pol-sentence-parts",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Połącz część zdania z pytaniami, na które odpowiada.",
+      "pairs": [
+        [
+          "podmiot",
+          "kto? co?"
+        ],
+        [
+          "orzeczenie",
+          "co robi? co się z nim dzieje?"
+        ],
+        [
+          "przydawka",
+          "jaki? który? czyj?"
+        ],
+        [
+          "okolicznik",
+          "gdzie? kiedy? jak?"
+        ]
+      ],
+      "explanation": "Podmiot nazywa wykonawcę czynności, orzeczenie – czynność lub stan, przydawka określa rzeczownik, a okolicznik – okoliczności czynności (miejsce, czas, sposób)."
+    },
+    {
+      "id": "r6-pol-012",
+      "type": "single_choice",
+      "topic": "g6-pol-sentence-parts",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Który wyraz jest przydawką w zdaniu: „Kupiliśmy nowy rower.”?",
+      "options": [
+        "nowy",
+        "rower",
+        "kupiliśmy",
+        "w tym zdaniu nie ma przydawki"
+      ],
+      "answer": 0,
+      "explanation": "Przydawka określa rzeczownik i odpowiada np. na pytanie jaki? – Jaki rower? Nowy."
+    },
+    {
+      "id": "r6-pol-013",
+      "type": "single_choice",
+      "topic": "g6-pol-sentence-parts",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Co jest dopełnieniem w zdaniu: „Babcia upiekła szarlotkę.”?",
+      "options": [
+        "szarlotkę",
+        "babcia",
+        "upiekła",
+        "w tym zdaniu nie ma dopełnienia"
+      ],
+      "answer": 0,
+      "explanation": "Dopełnienie określa orzeczenie i odpowiada na pytania przypadków zależnych – Co upiekła babcia? Szarlotkę (biernik)."
+    },
+    {
+      "id": "r6-pol-014",
+      "type": "multiple_choice",
+      "topic": "g6-pol-sentence-parts",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Zaznacz wszystkie okoliczniki w zdaniu: „Rano Kuba szybko pobiegł do szkoły.”",
+      "options": [
+        "rano",
+        "szybko",
+        "do szkoły",
+        "Kuba",
+        "pobiegł"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Okoliczniki: rano (kiedy?), szybko (jak?), do szkoły (dokąd?). „Kuba” to podmiot, a „pobiegł” – orzeczenie."
+    },
+    {
+      "id": "r6-pol-015",
+      "type": "true_false",
+      "topic": "g6-pol-sentences",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oceń, czy zdania są prawdziwe.",
+      "statements": [
+        {
+          "text": "Zdanie pojedyncze ma jedno orzeczenie.",
+          "answer": true
+        },
+        {
+          "text": "„Zadzwonił dzwonek i uczniowie wyszli z klasy.” to zdanie złożone.",
+          "answer": true
+        },
+        {
+          "text": "„Wieczorem czytam ciekawą książkę.” to zdanie złożone.",
+          "answer": false
+        }
+      ],
+      "explanation": "Liczbę zdań składowych poznajemy po liczbie orzeczeń: „zadzwonił” i „wyszli” – dwa orzeczenia, więc zdanie złożone. „Czytam” – jedno orzeczenie, więc zdanie pojedyncze."
+    },
+    {
+      "id": "r6-pol-016",
+      "type": "single_choice",
+      "topic": "g6-pol-sentences",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Które z wypowiedzeń jest zdaniem złożonym?",
+      "options": [
+        "Lubię lato, ale wolę wiosnę.",
+        "Wieczorem czytam ciekawą książkę.",
+        "Mój starszy brat gra w piłkę.",
+        "Na łące rosły kolorowe kwiaty."
+      ],
+      "answer": 0,
+      "explanation": "Zdanie złożone ma co najmniej dwa orzeczenia: „lubię” i „wolę”. Pozostałe wypowiedzenia mają po jednym orzeczeniu."
+    },
+    {
+      "id": "r6-pol-017",
+      "type": "single_choice",
+      "topic": "g6-pol-participles",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Który wyraz jest imiesłowem przymiotnikowym?",
+      "options": [
+        "czytający",
+        "czytać",
+        "czytanie",
+        "czytelnik"
+      ],
+      "answer": 0,
+      "explanation": "Imiesłów przymiotnikowy powstaje od czasownika i odmienia się jak przymiotnik (czytający, czytającego…). „Czytać” to bezokolicznik, a „czytanie” i „czytelnik” – rzeczowniki."
+    },
+    {
+      "id": "r6-pol-018",
+      "type": "single_choice",
+      "topic": "g6-pol-participles",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Jaką końcówkę ma imiesłów przysłówkowy współczesny (np. „idąc”, „śpiewając”)?",
+      "options": [
+        "-ąc",
+        "-ący",
+        "-wszy",
+        "-ny"
+      ],
+      "answer": 0,
+      "explanation": "Imiesłów przysłówkowy współczesny kończy się na -ąc i oznacza czynność równoczesną z inną. Na -wszy / -łszy kończy się imiesłów uprzedni."
+    },
+    {
+      "id": "r6-pol-019",
+      "type": "fill_gap",
+      "topic": "g6-pol-word-formation",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Wyraz „domek” pochodzi od wyrazu ___, a jego formantem jest ___.",
+      "answer": [
+        "dom",
+        "-ek"
+      ],
+      "gaps": [
+        [
+          "dom",
+          "domek",
+          "domowy"
+        ],
+        [
+          "-ek",
+          "dom-",
+          "-mek"
+        ]
+      ],
+      "instruction": "Wybierz właściwe odpowiedzi.",
+      "explanation": "„Dom” to wyraz podstawowy, „domek” – wyraz pochodny. Cząstka dodana do podstawy, która tworzy nowy wyraz, to formant: -ek."
+    },
+    {
+      "id": "r6-pol-020",
+      "type": "single_choice",
+      "topic": "g6-pol-word-formation",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Który wyraz jest pochodny od wyrazu „szkoła”?",
+      "options": [
+        "szkolny",
+        "lekcja",
+        "ławka",
+        "kolega"
+      ],
+      "answer": 0,
+      "explanation": "„Szkolny” powstał od wyrazu „szkoła” przez dodanie formantu -ny (w rdzeniu zachodzi wymiana o : ó / ł : l). Pozostałe wyrazy mają inne podstawy."
+    },
+    {
+      "id": "r6-pol-021",
+      "type": "match_pairs",
+      "topic": "g6-pol-phraseology",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Połącz związek frazeologiczny z jego znaczeniem.",
+      "pairs": [
+        [
+          "mieć głowę na karku",
+          "być zaradnym"
+        ],
+        [
+          "bujać w obłokach",
+          "marzyć, nie skupiać się"
+        ],
+        [
+          "trzymać język za zębami",
+          "zachować tajemnicę"
+        ],
+        [
+          "mieć węża w kieszeni",
+          "być skąpym"
+        ]
+      ],
+      "explanation": "Frazeologizmy to utarte połączenia wyrazów o przenośnym znaczeniu – nie rozumiemy ich dosłownie."
+    },
+    {
+      "id": "r6-pol-022",
+      "type": "single_choice",
+      "topic": "g6-pol-forms",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Który zwrot jest odpowiedni na początek listu oficjalnego do dyrektora szkoły?",
+      "options": [
+        "Szanowna Pani Dyrektor,",
+        "Cześć!",
+        "Hej, Pani Dyrektor!",
+        "Kochana Pani Dyrektor,"
+      ],
+      "answer": 0,
+      "explanation": "List oficjalny pisze się stylem urzędowym i grzecznościowym: „Szanowna Pani…”, „Szanowny Panie…”. Zwroty „Cześć!” czy „Kochana” pasują do listu prywatnego."
+    },
+    {
+      "id": "r6-pol-023",
+      "type": "multiple_choice",
+      "topic": "g6-pol-forms",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Co powinna zawierać dedykacja?",
+      "options": [
+        "wskazanie, komu ją dedykujemy",
+        "podpis osoby, która ją pisze",
+        "okazję lub życzenia",
+        "streszczenie książki",
+        "spis treści"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Dedykacja to krótki tekst: dla kogo, z jakiej okazji (często życzenia), od kogo, czasem z datą i miejscem. Streszczenie i spis treści nie są jej częścią."
+    },
+    {
+      "id": "r6-pol-024",
+      "type": "multiple_choice",
+      "topic": "g6-pol-forms",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Zaznacz elementy charakterystyki postaci.",
+      "options": [
+        "przedstawienie postaci",
+        "opis cech charakteru poparty przykładami",
+        "ocena postaci",
+        "streszczenie całej lektury",
+        "zwrot „Szanowni Państwo”"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Charakterystyka: przedstawienie postaci, wygląd, cechy charakteru z przykładami zachowań i ocena. Nie streszczamy całej książki."
+    },
+    {
+      "id": "r6-pol-025",
+      "type": "true_false",
+      "topic": "g6-pol-forms",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Sprawozdanie przedstawia wydarzenie, w którym autor uczestniczył, w kolejności, w jakiej się działo.",
+      "answer": true,
+      "explanation": "Sprawozdanie relacjonuje wydarzenia chronologicznie (np. z wycieczki) i zawiera ocenę lub wrażenia na końcu."
+    },
+    {
+      "id": "r6-pol-026",
+      "type": "single_choice",
+      "topic": "g6-pol-forms",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Które zdanie najlepiej pasuje do opisu przeżyć wewnętrznych?",
+      "options": [
+        "Serce biło mi jak szalone, a w głowie kłębiły się myśli.",
+        "Sala miała dwa okna i zieloną tablicę.",
+        "Wycieczka rozpoczęła się o godzinie ósmej.",
+        "Szanowny Panie Dyrektorze,"
+      ],
+      "answer": 0,
+      "explanation": "Opis przeżyć wewnętrznych pokazuje uczucia, emocje i reakcje ciała. Pozostałe zdania pasują do opisu miejsca, sprawozdania i listu oficjalnego."
+    },
+    {
+      "id": "r6-pol-027",
+      "type": "single_choice",
+      "topic": "g6-pol-theory",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Jak nazywa się bezpośredni zwrot do osoby, przedmiotu lub zjawiska, np. „O, wiosno, przyjdź jak najszybciej!”?",
+      "options": [
+        "apostrofa",
+        "powtórzenie",
+        "porównanie",
+        "epitet"
+      ],
+      "answer": 0,
+      "explanation": "Apostrofa to uroczysty zwrot do kogoś lub czegoś, często z wołaczem i wykrzyknikiem. Powtórzenie to użycie tego samego słowa kilka razy."
+    },
+    {
+      "id": "r6-pol-028",
+      "type": "match_pairs",
+      "topic": "g6-pol-theory",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Połącz rodzaj literacki z jego cechą.",
+      "pairs": [
+        [
+          "epika",
+          "narrator opowiada o wydarzeniach"
+        ],
+        [
+          "liryka",
+          "podmiot liryczny wyraża uczucia"
+        ],
+        [
+          "dramat",
+          "tekst złożony z dialogów, przeznaczony na scenę"
+        ]
+      ],
+      "explanation": "Epika (np. powieść, baśń) ma narratora i fabułę, liryka (wiersz) – podmiot liryczny, a dramat – dialogi i tekst poboczny."
+    },
+    {
+      "id": "r6-pol-029",
+      "type": "flashcard",
+      "topic": "g6-pol-theory",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "podmiot liryczny",
+      "back": "osoba mówiąca w wierszu, która wyraża swoje uczucia i myśli (nie zawsze jest to sam poeta)",
+      "explanation": "Podmiot liryczny to „ja” wiersza. Odpowiada narratorowi w epice."
+    },
+    {
+      "id": "r6-pol-030",
+      "type": "single_choice",
+      "topic": "g6-pol-theory",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Co sprawia, że „Hobbit” jest powieścią fantasy, a nie tylko przygodową?",
+      "options": [
+        "wykreowany świat z istotami i magią, których nie ma w rzeczywistości",
+        "bohater wyrusza w podróż",
+        "w książce są niebezpieczne przygody",
+        "książka ma wiele rozdziałów"
+      ],
+      "answer": 0,
+      "explanation": "Podróż i niebezpieczeństwa są typowe także dla powieści przygodowej (np. „W pustyni i w puszczy”). Fantasy wyróżnia wymyślony świat z magią, smokami, elfami itp."
+    }
+  ]
+}

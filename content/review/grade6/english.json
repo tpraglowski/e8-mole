@@ -1,0 +1,642 @@
+{
+  "id": "review-g6-english",
+  "grade": 6,
+  "subject": "english",
+  "title": "Powtórka z klasy 6 – język angielski",
+  "topics": {
+    "g6-eng-past-simple": "Past Simple",
+    "g6-eng-past-continuous": "Past Continuous",
+    "g6-eng-future": "Przyszłość: be going to i will",
+    "g6-eng-modals": "Must, should, have to",
+    "g6-eng-present-perfect": "Present Perfect – wstęp",
+    "g6-eng-media-tech": "Media i technologia",
+    "g6-eng-ecology": "Ekologia i środowisko",
+    "g6-eng-travel": "Podróże i transport",
+    "g6-eng-culture": "Kultura i rozrywka",
+    "g6-eng-relationships": "Relacje międzyludzkie",
+    "g6-eng-food": "Kuchnia i przepisy"
+  },
+  "questions": [
+    {
+      "id": "r6-eng-001",
+      "type": "fill_gap",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz właściwą formę.",
+      "prompt": "They ___ at the cinema last night.",
+      "answer": [
+        "were"
+      ],
+      "gaps": [
+        [
+          "were",
+          "was"
+        ]
+      ],
+      "explanation": "„They” to liczba mnoga, więc w czasie przeszłym: they were. „Was” łączymy z I, he, she, it."
+    },
+    {
+      "id": "r6-eng-002",
+      "type": "type_answer",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "pl",
+      "prompt": "Wpisz formę Past Simple czasownika „go”.",
+      "answer": [
+        "went"
+      ],
+      "numeric": false,
+      "explanation": "„Go” jest nieregularny: go – went – gone. Tej formy trzeba się nauczyć na pamięć."
+    },
+    {
+      "id": "r6-eng-003",
+      "type": "match_pairs",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "Połącz czasownik z jego formą Past Simple.",
+      "pairs": [
+        [
+          "buy",
+          "bought"
+        ],
+        [
+          "see",
+          "saw"
+        ],
+        [
+          "eat",
+          "ate"
+        ],
+        [
+          "take",
+          "took"
+        ]
+      ],
+      "explanation": "To czasowniki nieregularne – ich formy przeszłe nie kończą się na -ed: buy – bought, see – saw, eat – ate, take – took."
+    },
+    {
+      "id": "r6-eng-004",
+      "type": "single_choice",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "She ___ to the zoo last Sunday.",
+      "options": [
+        "went",
+        "goes",
+        "go",
+        "going"
+      ],
+      "answer": 0,
+      "explanation": "„Last Sunday” wskazuje na przeszłość, więc potrzebny jest Past Simple: went."
+    },
+    {
+      "id": "r6-eng-005",
+      "type": "single_choice",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "We ___ watch TV yesterday.",
+      "options": [
+        "didn't",
+        "don't",
+        "weren't",
+        "wasn't"
+      ],
+      "answer": 0,
+      "explanation": "Przeczenie w Past Simple tworzymy przez didn’t + czasownik w formie podstawowej: we didn’t watch."
+    },
+    {
+      "id": "r6-eng-006",
+      "type": "order_words",
+      "topic": "g6-eng-past-simple",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "lang": "pl",
+      "instruction": "Ułóż pytanie po angielsku.",
+      "prompt": "Czy w zeszły weekend odwiedziliście babcię?",
+      "answer": [
+        "Did",
+        "you",
+        "visit",
+        "your",
+        "grandma",
+        "last",
+        "weekend"
+      ],
+      "explanation": "Pytanie w Past Simple: Did + podmiot + czasownik w formie podstawowej (visit, nie visited)."
+    },
+    {
+      "id": "r6-eng-007",
+      "type": "fill_gap",
+      "topic": "g6-eng-past-continuous",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Uzupełnij lukę czasownikiem z nawiasu w czasie Past Continuous.",
+      "prompt": "At 8 p.m. yesterday I ___ (watch) a film.",
+      "answer": [
+        "was watching"
+      ],
+      "explanation": "Past Continuous opisuje czynność w toku w konkretnym momencie przeszłości: was/were + czasownik z -ing. Z „I” używamy „was”."
+    },
+    {
+      "id": "r6-eng-008",
+      "type": "single_choice",
+      "topic": "g6-eng-past-continuous",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "They ___ football when it started to rain.",
+      "options": [
+        "were playing",
+        "was playing",
+        "are playing",
+        "play"
+      ],
+      "answer": 0,
+      "explanation": "Dłuższa czynność w toku (grali) została przerwana krótszą (zaczęło padać). „They” łączy się z „were”: were playing."
+    },
+    {
+      "id": "r6-eng-009",
+      "type": "fill_gap",
+      "topic": "g6-eng-future",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz właściwą formę.",
+      "prompt": "Look at those black clouds! It ___ rain.",
+      "answer": [
+        "is going to"
+      ],
+      "gaps": [
+        [
+          "is going to",
+          "are going to",
+          "going to"
+        ]
+      ],
+      "explanation": "„Be going to” używamy, gdy coś na pewno się wydarzy, bo widać znaki (czarne chmury). „It” łączy się z „is”."
+    },
+    {
+      "id": "r6-eng-010",
+      "type": "order_words",
+      "topic": "g6-eng-future",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Ułóż zdanie po angielsku.",
+      "prompt": "Zamierzamy zagrać w piłkę nożną.",
+      "answer": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "play",
+        "football"
+      ],
+      "explanation": "Plany i zamiary wyrażamy konstrukcją: podmiot + am/is/are + going to + czasownik."
+    },
+    {
+      "id": "r6-eng-011",
+      "type": "single_choice",
+      "topic": "g6-eng-future",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "I think it ___ be sunny tomorrow.",
+      "options": [
+        "will",
+        "is",
+        "does",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Przewidywania oparte na opinii (I think…) wyrażamy przez „will” + czasownik: it will be."
+    },
+    {
+      "id": "r6-eng-012",
+      "type": "fill_gap",
+      "topic": "g6-eng-future",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz właściwą formę.",
+      "prompt": "The phone is ringing. – Don't worry, I ___ answer it!",
+      "answer": [
+        "will"
+      ],
+      "gaps": [
+        [
+          "will",
+          "am going",
+          "going to"
+        ]
+      ],
+      "explanation": "Decyzję podjętą w chwili mówienia wyrażamy przez „will” (często skrócone: I’ll answer it)."
+    },
+    {
+      "id": "r6-eng-013",
+      "type": "single_choice",
+      "topic": "g6-eng-modals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "You ___ wear a seatbelt in a car. It's the law.",
+      "options": [
+        "must",
+        "mustn't",
+        "should not",
+        "don't have to"
+      ],
+      "answer": 0,
+      "explanation": "Obowiązek wynikający z przepisu wyrażamy przez „must” (lub „have to”). „Mustn’t” oznacza zakaz, a „don’t have to” – brak konieczności."
+    },
+    {
+      "id": "r6-eng-014",
+      "type": "true_false",
+      "topic": "g6-eng-modals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "pl",
+      "prompt": "Zdanie „You mustn’t run here.” znaczy „Nie musisz tu biegać.”",
+      "answer": false,
+      "explanation": "„Mustn’t” to zakaz: „Nie wolno ci tu biegać”. „Nie musisz” to po angielsku „You don’t have to”."
+    },
+    {
+      "id": "r6-eng-015",
+      "type": "fill_gap",
+      "topic": "g6-eng-modals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz właściwą formę.",
+      "prompt": "She ___ get up early on Mondays because school starts at 8.",
+      "answer": [
+        "has to"
+      ],
+      "gaps": [
+        [
+          "has to",
+          "have to",
+          "must to"
+        ]
+      ],
+      "explanation": "Z „she” używamy „has to”. Forma „must to” jest błędna – po „must” nie stawiamy „to”."
+    },
+    {
+      "id": "r6-eng-016",
+      "type": "single_choice",
+      "topic": "g6-eng-modals",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "You look tired. You ___ go to bed early.",
+      "options": [
+        "should",
+        "shouldn't",
+        "mustn't",
+        "don't have to"
+      ],
+      "answer": 0,
+      "explanation": "„Should” służy do udzielania rad: powinieneś / powinnaś wcześniej się położyć."
+    },
+    {
+      "id": "r6-eng-017",
+      "type": "single_choice",
+      "topic": "g6-eng-present-perfect",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "I have never ___ sushi.",
+      "options": [
+        "eaten",
+        "ate",
+        "eat",
+        "eating"
+      ],
+      "answer": 0,
+      "explanation": "Present Perfect: have/has + trzecia forma czasownika (past participle). Eat – ate – eaten."
+    },
+    {
+      "id": "r6-eng-018",
+      "type": "fill_gap",
+      "topic": "g6-eng-present-perfect",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz właściwą formę.",
+      "prompt": "She ___ already finished her homework.",
+      "answer": [
+        "has"
+      ],
+      "gaps": [
+        [
+          "has",
+          "have",
+          "is"
+        ]
+      ],
+      "explanation": "Z „she” w Present Perfect używamy „has”: she has finished. „Already” – już."
+    },
+    {
+      "id": "r6-eng-019",
+      "type": "type_answer",
+      "topic": "g6-eng-present-perfect",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "pl",
+      "prompt": "Wpisz trzecią formę (past participle) czasownika „see”.",
+      "answer": [
+        "seen"
+      ],
+      "numeric": false,
+      "explanation": "See – saw – seen. Trzecią formę stosujemy w Present Perfect: I have seen."
+    },
+    {
+      "id": "r6-eng-020",
+      "type": "match_pairs",
+      "topic": "g6-eng-media-tech",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "Połącz słowo z tłumaczeniem.",
+      "pairs": [
+        [
+          "screen",
+          "ekran"
+        ],
+        [
+          "keyboard",
+          "klawiatura"
+        ],
+        [
+          "download",
+          "pobierać"
+        ],
+        [
+          "password",
+          "hasło"
+        ]
+      ],
+      "explanation": "Słownictwo związane z komputerem i internetem: screen – ekran, keyboard – klawiatura, download – pobierać, password – hasło."
+    },
+    {
+      "id": "r6-eng-021",
+      "type": "single_choice",
+      "topic": "g6-eng-media-tech",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "My battery is low. I need to ___ my phone.",
+      "options": [
+        "charge",
+        "download",
+        "delete",
+        "type"
+      ],
+      "answer": 0,
+      "explanation": "„Charge” to ładować (baterię). Download – pobierać, delete – usuwać, type – pisać na klawiaturze."
+    },
+    {
+      "id": "r6-eng-022",
+      "type": "match_pairs",
+      "topic": "g6-eng-ecology",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz słowo z tłumaczeniem.",
+      "pairs": [
+        [
+          "pollution",
+          "zanieczyszczenie"
+        ],
+        [
+          "rubbish",
+          "śmieci"
+        ],
+        [
+          "environment",
+          "środowisko"
+        ],
+        [
+          "recycle",
+          "przetwarzać ponownie"
+        ]
+      ],
+      "explanation": "Ekologia: pollution – zanieczyszczenie, rubbish – śmieci, environment – środowisko, recycle – poddawać recyklingowi."
+    },
+    {
+      "id": "r6-eng-023",
+      "type": "single_choice",
+      "topic": "g6-eng-ecology",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "Please ___ off the lights when you leave the room. It saves energy.",
+      "options": [
+        "turn",
+        "take",
+        "put",
+        "get"
+      ],
+      "answer": 0,
+      "explanation": "„Turn off” to wyłączać (światło, urządzenie). „Turn on” – włączać."
+    },
+    {
+      "id": "r6-eng-024",
+      "type": "match_pairs",
+      "topic": "g6-eng-travel",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "Połącz słowo z tłumaczeniem.",
+      "pairs": [
+        [
+          "ticket",
+          "bilet"
+        ],
+        [
+          "luggage",
+          "bagaż"
+        ],
+        [
+          "platform",
+          "peron"
+        ],
+        [
+          "delay",
+          "opóźnienie"
+        ]
+      ],
+      "explanation": "Słownictwo podróżnicze: ticket – bilet, luggage – bagaż, platform – peron, delay – opóźnienie."
+    },
+    {
+      "id": "r6-eng-025",
+      "type": "single_choice",
+      "topic": "g6-eng-travel",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "We travelled to Kraków ___ train.",
+      "options": [
+        "by",
+        "with",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Środek transportu podajemy z „by”: by train, by bus, by plane. Wyjątek: on foot – pieszo."
+    },
+    {
+      "id": "r6-eng-026",
+      "type": "flashcard",
+      "topic": "g6-eng-culture",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "exhibition",
+      "back": "wystawa",
+      "explanation": "Exhibition to wystawa, np. w muzeum lub galerii: an art exhibition."
+    },
+    {
+      "id": "r6-eng-027",
+      "type": "single_choice",
+      "topic": "g6-eng-culture",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "A person who acts in films is an ___.",
+      "options": [
+        "actor",
+        "author",
+        "audience",
+        "artist"
+      ],
+      "answer": 0,
+      "explanation": "Actor – aktor. Author to autor książki, audience – publiczność, artist – artysta (np. malarz)."
+    },
+    {
+      "id": "r6-eng-028",
+      "type": "match_pairs",
+      "topic": "g6-eng-relationships",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz wyrażenie z tłumaczeniem.",
+      "pairs": [
+        [
+          "get on well with",
+          "dobrze się dogadywać z"
+        ],
+        [
+          "fall out with",
+          "pokłócić się z"
+        ],
+        [
+          "make friends",
+          "zaprzyjaźniać się"
+        ],
+        [
+          "trust",
+          "ufać"
+        ]
+      ],
+      "explanation": "Wyrażenia o relacjach: get on well with – dogadywać się, fall out with – pokłócić się, make friends – zawierać przyjaźnie, trust – ufać."
+    },
+    {
+      "id": "r6-eng-029",
+      "type": "single_choice",
+      "topic": "g6-eng-food",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do luki.",
+      "prompt": "First, ___ the onion into small pieces.",
+      "options": [
+        "chop",
+        "boil",
+        "bake",
+        "pour"
+      ],
+      "answer": 0,
+      "explanation": "„Chop” to siekać, kroić na kawałki. Boil – gotować, bake – piec, pour – nalewać."
+    },
+    {
+      "id": "r6-eng-030",
+      "type": "match_pairs",
+      "topic": "g6-eng-food",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz czasownik z tłumaczeniem.",
+      "pairs": [
+        [
+          "boil",
+          "gotować (we wrzątku)"
+        ],
+        [
+          "bake",
+          "piec"
+        ],
+        [
+          "fry",
+          "smażyć"
+        ],
+        [
+          "mix",
+          "mieszać"
+        ]
+      ],
+      "explanation": "Czasowniki z przepisów: boil – gotować, bake – piec (w piekarniku), fry – smażyć, mix – mieszać."
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "id": "review-g6-math",
+  "grade": 6,
+  "subject": "math",
+  "title": "Powtórka z klasy 6 – matematyka",
+  "topics": {
+    "g6-math-operations": "Liczby ujemne i działania łączne",
+    "g6-math-fractions-decimals": "Ułamki zwykłe i dziesiętne",
+    "g6-math-percent": "Procenty i diagramy procentowe",
+    "g6-math-algebra": "Wyrażenia algebraiczne",
+    "g6-math-equations": "Równania i zadania tekstowe",
+    "g6-math-circle": "Koło i okrąg",
+    "g6-math-pyramids": "Ostrosłupy",
+    "g6-math-prisms": "Graniastosłupy – pole i objętość",
+    "g6-math-statistics": "Średnia i odczytywanie wykresów"
+  },
+  "questions": [
+    {
+      "id": "r6-mat-001",
+      "type": "single_choice",
+      "topic": "g6-math-operations",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Ile wynosi (−7) + 4?",
+      "options": [
+        "−3",
+        "3",
+        "−11",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "Liczby mają różne znaki, więc odejmujemy: 7 − 4 = 3 i bierzemy znak liczby o większej wartości bezwzględnej (−7). Wynik: −3."
+    },
+    {
+      "id": "r6-mat-002",
+      "type": "type_answer",
+      "topic": "g6-math-operations",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: −5 − 8",
+      "answer": [
+        "-13"
+      ],
+      "numeric": true,
+      "explanation": "Od −5 idziemy na osi liczbowej jeszcze 8 w lewo: −5 − 8 = −13.",
+      "hint": "Odejmowanie przesuwa w lewo na osi liczbowej."
+    },
+    {
+      "id": "r6-mat-003",
+      "type": "single_choice",
+      "topic": "g6-math-operations",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Ile wynosi (−6) · (−4)?",
+      "options": [
+        "24",
+        "−24",
+        "10",
+        "−10"
+      ],
+      "answer": 0,
+      "explanation": "Iloczyn dwóch liczb ujemnych jest dodatni: 6 · 4 = 24."
+    },
+    {
+      "id": "r6-mat-004",
+      "type": "type_answer",
+      "topic": "g6-math-operations",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 12 − (−5)",
+      "answer": [
+        "17"
+      ],
+      "numeric": true,
+      "explanation": "Odjęcie liczby ujemnej to dodanie liczby przeciwnej: 12 − (−5) = 12 + 5 = 17."
+    },
+    {
+      "id": "r6-mat-005",
+      "type": "type_answer",
+      "topic": "g6-math-operations",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: (−2) · 3 + 10",
+      "answer": [
+        "4"
+      ],
+      "numeric": true,
+      "explanation": "Najpierw mnożenie: (−2) · 3 = −6. Potem dodawanie: −6 + 10 = 4.",
+      "hint": "Mnożenie wykonujemy przed dodawaniem."
+    },
+    {
+      "id": "r6-mat-006",
+      "type": "type_answer",
+      "topic": "g6-math-operations",
+      "difficulty": 3,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 0,5 · (−8) + 1/2",
+      "answer": [
+        "-3,5"
+      ],
+      "numeric": true,
+      "explanation": "Najpierw mnożenie: 0,5 · (−8) = −4. Potem −4 + 1/2 = −4 + 0,5 = −3,5."
+    },
+    {
+      "id": "r6-mat-007",
+      "type": "type_answer",
+      "topic": "g6-math-fractions-decimals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 1/2 + 1/3 · 3/4",
+      "answer": [
+        "3/4"
+      ],
+      "numeric": true,
+      "explanation": "Najpierw mnożenie: 1/3 · 3/4 = 3/12 = 1/4. Potem dodawanie: 1/2 + 1/4 = 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "r6-mat-008",
+      "type": "type_answer",
+      "topic": "g6-math-fractions-decimals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 3/4 : 3/8",
+      "answer": [
+        "2"
+      ],
+      "numeric": true,
+      "explanation": "Dzielenie zamieniamy na mnożenie przez odwrotność: 3/4 · 8/3 = 24/12 = 2.",
+      "hint": "Pomnóż przez odwrotność dzielnika."
+    },
+    {
+      "id": "r6-mat-009",
+      "type": "type_answer",
+      "topic": "g6-math-fractions-decimals",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 0,6 · 0,3",
+      "answer": [
+        "0,18"
+      ],
+      "numeric": true,
+      "explanation": "6 · 3 = 18. Czynniki mają razem dwie cyfry po przecinku, więc wynik też: 0,18."
+    },
+    {
+      "id": "r6-mat-010",
+      "type": "type_answer",
+      "topic": "g6-math-fractions-decimals",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz: 4,8 : 0,4",
+      "answer": [
+        "12"
+      ],
+      "numeric": true,
+      "explanation": "Przesuwamy przecinek w obu liczbach o jedno miejsce w prawo: 48 : 4 = 12."
+    },
+    {
+      "id": "r6-mat-011",
+      "type": "type_answer",
+      "topic": "g6-math-percent",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz 20% liczby 150.",
+      "answer": [
+        "30"
+      ],
+      "numeric": true,
+      "explanation": "20% = 20/100 = 1/5, a 150 : 5 = 30. Można też: 0,2 · 150 = 30."
+    },
+    {
+      "id": "r6-mat-012",
+      "type": "type_answer",
+      "topic": "g6-math-percent",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Kurtka kosztowała 200 zł. Jej cenę podniesiono o 10%. Ile kosztuje teraz?",
+      "answer": [
+        "220"
+      ],
+      "numeric": true,
+      "unit": "zł",
+      "explanation": "10% z 200 zł to 20 zł. Po podwyżce: 200 + 20 = 220 zł."
+    },
+    {
+      "id": "r6-mat-013",
+      "type": "single_choice",
+      "topic": "g6-math-percent",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Gra kosztowała 80 zł. Po obniżce o 25% kosztuje:",
+      "options": [
+        "60 zł",
+        "55 zł",
+        "20 zł",
+        "100 zł"
+      ],
+      "answer": 0,
+      "explanation": "25% to 1/4, a 1/4 z 80 zł = 20 zł. Po obniżce: 80 − 20 = 60 zł. 20 zł to sama obniżka, a 100 zł to cena po podwyżce."
+    },
+    {
+      "id": "r6-mat-014",
+      "type": "type_answer",
+      "topic": "g6-math-percent",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Diagram kołowy pokazuje ulubione sporty 30 uczniów: piłka nożna 50%, koszykówka 30%, siatkówka 20%. Ilu uczniów wybrało koszykówkę?",
+      "answer": [
+        "9"
+      ],
+      "numeric": true,
+      "explanation": "30% z 30 uczniów: 0,3 · 30 = 9."
+    },
+    {
+      "id": "r6-mat-015",
+      "type": "single_choice",
+      "topic": "g6-math-algebra",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Jak zapisać liczbę o 3 większą od podwojonej liczby x?",
+      "options": [
+        "2x + 3",
+        "2(x + 3)",
+        "3x + 2",
+        "2x − 3"
+      ],
+      "answer": 0,
+      "explanation": "Podwojona liczba x to 2x, a o 3 większa – dodajemy 3: 2x + 3. Zapis 2(x + 3) oznacza podwojenie sumy x + 3."
+    },
+    {
+      "id": "r6-mat-016",
+      "type": "single_choice",
+      "topic": "g6-math-algebra",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Uprość wyrażenie: 2x + 5x − 3x",
+      "options": [
+        "4x",
+        "10x",
+        "4x²",
+        "7x − 3"
+      ],
+      "answer": 0,
+      "explanation": "To wyrazy podobne, więc dodajemy i odejmujemy współczynniki: 2 + 5 − 3 = 4, czyli 4x."
+    },
+    {
+      "id": "r6-mat-017",
+      "type": "single_choice",
+      "topic": "g6-math-algebra",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Uprość wyrażenie: 3(a + 2) − a",
+      "options": [
+        "2a + 6",
+        "2a + 2",
+        "3a + 6",
+        "4a + 6"
+      ],
+      "answer": 0,
+      "explanation": "Mnożymy nawias: 3a + 6. Potem odejmujemy a: 3a − a + 6 = 2a + 6."
+    },
+    {
+      "id": "r6-mat-018",
+      "type": "type_answer",
+      "topic": "g6-math-equations",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Rozwiąż równanie: x + 5 = 12",
+      "answer": [
+        "7"
+      ],
+      "numeric": true,
+      "explanation": "Odejmujemy 5 od obu stron: x = 12 − 5 = 7."
+    },
+    {
+      "id": "r6-mat-019",
+      "type": "type_answer",
+      "topic": "g6-math-equations",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Rozwiąż równanie: 2x + 1 = 11",
+      "answer": [
+        "5"
+      ],
+      "numeric": true,
+      "explanation": "Odejmujemy 1: 2x = 10, potem dzielimy przez 2: x = 5. Sprawdzenie: 2 · 5 + 1 = 11."
+    },
+    {
+      "id": "r6-mat-020",
+      "type": "word_problem",
+      "topic": "g6-math-equations",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Kasia i Tomek mają razem 36 naklejek. Tomek ma 2 razy więcej naklejek niż Kasia.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ile naklejek ma Kasia?",
+          "answer": "12",
+          "numeric": true,
+          "unit": "naklejek"
+        },
+        {
+          "label": "b",
+          "prompt": "Ile naklejek ma Tomek?",
+          "answer": "24",
+          "numeric": true,
+          "unit": "naklejek"
+        }
+      ],
+      "steps": [
+        "Kasia ma x naklejek, Tomek 2x.",
+        "Równanie: x + 2x = 36, czyli 3x = 36.",
+        "x = 12 – tyle ma Kasia.",
+        "Tomek: 2 · 12 = 24. Sprawdzenie: 12 + 24 = 36."
+      ],
+      "explanation": "Oznacz mniejszą ilość przez x, zapisz drugą za pomocą x i ułóż równanie z sumy."
+    },
+    {
+      "id": "r6-mat-021",
+      "type": "type_answer",
+      "topic": "g6-math-circle",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Oblicz długość okręgu o promieniu 5 cm. Przyjmij π ≈ 3,14.",
+      "answer": [
+        "31,4"
+      ],
+      "numeric": true,
+      "unit": "cm",
+      "explanation": "L = 2πr = 2 · 3,14 · 5 = 31,4 cm."
+    },
+    {
+      "id": "r6-mat-022",
+      "type": "type_answer",
+      "topic": "g6-math-circle",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Oblicz pole koła o promieniu 3 cm. Podaj wynik z π (np. 4π).",
+      "answer": [
+        "9π",
+        "9 π",
+        "9pi",
+        "9 pi"
+      ],
+      "numeric": false,
+      "unit": "cm²",
+      "explanation": "P = πr² = π · 3 · 3 = 9π cm²."
+    },
+    {
+      "id": "r6-mat-023",
+      "type": "single_choice",
+      "topic": "g6-math-circle",
+      "difficulty": 3,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Średnica koła ma 10 cm. Jakie jest pole tego koła?",
+      "options": [
+        "25π cm²",
+        "100π cm²",
+        "10π cm²",
+        "20π cm²"
+      ],
+      "answer": 0,
+      "explanation": "Promień to połowa średnicy: r = 5 cm. P = πr² = 25π cm². 100π to błąd – wstawienie średnicy zamiast promienia."
+    },
+    {
+      "id": "r6-mat-024",
+      "type": "true_false",
+      "topic": "g6-math-pyramids",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Oceń, czy zdania o ostrosłupach są prawdziwe.",
+      "statements": [
+        {
+          "text": "Ostrosłup czworokątny ma 5 ścian.",
+          "answer": true
+        },
+        {
+          "text": "Ostrosłup trójkątny ma 4 wierzchołki.",
+          "answer": true
+        },
+        {
+          "text": "Ściany boczne ostrosłupa są prostokątami.",
+          "answer": false
+        }
+      ],
+      "explanation": "Ostrosłup ma jedną podstawę, a ściany boczne to trójkąty schodzące się w wierzchołku. Czworokątny: 4 ściany boczne + podstawa = 5. Trójkątny: 3 wierzchołki podstawy + 1 = 4."
+    },
+    {
+      "id": "r6-mat-025",
+      "type": "single_choice",
+      "topic": "g6-math-pyramids",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Ile krawędzi ma ostrosłup sześciokątny?",
+      "options": [
+        "12",
+        "18",
+        "7",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "6 krawędzi podstawy + 6 krawędzi bocznych = 12. (18 krawędzi ma graniastosłup sześciokątny.)"
+    },
+    {
+      "id": "r6-mat-026",
+      "type": "type_answer",
+      "topic": "g6-math-prisms",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Krawędź sześcianu ma 3 cm. Oblicz objętość tego sześcianu.",
+      "answer": [
+        "27"
+      ],
+      "numeric": true,
+      "unit": "cm³",
+      "explanation": "V = a · a · a = 3 · 3 · 3 = 27 cm³."
+    },
+    {
+      "id": "r6-mat-027",
+      "type": "word_problem",
+      "topic": "g6-math-prisms",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Pudełko ma kształt prostopadłościanu o wymiarach 5 cm × 4 cm × 2 cm.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Oblicz objętość pudełka.",
+          "answer": "40",
+          "numeric": true,
+          "unit": "cm³"
+        },
+        {
+          "label": "b",
+          "prompt": "Oblicz pole powierzchni całkowitej pudełka.",
+          "answer": "76",
+          "numeric": true,
+          "unit": "cm²"
+        }
+      ],
+      "steps": [
+        "V = 5 · 4 · 2 = 40 cm³.",
+        "Ściany: 5 · 4 = 20, 5 · 2 = 10, 4 · 2 = 8 (każda para występuje dwa razy).",
+        "P = 2 · (20 + 10 + 8) = 2 · 38 = 76 cm²."
+      ],
+      "explanation": "Objętość to iloczyn trzech wymiarów. Pole powierzchni to suma pól sześciu ścian – parami jednakowych."
+    },
+    {
+      "id": "r6-mat-028",
+      "type": "type_answer",
+      "topic": "g6-math-prisms",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 2,
+      "prompt": "Podstawa graniastosłupa trójkątnego ma pole 6 cm², a wysokość graniastosłupa wynosi 10 cm. Oblicz objętość.",
+      "answer": [
+        "60"
+      ],
+      "numeric": true,
+      "unit": "cm³",
+      "explanation": "Objętość graniastosłupa: V = pole podstawy · wysokość = 6 · 10 = 60 cm³."
+    },
+    {
+      "id": "r6-mat-029",
+      "type": "type_answer",
+      "topic": "g6-math-statistics",
+      "difficulty": 1,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Oblicz średnią arytmetyczną liczb: 4, 6, 8, 10.",
+      "answer": [
+        "7"
+      ],
+      "numeric": true,
+      "explanation": "Dodajemy liczby i dzielimy przez ich liczbę: (4 + 6 + 8 + 10) : 4 = 28 : 4 = 7."
+    },
+    {
+      "id": "r6-mat-030",
+      "type": "type_answer",
+      "topic": "g6-math-statistics",
+      "difficulty": 2,
+      "grade": 6,
+      "semester": 1,
+      "prompt": "Wykres pokazuje temperaturę w południe: poniedziałek 2°C, wtorek −1°C, środa 4°C, czwartek 3°C. O ile stopni w środę było cieplej niż we wtorek?",
+      "answer": [
+        "5"
+      ],
+      "numeric": true,
+      "unit": "°C",
+      "explanation": "Różnica: 4 − (−1) = 4 + 1 = 5°C."
+    }
+  ]
+}

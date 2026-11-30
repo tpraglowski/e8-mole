@@ -1,0 +1,598 @@
+{
+  "id": "review-g4-polish",
+  "grade": 4,
+  "subject": "polish",
+  "title": "Powtórka z klasy 4 – język polski",
+  "topics": {
+    "g4-pol-parts": "Odmienne części mowy",
+    "g4-pol-spelling": "Ortografia: ó/u, rz/ż, ch/h",
+    "g4-pol-punct": "Interpunkcja – podstawy",
+    "g4-pol-forms": "Formy wypowiedzi",
+    "g4-pol-tales": "Baśnie i legendy polskie",
+    "g4-pol-books": "Lektury klasy 4",
+    "g4-pol-world": "Świat przedstawiony i narrator",
+    "g4-pol-figures": "Epitet i porównanie",
+    "g4-pol-poetry": "Rym i zwrotka"
+  },
+  "questions": [
+    {
+      "id": "r4-pol-001",
+      "type": "single_choice",
+      "topic": "g4-pol-parts",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Który wyraz jest czasownikiem?",
+      "options": [
+        "biegnie",
+        "szybki",
+        "dom",
+        "wczoraj"
+      ],
+      "answer": 0,
+      "explanation": "Czasownik odpowiada na pytania: co robi? co się z nim dzieje? „Biegnie” mówi, co ktoś robi. „Szybki” to przymiotnik, „dom” – rzeczownik, „wczoraj” – przysłówek."
+    },
+    {
+      "id": "r4-pol-002",
+      "type": "multiple_choice",
+      "topic": "g4-pol-parts",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Zaznacz wszystkie rzeczowniki.",
+      "options": [
+        "kot",
+        "radość",
+        "zielony",
+        "książka",
+        "pisać"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Rzeczowniki odpowiadają na pytania: kto? co? Nazywają też uczucia i zjawiska, których nie da się dotknąć – dlatego „radość” to rzeczownik. „Zielony” to przymiotnik, „pisać” – czasownik."
+    },
+    {
+      "id": "r4-pol-003",
+      "type": "single_choice",
+      "topic": "g4-pol-parts",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Jaki rodzaj ma rzeczownik „okno”?",
+      "options": [
+        "nijaki",
+        "męski",
+        "żeński"
+      ],
+      "answer": 0,
+      "explanation": "Sprawdzamy, dodając zaimek: „to okno” – rodzaj nijaki. Dla porównania: „ten stół” (męski), „ta lampa” (żeński)."
+    },
+    {
+      "id": "r4-pol-004",
+      "type": "match_pairs",
+      "topic": "g4-pol-parts",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Połącz część mowy z pytaniami, na które odpowiada.",
+      "pairs": [
+        [
+          "rzeczownik",
+          "kto? co?"
+        ],
+        [
+          "czasownik",
+          "co robi? co się z nim dzieje?"
+        ],
+        [
+          "przymiotnik",
+          "jaki? jaka? jakie?"
+        ],
+        [
+          "liczebnik",
+          "ile? który z kolei?"
+        ]
+      ],
+      "explanation": "Pytania pomagają rozpoznać część mowy: rzeczownik nazywa, czasownik mówi o czynności lub stanie, przymiotnik opisuje cechy, a liczebnik określa liczbę lub kolejność."
+    },
+    {
+      "id": "r4-pol-005",
+      "type": "type_answer",
+      "topic": "g4-pol-parts",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Podaj liczbę mnogą rzeczownika „dziecko”.",
+      "answer": [
+        "dzieci"
+      ],
+      "numeric": false,
+      "explanation": "Jedno dziecko – wiele dzieci. Ten rzeczownik w liczbie mnogiej zmienia się nieregularnie."
+    },
+    {
+      "id": "r4-pol-006",
+      "type": "single_choice",
+      "topic": "g4-pol-parts",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Który wyraz w zdaniu „Mały pies szczeka głośno.” jest przymiotnikiem?",
+      "options": [
+        "mały",
+        "pies",
+        "szczeka",
+        "głośno"
+      ],
+      "answer": 0,
+      "explanation": "„Mały” odpowiada na pytanie: jaki pies? – to przymiotnik. „Głośno” odpowiada na pytanie: jak szczeka? – to przysłówek."
+    },
+    {
+      "id": "r4-pol-007",
+      "type": "type_answer",
+      "topic": "g4-pol-parts",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Podaj bezokolicznik czasownika „pisze”.",
+      "answer": [
+        "pisać"
+      ],
+      "numeric": false,
+      "explanation": "Bezokolicznik to podstawowa forma czasownika, zwykle zakończona na -ć (pisać, czytać) albo -c (piec, móc)."
+    },
+    {
+      "id": "r4-pol-008",
+      "type": "true_false",
+      "topic": "g4-pol-parts",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oceń, czy zdania są prawdziwe.",
+      "statements": [
+        {
+          "text": "Wyraz „szybko” jest przymiotnikiem.",
+          "answer": false
+        },
+        {
+          "text": "Wyraz „zielony” odpowiada na pytanie „jaki?”.",
+          "answer": true
+        },
+        {
+          "text": "Wyraz „czytamy” jest czasownikiem.",
+          "answer": true
+        }
+      ],
+      "explanation": "„Szybko” odpowiada na pytanie „jak?” – to przysłówek, nie przymiotnik. „Zielony” (jaki?) to przymiotnik, a „czytamy” (co robimy?) – czasownik."
+    },
+    {
+      "id": "r4-pol-009",
+      "type": "single_choice",
+      "topic": "g4-pol-punct",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Które zdanie zapisano poprawnie?",
+      "options": [
+        "Myślę, że jutro będzie padać.",
+        "Myślę że, jutro będzie padać.",
+        "Myślę że jutro będzie padać.",
+        "Myślę, że jutro, będzie padać."
+      ],
+      "answer": 0,
+      "explanation": "Przecinek stawiamy przed spójnikiem „że”, bo oddziela on dwie części zdania: „Myślę” i „że jutro będzie padać”."
+    },
+    {
+      "id": "r4-pol-010",
+      "type": "single_choice",
+      "topic": "g4-pol-punct",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Jakim znakiem zakończysz zdanie: „Jak masz na imię___”",
+      "options": [
+        "?",
+        ".",
+        "!",
+        ","
+      ],
+      "answer": 0,
+      "explanation": "To zdanie pytające, więc kończymy je znakiem zapytania. Kropkę stawiamy na końcu zdania oznajmującego, a wykrzyknik – gdy wyrażamy silne uczucia lub rozkaz."
+    },
+    {
+      "id": "r4-pol-011",
+      "type": "fill_gap",
+      "topic": "g4-pol-spelling",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Na g___rze stała k___ra.",
+      "answer": [
+        "ó",
+        "u"
+      ],
+      "gaps": [
+        [
+          "ó",
+          "u"
+        ],
+        [
+          "ó",
+          "u"
+        ]
+      ],
+      "explanation": "„Górze” piszemy przez „ó”, a „kura” przez „u” – oba to wyrazy do zapamiętania (nie da się ich sprawdzić wymianą). Pomaga pamiętać rodzinę wyrazów: góra, górka, górski; kura, kurczak."
+    },
+    {
+      "id": "r4-pol-012",
+      "type": "fill_gap",
+      "topic": "g4-pol-spelling",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Nad ___eką skakała ___aba.",
+      "answer": [
+        "rz",
+        "ż"
+      ],
+      "gaps": [
+        [
+          "rz",
+          "ż"
+        ],
+        [
+          "rz",
+          "ż"
+        ]
+      ],
+      "explanation": "„Rzeka” piszemy przez „rz” (rzeczka), a „żaba” przez „ż” – oba to wyrazy do zapamiętania, warto je ćwiczyć w słowniczku ortograficznym."
+    },
+    {
+      "id": "r4-pol-013",
+      "type": "fill_gap",
+      "topic": "g4-pol-spelling",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Do ___erbaty wpadła mu___a.",
+      "answer": [
+        "h",
+        "ch"
+      ],
+      "gaps": [
+        [
+          "h",
+          "ch"
+        ],
+        [
+          "h",
+          "ch"
+        ]
+      ],
+      "explanation": "„Herbata” piszemy przez „h”, a „mucha” przez „ch”. „Ch” wymienia się czasem na „sz” (mucha – muszka), co pomaga zapamiętać pisownię."
+    },
+    {
+      "id": "r4-pol-014",
+      "type": "true_false",
+      "topic": "g4-pol-books",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Oceń zdania o opowiadaniach o Mikołajku.",
+      "statements": [
+        {
+          "text": "O swoich przygodach opowiada sam Mikołajek.",
+          "answer": true
+        },
+        {
+          "text": "Mikołajek jest dorosłym nauczycielem.",
+          "answer": false
+        },
+        {
+          "text": "Alcest to kolega Mikołajka, który ciągle coś je.",
+          "answer": true
+        }
+      ],
+      "explanation": "Mikołajek to mały chłopiec, który sam opowiada o szkole, kolegach i domu – jest narratorem. Alcest, jego kolega, prawie zawsze coś je."
+    },
+    {
+      "id": "r4-pol-015",
+      "type": "single_choice",
+      "topic": "g4-pol-figures",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Który wyraz jest epitetem w zdaniu: „Nad cichym jeziorem wstało słońce.”?",
+      "options": [
+        "cichym",
+        "jeziorem",
+        "wstało",
+        "słońce"
+      ],
+      "answer": 0,
+      "explanation": "Epitet to wyraz (najczęściej przymiotnik), który określa cechę rzeczownika. „Cichym” mówi, jakie jest jezioro."
+    },
+    {
+      "id": "r4-pol-016",
+      "type": "single_choice",
+      "topic": "g4-pol-figures",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Które wyrażenie jest porównaniem?",
+      "options": [
+        "szybki jak wiatr",
+        "szybki wiatr",
+        "wiatr wieje",
+        "bardzo szybki"
+      ],
+      "answer": 0,
+      "explanation": "Porównanie zestawia dwie rzeczy za pomocą wyrazów „jak”, „niczym”, „jakby”, „niby”. „Szybki wiatr” to tylko epitet."
+    },
+    {
+      "id": "r4-pol-017",
+      "type": "single_choice",
+      "topic": "g4-pol-forms",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Która informacja musi się znaleźć w zaproszeniu?",
+      "options": [
+        "miejsce i termin wydarzenia",
+        "opis pogody",
+        "przepis na tort",
+        "historia rodziny zapraszającego"
+      ],
+      "answer": 0,
+      "explanation": "Zaproszenie musi zawierać: kto zaprasza, kogo, na jakie wydarzenie, gdzie i kiedy się ono odbędzie. Bez miejsca i terminu gość nie wiedziałby, dokąd i kiedy przyjść."
+    },
+    {
+      "id": "r4-pol-018",
+      "type": "single_choice",
+      "topic": "g4-pol-forms",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Co przedstawiamy w opisie postaci?",
+      "options": [
+        "wygląd, cechy charakteru i zachowanie",
+        "miejsce i termin spotkania",
+        "kolejne wydarzenia od początku do końca",
+        "życzenia z okazji świąt"
+      ],
+      "answer": 0,
+      "explanation": "Opis postaci mówi, jak ktoś wygląda, jaki ma charakter i jak się zachowuje. Kolejne wydarzenia to opowiadanie, a miejsce i termin podajemy w zaproszeniu."
+    },
+    {
+      "id": "r4-pol-019",
+      "type": "order_words",
+      "topic": "g4-pol-forms",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "instruction": "Ułóż elementy listu w poprawnej kolejności.",
+      "prompt": "Od czego zaczynamy, a na czym kończymy list?",
+      "answer": [
+        "miejscowość i data",
+        "zwrot do adresata",
+        "treść",
+        "pozdrowienia",
+        "podpis"
+      ],
+      "explanation": "List zaczynamy od miejscowości i daty (w prawym górnym rogu), potem zwrot do adresata, treść, pozdrowienia, a na końcu podpis."
+    },
+    {
+      "id": "r4-pol-020",
+      "type": "single_choice",
+      "topic": "g4-pol-tales",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Czym legenda różni się od baśni?",
+      "options": [
+        "Legenda jest związana z konkretnym miejscem lub postacią i często wyjaśnia ich pochodzenie.",
+        "W legendzie nigdy nie ma elementów fantastycznych.",
+        "Legenda zawsze ma szczęśliwe zakończenie, a baśń nie.",
+        "Legenda jest zawsze napisana wierszem."
+      ],
+      "answer": 0,
+      "explanation": "Legenda nawiązuje do prawdziwych miejsc (np. Kraków, Gniezno) lub postaci i często wyjaśnia, skąd się coś wzięło. Baśń dzieje się „dawno, dawno temu, za górami”, bez konkretnego miejsca. Obie mogą mieć elementy fantastyczne."
+    },
+    {
+      "id": "r4-pol-021",
+      "type": "multiple_choice",
+      "topic": "g4-pol-tales",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Zaznacz cechy typowe dla baśni.",
+      "options": [
+        "magiczne przedmioty i istoty",
+        "walka dobra ze złem",
+        "dobro zostaje nagrodzone, a zło ukarane",
+        "dokładna data i miejsce akcji",
+        "bohaterowie to postacie historyczne"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "W baśni pojawiają się czary, walka dobra ze złem i sprawiedliwe zakończenie. Czas i miejsce są nieokreślone („dawno temu, za siedmioma górami”), a bohaterowie są zmyśleni."
+    },
+    {
+      "id": "r4-pol-022",
+      "type": "single_choice",
+      "topic": "g4-pol-tales",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Z którym miastem związana jest legenda o smoku wawelskim?",
+      "options": [
+        "Kraków",
+        "Gniezno",
+        "Warszawa",
+        "Poznań"
+      ],
+      "answer": 0,
+      "explanation": "Wawel to wzgórze w Krakowie. Według legendy smok mieszkał w jamie pod Wawelem i został pokonany podstępem – zjadł owcę wypchaną siarką."
+    },
+    {
+      "id": "r4-pol-023",
+      "type": "single_choice",
+      "topic": "g4-pol-books",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Kto jest narratorem i głównym bohaterem „Akademii pana Kleksa”?",
+      "options": [
+        "Adaś Niezgódka",
+        "Ambroży Kleks",
+        "szpak Mateusz",
+        "Alojzy Bąbel"
+      ],
+      "answer": 0,
+      "explanation": "Historię opowiada uczeń Akademii, Adaś Niezgódka. Ambroży Kleks to dyrektor Akademii, a Mateusz – jego mówiący szpak."
+    },
+    {
+      "id": "r4-pol-024",
+      "type": "true_false",
+      "topic": "g4-pol-books",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oceń zdania o „Akademii pana Kleksa”.",
+      "statements": [
+        {
+          "text": "Autorem książki jest Jan Brzechwa.",
+          "answer": true
+        },
+        {
+          "text": "Do Akademii przyjmowano tylko chłopców o imionach na literę A.",
+          "answer": true
+        },
+        {
+          "text": "Mateusz to pies pana Kleksa.",
+          "answer": false
+        }
+      ],
+      "explanation": "„Akademię pana Kleksa” napisał Jan Brzechwa. Uczniami byli chłopcy o imionach na A (np. Adaś, Anatol). Mateusz to szpak, nie pies."
+    },
+    {
+      "id": "r4-pol-025",
+      "type": "match_pairs",
+      "topic": "g4-pol-books",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Połącz lekturę z jej autorem.",
+      "pairs": [
+        [
+          "„Akademia pana Kleksa”",
+          "Jan Brzechwa"
+        ],
+        [
+          "„Mikołajek”",
+          "René Goscinny"
+        ],
+        [
+          "„Kajko i Kokosz”",
+          "Janusz Christa"
+        ]
+      ],
+      "explanation": "Jan Brzechwa to polski poeta, René Goscinny – pisarz francuski, a Janusz Christa – polski autor komiksów, twórca przygód Kajka i Kokosza."
+    },
+    {
+      "id": "r4-pol-026",
+      "type": "single_choice",
+      "topic": "g4-pol-world",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Kim jest narrator?",
+      "options": [
+        "osobą, która opowiada o wydarzeniach w utworze",
+        "zawsze autorem książki",
+        "zawsze czytelnikiem utworu",
+        "ilustratorem książki"
+      ],
+      "answer": 0,
+      "explanation": "Narrator to ten, kto opowiada historię w utworze. Nie jest tym samym co autor – np. w „Akademii pana Kleksa” narratorem jest Adaś, a autorem Jan Brzechwa."
+    },
+    {
+      "id": "r4-pol-027",
+      "type": "match_pairs",
+      "topic": "g4-pol-world",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Połącz element świata przedstawionego z pytaniem, na które odpowiada.",
+      "pairs": [
+        [
+          "czas akcji",
+          "kiedy dzieją się wydarzenia?"
+        ],
+        [
+          "miejsce akcji",
+          "gdzie dzieją się wydarzenia?"
+        ],
+        [
+          "bohaterowie",
+          "kto bierze udział w wydarzeniach?"
+        ],
+        [
+          "wydarzenia",
+          "co się dzieje?"
+        ]
+      ],
+      "explanation": "Świat przedstawiony to wszystko, co pokazano w utworze: czas i miejsce akcji, bohaterowie oraz wydarzenia."
+    },
+    {
+      "id": "r4-pol-028",
+      "type": "flashcard",
+      "topic": "g4-pol-poetry",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "zwrotka (strofa)",
+      "back": "Grupa wersów w wierszu, oddzielona od innych pustą linijką.",
+      "explanation": "Wiersz składa się z wersów (linijek), a wersy łączą się w strofy."
+    },
+    {
+      "id": "r4-pol-029",
+      "type": "single_choice",
+      "topic": "g4-pol-poetry",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Czym jest wers?",
+      "options": [
+        "jedną linijką wiersza",
+        "grupą linijek wiersza",
+        "tytułem wiersza",
+        "powtarzającym się dźwiękiem na końcu linijek"
+      ],
+      "answer": 0,
+      "explanation": "Wers to pojedyncza linijka wiersza. Grupa wersów to strofa, a podobne brzmienie końcówek wersów to rym."
+    },
+    {
+      "id": "r4-pol-030",
+      "type": "single_choice",
+      "topic": "g4-pol-poetry",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Który wyraz rymuje się ze słowem „kotek”?",
+      "options": [
+        "płotek",
+        "lisek",
+        "ławka",
+        "dzwonek"
+      ],
+      "answer": 0,
+      "explanation": "Rym to podobne brzmienie końcówek wyrazów: kOTEK – płOTEK. Pozostałe wyrazy kończą się inaczej."
+    }
+  ]
+}

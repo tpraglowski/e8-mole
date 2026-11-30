@@ -1,0 +1,595 @@
+{
+  "id": "review-g5-polish",
+  "grade": 5,
+  "subject": "polish",
+  "title": "Powtórka z klasy 5 – język polski",
+  "topics": {
+    "g5-pol-verb": "Czasownik",
+    "g5-pol-adverb-numeral": "Przysłówek",
+    "g5-pol-pronoun": "Zaimek",
+    "g5-pol-indeclinable": "Nieodmienne części mowy",
+    "g5-pol-sentence": "Podmiot, orzeczenie, związki wyrazowe",
+    "g5-pol-myth": "Mity greckie",
+    "g5-pol-parable": "Przypowieści biblijne",
+    "g5-pol-boys": "„Chłopcy z Placu Broni”",
+    "g5-pol-narnia": "„Opowieści z Narnii”",
+    "g5-pol-forms": "Formy wypowiedzi",
+    "g5-pol-figures": "Środki stylistyczne"
+  },
+  "questions": [
+    {
+      "id": "r5-pol-001",
+      "type": "single_choice",
+      "topic": "g5-pol-verb",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "W zdaniu „Jutro pojedziemy nad jezioro” czasownik jest w czasie:",
+      "options": [
+        "przyszłym",
+        "teraźniejszym",
+        "przeszłym"
+      ],
+      "answer": 0,
+      "explanation": "„Pojedziemy” mówi o czynności, która dopiero się wydarzy (jutro), więc to czas przyszły."
+    },
+    {
+      "id": "r5-pol-002",
+      "type": "single_choice",
+      "topic": "g5-pol-verb",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Które zdanie zawiera czasownik w trybie rozkazującym?",
+      "options": [
+        "Czytaj głośniej!",
+        "Czytałbym chętnie tę książkę.",
+        "Czytam codziennie wieczorem.",
+        "Będę czytać w wakacje."
+      ],
+      "answer": 0,
+      "explanation": "Tryb rozkazujący wyraża polecenie lub prośbę: czytaj!, czytajmy!, czytajcie!. „Czytałbym” to tryb przypuszczający, a pozostałe – oznajmujący."
+    },
+    {
+      "id": "r5-pol-003",
+      "type": "match_pairs",
+      "topic": "g5-pol-verb",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Połącz formę czasownika z osobą i liczbą.",
+      "pairs": [
+        [
+          "robię",
+          "1. osoba lp."
+        ],
+        [
+          "robisz",
+          "2. osoba lp."
+        ],
+        [
+          "robimy",
+          "1. osoba lm."
+        ],
+        [
+          "robią",
+          "3. osoba lm."
+        ]
+      ],
+      "explanation": "Ja robię (1. os. lp.), ty robisz (2. os. lp.), my robimy (1. os. lm.), oni robią (3. os. lm.)."
+    },
+    {
+      "id": "r5-pol-004",
+      "type": "multiple_choice",
+      "topic": "g5-pol-adverb-numeral",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Które wyrazy są przysłówkami?",
+      "options": [
+        "szybko",
+        "wczoraj",
+        "bardzo",
+        "szybki",
+        "dom"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Przysłówek odpowiada na pytania: jak?, kiedy?, gdzie? i określa czasownik lub przymiotnik. „Szybki” to przymiotnik, a „dom” – rzeczownik."
+    },
+    {
+      "id": "r5-pol-005",
+      "type": "single_choice",
+      "topic": "g5-pol-pronoun",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Który wyraz jest zaimkiem w zdaniu „Ona zawsze pomaga kolegom”?",
+      "options": [
+        "Ona",
+        "zawsze",
+        "pomaga",
+        "kolegom"
+      ],
+      "answer": 0,
+      "explanation": "Zaimek zastępuje inną część mowy. „Ona” zastępuje rzeczownik (np. imię dziewczynki)."
+    },
+    {
+      "id": "r5-pol-006",
+      "type": "single_choice",
+      "topic": "g5-pol-indeclinable",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Który wyraz jest przyimkiem?",
+      "options": [
+        "pod",
+        "i",
+        "nie",
+        "ach"
+      ],
+      "answer": 0,
+      "explanation": "Przyimek łączy się z rzeczownikiem i pokazuje np. położenie: pod stołem. „I” to spójnik, „nie” – partykuła, „ach” – wykrzyknik."
+    },
+    {
+      "id": "r5-pol-007",
+      "type": "match_pairs",
+      "topic": "g5-pol-indeclinable",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Połącz nieodmienną część mowy z przykładem.",
+      "pairs": [
+        [
+          "przyimek",
+          "nad"
+        ],
+        [
+          "spójnik",
+          "lecz"
+        ],
+        [
+          "partykuła",
+          "niech"
+        ],
+        [
+          "wykrzyknik",
+          "ojej"
+        ]
+      ],
+      "explanation": "Przyimek stoi przed rzeczownikiem (nad rzeką), spójnik łączy wyrazy lub zdania, partykuła nadaje odcień znaczeniowy (niech przyjdzie), a wykrzyknik wyraża uczucia."
+    },
+    {
+      "id": "r5-pol-008",
+      "type": "single_choice",
+      "topic": "g5-pol-indeclinable",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Wskaż spójnik w zdaniu „Lubię lody, ale wolę ciasto”.",
+      "options": [
+        "ale",
+        "lubię",
+        "lody",
+        "wolę"
+      ],
+      "answer": 0,
+      "explanation": "Spójnik łączy części zdania lub całe zdania. „Ale” łączy tu dwa zdania i wyraża przeciwieństwo."
+    },
+    {
+      "id": "r5-pol-009",
+      "type": "single_choice",
+      "topic": "g5-pol-sentence",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Wskaż podmiot w zdaniu „Na łące pasły się krowy”.",
+      "options": [
+        "krowy",
+        "łące",
+        "pasły się",
+        "na łące"
+      ],
+      "answer": 0,
+      "explanation": "Podmiot odpowiada na pytanie: kto? co? wykonuje czynność. Kto się pasł? – krowy."
+    },
+    {
+      "id": "r5-pol-010",
+      "type": "type_answer",
+      "topic": "g5-pol-sentence",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Wypisz orzeczenie ze zdania „Wczoraj mój brat naprawił rower”.",
+      "answer": [
+        "naprawił"
+      ],
+      "numeric": false,
+      "explanation": "Orzeczenie mówi, co robi podmiot. Co zrobił brat? – naprawił."
+    },
+    {
+      "id": "r5-pol-011",
+      "type": "single_choice",
+      "topic": "g5-pol-sentence",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "W związku wyrazowym „zielony las” wyrazem nadrzędnym (określanym) jest:",
+      "options": [
+        "las",
+        "zielony"
+      ],
+      "answer": 0,
+      "explanation": "Pytamy od wyrazu nadrzędnego do podrzędnego: las (jaki?) zielony. Zatem „las” jest nadrzędny, a „zielony” go określa."
+    },
+    {
+      "id": "r5-pol-012",
+      "type": "single_choice",
+      "topic": "g5-pol-myth",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Który z greckich bogów władał morzami?",
+      "options": [
+        "Posejdon",
+        "Hades",
+        "Hermes",
+        "Zeus"
+      ],
+      "answer": 0,
+      "explanation": "Posejdon był bogiem mórz, jego znakiem był trójząb. Hades rządził podziemiem, Hermes był posłańcem bogów, a Zeus – władcą Olimpu."
+    },
+    {
+      "id": "r5-pol-013",
+      "type": "match_pairs",
+      "topic": "g5-pol-myth",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Połącz bogów greckich z ich rolą.",
+      "pairs": [
+        [
+          "Zeus",
+          "władca bogów, ciskał pioruny"
+        ],
+        [
+          "Hera",
+          "opiekunka małżeństwa i rodziny"
+        ],
+        [
+          "Atena",
+          "bogini mądrości"
+        ],
+        [
+          "Hades",
+          "władca podziemia"
+        ],
+        [
+          "Hermes",
+          "posłaniec bogów"
+        ]
+      ],
+      "explanation": "Zeus rządził na Olimpie, Hera była jego żoną i strzegła rodziny, Atena – mądrości, Hades panował nad krainą zmarłych, a Hermes przenosił wiadomości."
+    },
+    {
+      "id": "r5-pol-014",
+      "type": "single_choice",
+      "topic": "g5-pol-myth",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Za co Zeus ukarał Prometeusza?",
+      "options": [
+        "Wykradł bogom ogień i dał go ludziom.",
+        "Zbudował labirynt na Krecie.",
+        "Otworzył puszkę pełną nieszczęść.",
+        "Pokonał Meduzę."
+      ],
+      "answer": 0,
+      "explanation": "Prometeusz ukradł ogień z Olimpu i podarował go ludziom. Za karę przykuto go do skały na Kaukazie, gdzie orzeł wyjadał mu wątrobę."
+    },
+    {
+      "id": "r5-pol-015",
+      "type": "true_false",
+      "topic": "g5-pol-myth",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oceń zdania o micie o Dedalu i Ikarze.",
+      "statements": [
+        {
+          "text": "Dedal zrobił skrzydła z piór połączonych woskiem.",
+          "answer": true
+        },
+        {
+          "text": "Ikar wzleciał zbyt blisko słońca i wosk się roztopił.",
+          "answer": true
+        },
+        {
+          "text": "Dedal i Ikar uciekali z Aten.",
+          "answer": false
+        }
+      ],
+      "explanation": "Dedal i Ikar byli uwięzieni na Krecie przez króla Minosa i stamtąd uciekali. Ikar nie posłuchał ojca, poleciał za wysoko i spadł do morza."
+    },
+    {
+      "id": "r5-pol-016",
+      "type": "single_choice",
+      "topic": "g5-pol-parable",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Jak ojciec przyjął syna marnotrawnego, gdy ten wrócił do domu?",
+      "options": [
+        "Przyjął go z radością i wyprawił ucztę.",
+        "Wygnał go z domu.",
+        "Kazał mu pracować jako parobek.",
+        "Oddał cały majątek starszemu synowi."
+      ],
+      "answer": 0,
+      "explanation": "Ojciec przebaczył synowi i cieszył się z jego powrotu. Przypowieść uczy o miłości i przebaczeniu."
+    },
+    {
+      "id": "r5-pol-017",
+      "type": "single_choice",
+      "topic": "g5-pol-parable",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Kto pomógł pobitemu podróżnemu w przypowieści o miłosiernym Samarytaninie?",
+      "options": [
+        "Samarytanin",
+        "kapłan",
+        "lewita",
+        "rozbójnik"
+      ],
+      "answer": 0,
+      "explanation": "Kapłan i lewita przeszli obok, a pomógł dopiero Samarytanin, choć był obcy. Przypowieść uczy, że bliźnim jest każdy potrzebujący."
+    },
+    {
+      "id": "r5-pol-018",
+      "type": "true_false",
+      "topic": "g5-pol-parable",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Oceń zdania o przypowieści.",
+      "statements": [
+        {
+          "text": "Przypowieść ma ukryte, symboliczne znaczenie.",
+          "answer": true
+        },
+        {
+          "text": "W przypowieści o siewcy ziarno oznacza słowo Boże.",
+          "answer": true
+        },
+        {
+          "text": "Przypowieść to długa powieść przygodowa.",
+          "answer": false
+        }
+      ],
+      "explanation": "Przypowieść to krótka opowieść, którą trzeba odczytać symbolicznie. W przypowieści o siewcy ziarno to słowo Boże, a różne rodzaje gleby – różni ludzie, którzy je słyszą."
+    },
+    {
+      "id": "r5-pol-019",
+      "type": "single_choice",
+      "topic": "g5-pol-boys",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "W jakim mieście toczy się akcja „Chłopców z Placu Broni”?",
+      "options": [
+        "w Budapeszcie",
+        "w Wiedniu",
+        "w Pradze",
+        "w Warszawie"
+      ],
+      "answer": 0,
+      "explanation": "Powieść Ferenca Molnára rozgrywa się w Budapeszcie, stolicy Węgier."
+    },
+    {
+      "id": "r5-pol-020",
+      "type": "single_choice",
+      "topic": "g5-pol-boys",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Kto był wodzem chłopców z Placu Broni?",
+      "options": [
+        "Boka",
+        "Nemeczek",
+        "Feri Acz",
+        "Gereb"
+      ],
+      "answer": 0,
+      "explanation": "Wodzem był rozważny Boka. Feri Acz przewodził czerwonoskórym, a Gereb zdradził kolegów."
+    },
+    {
+      "id": "r5-pol-021",
+      "type": "true_false",
+      "topic": "g5-pol-boys",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oceń zdania o „Chłopcach z Placu Broni”.",
+      "statements": [
+        {
+          "text": "Nemeczek był jedynym szeregowcem w armii Placu Broni.",
+          "answer": true
+        },
+        {
+          "text": "Czerwonoskórzy mieli swoją kryjówkę w Ogrodzie Botanicznym.",
+          "answer": true
+        },
+        {
+          "text": "Nemeczek zdradził swoich kolegów.",
+          "answer": false
+        }
+      ],
+      "explanation": "Nemeczek, jedyny szeregowiec, był wierny do końca. Zdrajcą okazał się Gereb. Czerwonoskórzy spotykali się w Ogrodzie Botanicznym."
+    },
+    {
+      "id": "r5-pol-022",
+      "type": "single_choice",
+      "topic": "g5-pol-narnia",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "W jaki sposób rodzeństwo Pevensie dostało się do Narnii?",
+      "options": [
+        "przez starą szafę",
+        "przez obraz na ścianie",
+        "przez studnię",
+        "przez lustro"
+      ],
+      "answer": 0,
+      "explanation": "Dzieci weszły do Narnii przez starą szafę w domu profesora. Pierwsza trafiła tam Łucja."
+    },
+    {
+      "id": "r5-pol-023",
+      "type": "single_choice",
+      "topic": "g5-pol-narnia",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Kim był Aslan?",
+      "options": [
+        "lwem",
+        "faunem",
+        "bobrem",
+        "centaurem"
+      ],
+      "answer": 0,
+      "explanation": "Aslan to wielki lew, prawdziwy władca Narnii, który pokonał Białą Czarownicę."
+    },
+    {
+      "id": "r5-pol-024",
+      "type": "true_false",
+      "topic": "g5-pol-narnia",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Przez czary Białej Czarownicy w Narnii panowała wieczna zima, ale nigdy nie było Bożego Narodzenia.",
+      "answer": true,
+      "explanation": "Tak opisuje to pan Tumnus. Gdy Aslan wrócił, zima zaczęła ustępować."
+    },
+    {
+      "id": "r5-pol-025",
+      "type": "single_choice",
+      "topic": "g5-pol-forms",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Który zapis kwestii w dialogu jest poprawny?",
+      "options": [
+        "– Dokąd idziesz? – zapytała mama.",
+        "– Dokąd idziesz – zapytała mama?",
+        "Dokąd idziesz? zapytała mama –",
+        "– Dokąd idziesz? – Zapytała mama."
+      ],
+      "answer": 0,
+      "explanation": "Wypowiedź zaczynamy od myślnika, znak zapytania stawiamy po słowach postaci, a komentarz narratora po myślniku piszemy małą literą."
+    },
+    {
+      "id": "r5-pol-026",
+      "type": "multiple_choice",
+      "topic": "g5-pol-forms",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Które wyrażenia pomagają uporządkować opis krajobrazu?",
+      "options": [
+        "na pierwszym planie",
+        "w oddali",
+        "po lewej stronie",
+        "dawno, dawno temu"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "W opisie miejsca prowadzimy wzrok czytelnika: od pierwszego planu do tła, z lewej na prawą. „Dawno, dawno temu” to początek opowieści, nie opisu."
+    },
+    {
+      "id": "r5-pol-027",
+      "type": "multiple_choice",
+      "topic": "g5-pol-forms",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Co powinno zawierać ogłoszenie?",
+      "options": [
+        "informację, czego dotyczy",
+        "miejsce i termin",
+        "dane nadawcy lub kontakt",
+        "dialog bohaterów"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ogłoszenie ma krótko poinformować: co, gdzie, kiedy i kto ogłasza (lub jak się skontaktować)."
+    },
+    {
+      "id": "r5-pol-028",
+      "type": "true_false",
+      "topic": "g5-pol-forms",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "W streszczeniu przytaczamy dialogi bohaterów i dokładnie opisujemy ich uczucia.",
+      "answer": false,
+      "explanation": "Streszczenie krótko przedstawia najważniejsze wydarzenia w kolejności, bez dialogów, opisów i własnych ocen."
+    },
+    {
+      "id": "r5-pol-029",
+      "type": "match_pairs",
+      "topic": "g5-pol-figures",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Połącz przykład ze środkiem stylistycznym.",
+      "pairs": [
+        [
+          "Księżyc uśmiecha się do nas.",
+          "uosobienie"
+        ],
+        [
+          "Strumyk biegnie przez łąkę.",
+          "ożywienie"
+        ],
+        [
+          "Ona ma złote serce.",
+          "przenośnia"
+        ],
+        [
+          "Kap, kap – kapie z dachu.",
+          "wyraz dźwiękonaśladowczy"
+        ]
+      ],
+      "explanation": "Uosobienie nadaje cechy człowieka (uśmiech), ożywienie – cechy istoty żywej (bieganie). Przenośnia (metafora) to znaczenie niedosłowne. „Kap, kap” naśladuje dźwięk."
+    },
+    {
+      "id": "r5-pol-030",
+      "type": "single_choice",
+      "topic": "g5-pol-figures",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Który wyraz jest dźwiękonaśladowczy?",
+      "options": [
+        "chlup",
+        "cisza",
+        "woda",
+        "szybko"
+      ],
+      "answer": 0,
+      "explanation": "Wyraz dźwiękonaśladowczy naśladuje odgłos – „chlup” brzmi jak plusk wody."
+    }
+  ]
+}

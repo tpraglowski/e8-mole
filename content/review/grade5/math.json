@@ -1,0 +1,549 @@
+{
+  "id": "review-g5-math",
+  "grade": 5,
+  "subject": "math",
+  "title": "Powtórka z klasy 5 – matematyka",
+  "topics": {
+    "g5-mat-fractions": "Mnożenie i dzielenie ułamków zwykłych",
+    "g5-mat-decimals": "Mnożenie i dzielenie ułamków dziesiętnych",
+    "g5-mat-integers": "Liczby całkowite",
+    "g5-mat-divisibility": "Dzielenie z resztą i cechy podzielności",
+    "g5-mat-primes": "Liczby pierwsze i złożone",
+    "g5-mat-area": "Pola wielokątów",
+    "g5-mat-geometry": "Trójkąty i czworokąty",
+    "g5-mat-solids": "Graniastosłupy i objętość"
+  },
+  "questions": [
+    {
+      "id": "r5-mat-001",
+      "type": "single_choice",
+      "topic": "g5-mat-fractions",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Po skróceniu ułamka 15/20 otrzymamy:",
+      "options": [
+        "3/4",
+        "5/4",
+        "3/5",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "Licznik i mianownik dzielimy przez 5: 15 : 5 = 3, 20 : 5 = 4, więc 15/20 = 3/4."
+    },
+    {
+      "id": "r5-mat-002",
+      "type": "single_choice",
+      "topic": "g5-mat-fractions",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Ile to jest 4 · 2/9?",
+      "options": [
+        "8/9",
+        "8/36",
+        "2/36",
+        "6/9"
+      ],
+      "answer": 0,
+      "explanation": "Mnożąc ułamek przez liczbę naturalną, mnożymy tylko licznik: 4 · 2 = 8, więc 8/9."
+    },
+    {
+      "id": "r5-mat-003",
+      "type": "type_answer",
+      "topic": "g5-mat-fractions",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oblicz: 3/8 · 4. Wynik podaj jako liczbę mieszaną lub ułamek dziesiętny.",
+      "answer": [
+        "1 1/2"
+      ],
+      "numeric": true,
+      "explanation": "3/8 · 4 = 12/8 = 3/2 = 1 1/2 (czyli 1,5)."
+    },
+    {
+      "id": "r5-mat-004",
+      "type": "true_false",
+      "topic": "g5-mat-fractions",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "1/3 liczby 18 to 6.",
+      "answer": true,
+      "explanation": "Aby obliczyć 1/3 liczby, dzielimy ją przez 3: 18 : 3 = 6."
+    },
+    {
+      "id": "r5-mat-005",
+      "type": "type_answer",
+      "topic": "g5-mat-fractions",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oblicz: 2/3 · 3/4",
+      "answer": [
+        "1/2"
+      ],
+      "numeric": true,
+      "explanation": "Mnożymy liczniki i mianowniki: (2 · 3)/(3 · 4) = 6/12 = 1/2. Można też najpierw skrócić trójki."
+    },
+    {
+      "id": "r5-mat-006",
+      "type": "type_answer",
+      "topic": "g5-mat-fractions",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oblicz: 3/4 : 3/8",
+      "answer": [
+        "2"
+      ],
+      "numeric": true,
+      "hint": "Dzielenie zamień na mnożenie przez odwrotność.",
+      "explanation": "3/4 : 3/8 = 3/4 · 8/3 = 24/12 = 2."
+    },
+    {
+      "id": "r5-mat-007",
+      "type": "type_answer",
+      "topic": "g5-mat-decimals",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oblicz: 0,4 · 0,3",
+      "answer": [
+        "0,12"
+      ],
+      "numeric": true,
+      "explanation": "4 · 3 = 12. Czynniki mają razem 2 cyfry po przecinku, więc wynik też: 0,12."
+    },
+    {
+      "id": "r5-mat-008",
+      "type": "type_answer",
+      "topic": "g5-mat-decimals",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oblicz: 4,2 : 0,6",
+      "answer": [
+        "7"
+      ],
+      "numeric": true,
+      "explanation": "Przesuwamy przecinek w obu liczbach o 1 miejsce w prawo: 42 : 6 = 7."
+    },
+    {
+      "id": "r5-mat-009",
+      "type": "single_choice",
+      "topic": "g5-mat-decimals",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Ile to jest 2,5 · 100?",
+      "options": [
+        "250",
+        "25",
+        "2500",
+        "0,025"
+      ],
+      "answer": 0,
+      "explanation": "Mnożąc przez 100, przesuwamy przecinek o 2 miejsca w prawo: 2,5 → 250."
+    },
+    {
+      "id": "r5-mat-010",
+      "type": "single_choice",
+      "topic": "g5-mat-integers",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Która liczba jest mniejsza od −3?",
+      "options": [
+        "−5",
+        "−2",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Na osi liczbowej −5 leży na lewo od −3, więc jest mniejsze."
+    },
+    {
+      "id": "r5-mat-011",
+      "type": "type_answer",
+      "topic": "g5-mat-integers",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Oblicz: −4 + 7",
+      "answer": [
+        "3"
+      ],
+      "numeric": true,
+      "explanation": "Od −4 przesuwamy się na osi o 7 w prawo i dochodzimy do 3."
+    },
+    {
+      "id": "r5-mat-012",
+      "type": "true_false",
+      "topic": "g5-mat-integers",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Oceń prawdziwość zdań.",
+      "statements": [
+        {
+          "text": "−1 > −10",
+          "answer": true
+        },
+        {
+          "text": "0 jest liczbą ujemną.",
+          "answer": false
+        },
+        {
+          "text": "Liczbą przeciwną do 6 jest −6.",
+          "answer": true
+        }
+      ],
+      "explanation": "−1 leży bliżej zera niż −10, więc jest większe. Zero nie jest ani dodatnie, ani ujemne. Liczby przeciwne różnią się tylko znakiem."
+    },
+    {
+      "id": "r5-mat-013",
+      "type": "type_answer",
+      "topic": "g5-mat-divisibility",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Ile wynosi reszta z dzielenia 47 przez 6?",
+      "answer": [
+        "5"
+      ],
+      "numeric": true,
+      "explanation": "6 · 7 = 42, a 47 − 42 = 5. Reszta musi być mniejsza od dzielnika."
+    },
+    {
+      "id": "r5-mat-014",
+      "type": "multiple_choice",
+      "topic": "g5-mat-divisibility",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Które liczby są podzielne przez 3?",
+      "options": [
+        "123",
+        "451",
+        "702",
+        "1001"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Sumy cyfr: 1+2+3 = 6 (dzieli się przez 3), 4+5+1 = 10 (nie), 7+0+2 = 9 (tak), 1+0+0+1 = 2 (nie)."
+    },
+    {
+      "id": "r5-mat-015",
+      "type": "single_choice",
+      "topic": "g5-mat-divisibility",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Która liczba jest podzielna przez 9?",
+      "options": [
+        "4572",
+        "1235",
+        "6004",
+        "2018"
+      ],
+      "answer": 0,
+      "explanation": "Suma cyfr 4572 to 4+5+7+2 = 18, a 18 dzieli się przez 9. Pozostałe sumy: 11, 10, 11."
+    },
+    {
+      "id": "r5-mat-016",
+      "type": "match_pairs",
+      "topic": "g5-mat-divisibility",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Połącz cechę podzielności z warunkiem.",
+      "pairs": [
+        [
+          "przez 2",
+          "ostatnia cyfra jest parzysta"
+        ],
+        [
+          "przez 5",
+          "ostatnia cyfra to 0 lub 5"
+        ],
+        [
+          "przez 10",
+          "ostatnia cyfra to 0"
+        ],
+        [
+          "przez 3",
+          "suma cyfr dzieli się przez 3"
+        ],
+        [
+          "przez 9",
+          "suma cyfr dzieli się przez 9"
+        ]
+      ],
+      "explanation": "Przy 2, 5 i 10 patrzymy na ostatnią cyfrę, a przy 3 i 9 – na sumę wszystkich cyfr."
+    },
+    {
+      "id": "r5-mat-017",
+      "type": "multiple_choice",
+      "topic": "g5-mat-primes",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Które liczby są pierwsze?",
+      "options": [
+        "2",
+        "17",
+        "29",
+        "9",
+        "21"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Liczba pierwsza ma dokładnie dwa dzielniki: 1 i samą siebie. 9 = 3 · 3 i 21 = 3 · 7 to liczby złożone."
+    },
+    {
+      "id": "r5-mat-018",
+      "type": "true_false",
+      "topic": "g5-mat-primes",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Oceń prawdziwość zdań.",
+      "statements": [
+        {
+          "text": "1 jest liczbą pierwszą.",
+          "answer": false
+        },
+        {
+          "text": "2 to jedyna parzysta liczba pierwsza.",
+          "answer": true
+        },
+        {
+          "text": "15 jest liczbą złożoną.",
+          "answer": true
+        }
+      ],
+      "explanation": "1 ma tylko jeden dzielnik, więc nie jest ani pierwsza, ani złożona. Każda inna liczba parzysta dzieli się przez 2. 15 = 3 · 5."
+    },
+    {
+      "id": "r5-mat-019",
+      "type": "type_answer",
+      "topic": "g5-mat-area",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Prostokąt ma boki 7 cm i 4 cm. Oblicz jego pole.",
+      "answer": [
+        "28"
+      ],
+      "numeric": true,
+      "unit": "cm²",
+      "explanation": "Pole prostokąta = długość · szerokość = 7 · 4 = 28 cm²."
+    },
+    {
+      "id": "r5-mat-020",
+      "type": "word_problem",
+      "topic": "g5-mat-area",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Działka ma kształt prostokąta o wymiarach 12 m na 8 m.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Oblicz pole działki.",
+          "answer": "96",
+          "numeric": true,
+          "unit": "m²"
+        },
+        {
+          "label": "b",
+          "prompt": "Ile metrów siatki potrzeba, aby ogrodzić całą działkę?",
+          "answer": "40",
+          "numeric": true,
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        "Pole: 12 · 8 = 96 m².",
+        "Obwód: 2 · 12 + 2 · 8 = 24 + 16 = 40 m."
+      ],
+      "explanation": "Pole mówi, ile miejsca zajmuje działka, a na ogrodzenie potrzeba tyle siatki, ile wynosi obwód."
+    },
+    {
+      "id": "r5-mat-021",
+      "type": "type_answer",
+      "topic": "g5-mat-area",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Równoległobok ma podstawę 8 cm i wysokość 5 cm. Oblicz jego pole.",
+      "answer": [
+        "40"
+      ],
+      "numeric": true,
+      "unit": "cm²",
+      "explanation": "Pole równoległoboku = podstawa · wysokość = 8 · 5 = 40 cm²."
+    },
+    {
+      "id": "r5-mat-022",
+      "type": "type_answer",
+      "topic": "g5-mat-area",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Trójkąt ma podstawę 10 cm i wysokość 6 cm. Oblicz jego pole.",
+      "answer": [
+        "30"
+      ],
+      "numeric": true,
+      "unit": "cm²",
+      "explanation": "Pole trójkąta = (podstawa · wysokość) : 2 = 10 · 6 : 2 = 30 cm²."
+    },
+    {
+      "id": "r5-mat-023",
+      "type": "type_answer",
+      "topic": "g5-mat-area",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Trapez ma podstawy 6 cm i 4 cm, a wysokość 5 cm. Oblicz jego pole.",
+      "answer": [
+        "25"
+      ],
+      "numeric": true,
+      "unit": "cm²",
+      "explanation": "Pole trapezu = (a + b) · h : 2 = (6 + 4) · 5 : 2 = 25 cm²."
+    },
+    {
+      "id": "r5-mat-024",
+      "type": "single_choice",
+      "topic": "g5-mat-geometry",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Trójkąt ma kąty 50°, 60° i 70°. Jaki to trójkąt?",
+      "options": [
+        "ostrokątny",
+        "prostokątny",
+        "rozwartokątny",
+        "równoboczny"
+      ],
+      "answer": 0,
+      "explanation": "Wszystkie kąty są mniejsze od 90°, więc trójkąt jest ostrokątny. Równoboczny miałby wszystkie kąty po 60°."
+    },
+    {
+      "id": "r5-mat-025",
+      "type": "type_answer",
+      "topic": "g5-mat-geometry",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Dwa kąty trójkąta mają 35° i 85°. Ile stopni ma trzeci kąt?",
+      "answer": [
+        "60"
+      ],
+      "numeric": true,
+      "unit": "°",
+      "explanation": "Suma kątów w trójkącie to 180°: 180° − 35° − 85° = 60°."
+    },
+    {
+      "id": "r5-mat-026",
+      "type": "type_answer",
+      "topic": "g5-mat-geometry",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "W trójkącie równoramiennym kąt przy podstawie ma 40°. Ile stopni ma kąt między ramionami?",
+      "answer": [
+        "100"
+      ],
+      "numeric": true,
+      "unit": "°",
+      "explanation": "Oba kąty przy podstawie są równe: 40° + 40° = 80°. Trzeci kąt: 180° − 80° = 100°."
+    },
+    {
+      "id": "r5-mat-027",
+      "type": "true_false",
+      "topic": "g5-mat-geometry",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Oceń prawdziwość zdań o czworokątach.",
+      "statements": [
+        {
+          "text": "Każdy kwadrat jest prostokątem.",
+          "answer": true
+        },
+        {
+          "text": "Każdy prostokąt jest kwadratem.",
+          "answer": false
+        },
+        {
+          "text": "Romb ma wszystkie boki równej długości.",
+          "answer": true
+        },
+        {
+          "text": "Trapez ma co najmniej jedną parę boków równoległych.",
+          "answer": true
+        }
+      ],
+      "explanation": "Kwadrat ma kąty proste, więc jest prostokątem, ale prostokąt nie musi mieć równych boków. Romb ma 4 równe boki, a trapez – co najmniej jedną parę boków równoległych."
+    },
+    {
+      "id": "r5-mat-028",
+      "type": "type_answer",
+      "topic": "g5-mat-solids",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Prostopadłościan ma wymiary 5 cm, 3 cm i 2 cm. Oblicz jego objętość.",
+      "answer": [
+        "30"
+      ],
+      "numeric": true,
+      "unit": "cm³",
+      "explanation": "Objętość prostopadłościanu = a · b · c = 5 · 3 · 2 = 30 cm³."
+    },
+    {
+      "id": "r5-mat-029",
+      "type": "single_choice",
+      "topic": "g5-mat-solids",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Jaka jest objętość sześcianu o krawędzi 4 cm?",
+      "options": [
+        "64 cm³",
+        "16 cm³",
+        "12 cm³",
+        "48 cm³"
+      ],
+      "answer": 0,
+      "explanation": "Objętość sześcianu = a · a · a = 4 · 4 · 4 = 64 cm³."
+    },
+    {
+      "id": "r5-mat-030",
+      "type": "single_choice",
+      "topic": "g5-mat-solids",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Ile krawędzi ma graniastosłup prosty, którego podstawą jest sześciokąt?",
+      "options": [
+        "18",
+        "12",
+        "6",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Każda podstawa ma 6 krawędzi (razem 12), a krawędzi bocznych jest tyle, ile boków podstawy – 6. Razem 18."
+    }
+  ]
+}

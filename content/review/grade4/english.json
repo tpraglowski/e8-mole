@@ -1,0 +1,683 @@
+{
+  "id": "review-g4-english",
+  "grade": 4,
+  "subject": "english",
+  "title": "Powtórka z klasy 4 – język angielski",
+  "topics": {
+    "g4-eng-intro": "Przedstawianie się i to be",
+    "g4-eng-family": "Rodzina",
+    "g4-eng-home": "Dom i pokój",
+    "g4-eng-school": "Przybory szkolne",
+    "g4-eng-animals": "Zwierzęta",
+    "g4-eng-food": "Jedzenie",
+    "g4-eng-body": "Części ciała i ubrania",
+    "g4-eng-days": "Dni tygodnia i miesiące",
+    "g4-eng-havegot": "Have got",
+    "g4-eng-thereis": "There is / there are",
+    "g4-eng-present": "Present Simple – podstawy",
+    "g4-eng-plurals": "Liczba mnoga",
+    "g4-eng-pronouns": "Zaimki osobowe i dzierżawcze",
+    "g4-eng-can": "Can – umiejętności"
+  },
+  "questions": [
+    {
+      "id": "r4-eng-001",
+      "type": "fill_gap",
+      "topic": "g4-eng-intro",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawne formy czasownika „to be”.",
+      "prompt": "I ___ ten years old and my brother ___ seven.",
+      "answer": [
+        "am",
+        "is"
+      ],
+      "gaps": [
+        [
+          "am",
+          "is",
+          "are"
+        ],
+        [
+          "am",
+          "is",
+          "are"
+        ]
+      ],
+      "explanation": "Z „I” używamy „am”, a z „my brother” (= he) – „is”."
+    },
+    {
+      "id": "r4-eng-002",
+      "type": "single_choice",
+      "topic": "g4-eng-intro",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną odpowiedź na pytanie.",
+      "prompt": "How old are you?",
+      "options": [
+        "I'm eleven.",
+        "I have eleven years.",
+        "I'm eleven years.",
+        "I have got eleven."
+      ],
+      "answer": 0,
+      "explanation": "Po angielsku wiek podajemy z czasownikiem „to be”: I'm eleven (albo I'm eleven years old). „I have eleven years” to kalka z polskiego."
+    },
+    {
+      "id": "r4-eng-003",
+      "type": "order_words",
+      "topic": "g4-eng-intro",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "pl",
+      "instruction": "Ułóż zdanie po angielsku.",
+      "prompt": "Nazywam się Ola i jestem z Polski.",
+      "answer": [
+        "My",
+        "name",
+        "is",
+        "Ola",
+        "and",
+        "I'm",
+        "from",
+        "Poland"
+      ],
+      "explanation": "„My name is…” – nazywam się. „I'm from…” – jestem z (kraju/miasta)."
+    },
+    {
+      "id": "r4-eng-004",
+      "type": "single_choice",
+      "topic": "g4-eng-intro",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "We ___ in class 4b.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Z „we”, „you” i „they” używamy formy „are”: we are, you are, they are."
+    },
+    {
+      "id": "r4-eng-005",
+      "type": "match_pairs",
+      "topic": "g4-eng-family",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "Połącz członków rodziny z tłumaczeniem.",
+      "pairs": [
+        [
+          "mother",
+          "mama"
+        ],
+        [
+          "brother",
+          "brat"
+        ],
+        [
+          "grandfather",
+          "dziadek"
+        ],
+        [
+          "aunt",
+          "ciocia"
+        ]
+      ],
+      "explanation": "Zapamiętaj pary: mother – father, brother – sister, grandfather – grandmother, aunt – uncle."
+    },
+    {
+      "id": "r4-eng-006",
+      "type": "single_choice",
+      "topic": "g4-eng-family",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do zdania.",
+      "prompt": "My father's mother is my ___.",
+      "options": [
+        "grandmother",
+        "aunt",
+        "sister",
+        "cousin"
+      ],
+      "answer": 0,
+      "explanation": "Mama taty to babcia – grandmother. Aunt to ciocia, cousin – kuzyn lub kuzynka."
+    },
+    {
+      "id": "r4-eng-007",
+      "type": "match_pairs",
+      "topic": "g4-eng-home",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz pomieszczenia z tłumaczeniem.",
+      "pairs": [
+        [
+          "kitchen",
+          "kuchnia"
+        ],
+        [
+          "bedroom",
+          "sypialnia"
+        ],
+        [
+          "bathroom",
+          "łazienka"
+        ],
+        [
+          "living room",
+          "salon"
+        ]
+      ],
+      "explanation": "Bedroom to pokój do spania (bed = łóżko), bathroom – łazienka (bath = wanna), living room – pokój dzienny."
+    },
+    {
+      "id": "r4-eng-008",
+      "type": "flashcard",
+      "topic": "g4-eng-home",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "wardrobe",
+      "back": "szafa (na ubrania)",
+      "explanation": "W szafie (wardrobe) trzymamy ubrania. Inne meble w pokoju: bed, desk, chair, shelf."
+    },
+    {
+      "id": "r4-eng-009",
+      "type": "type_answer",
+      "topic": "g4-eng-school",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "pl",
+      "instruction": "Przetłumacz na angielski (jedno słowo).",
+      "prompt": "linijka",
+      "answer": [
+        "ruler"
+      ],
+      "explanation": "Linijka to „ruler”. Inne przybory: pencil (ołówek), rubber (gumka), pencil case (piórnik)."
+    },
+    {
+      "id": "r4-eng-010",
+      "type": "single_choice",
+      "topic": "g4-eng-school",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawne tłumaczenie.",
+      "prompt": "pencil case",
+      "options": [
+        "piórnik",
+        "ołówek",
+        "temperówka",
+        "plecak"
+      ],
+      "answer": 0,
+      "explanation": "Pencil case to piórnik. Ołówek to „pencil”, temperówka – „sharpener”, plecak – „schoolbag” lub „backpack”."
+    },
+    {
+      "id": "r4-eng-011",
+      "type": "match_pairs",
+      "topic": "g4-eng-animals",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz zwierzęta z tłumaczeniem.",
+      "pairs": [
+        [
+          "horse",
+          "koń"
+        ],
+        [
+          "rabbit",
+          "królik"
+        ],
+        [
+          "mouse",
+          "mysz"
+        ],
+        [
+          "cow",
+          "krowa"
+        ]
+      ],
+      "explanation": "Uwaga na liczbę mnogą: one mouse – two mice."
+    },
+    {
+      "id": "r4-eng-012",
+      "type": "type_answer",
+      "topic": "g4-eng-animals",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Przetłumacz na angielski (jedno słowo).",
+      "prompt": "żaba",
+      "answer": [
+        "frog"
+      ],
+      "explanation": "Żaba to „frog”. Podobne zwierzęta: fish (ryba), duck (kaczka)."
+    },
+    {
+      "id": "r4-eng-013",
+      "type": "single_choice",
+      "topic": "g4-eng-food",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które nie oznacza jedzenia.",
+      "prompt": "Which word is NOT food?",
+      "options": [
+        "chair",
+        "bread",
+        "cheese",
+        "apple"
+      ],
+      "answer": 0,
+      "explanation": "Chair to krzesło. Bread (chleb), cheese (ser) i apple (jabłko) to jedzenie."
+    },
+    {
+      "id": "r4-eng-014",
+      "type": "flashcard",
+      "topic": "g4-eng-food",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "orange juice",
+      "back": "sok pomarańczowy",
+      "explanation": "Orange to pomarańcza (lub kolor pomarańczowy), a juice – sok."
+    },
+    {
+      "id": "r4-eng-015",
+      "type": "match_pairs",
+      "topic": "g4-eng-body",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "prompt": "Połącz części ciała z tłumaczeniem.",
+      "pairs": [
+        [
+          "head",
+          "głowa"
+        ],
+        [
+          "hand",
+          "dłoń"
+        ],
+        [
+          "leg",
+          "noga"
+        ],
+        [
+          "ear",
+          "ucho"
+        ]
+      ],
+      "explanation": "Head – głowa, hand – dłoń, leg – noga, ear – ucho. Uwaga: liczba mnoga od foot (stopa) to feet."
+    },
+    {
+      "id": "r4-eng-016",
+      "type": "single_choice",
+      "topic": "g4-eng-body",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz słowo, które pasuje do zdania.",
+      "prompt": "It's cold. Put on your ___.",
+      "options": [
+        "jacket",
+        "T-shirt",
+        "shorts",
+        "sandals"
+      ],
+      "answer": 0,
+      "explanation": "Gdy jest zimno, zakładamy kurtkę (jacket). T-shirt, shorts i sandals nosimy, gdy jest ciepło."
+    },
+    {
+      "id": "r4-eng-017",
+      "type": "single_choice",
+      "topic": "g4-eng-days",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną odpowiedź.",
+      "prompt": "The day after Monday is ___.",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "answer": 0,
+      "explanation": "Kolejność dni: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Po poniedziałku jest wtorek – Tuesday."
+    },
+    {
+      "id": "r4-eng-018",
+      "type": "type_answer",
+      "topic": "g4-eng-days",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Przetłumacz na angielski (jedno słowo).",
+      "prompt": "grudzień",
+      "answer": [
+        "December"
+      ],
+      "explanation": "Grudzień to December. W angielskim nazwy miesięcy piszemy wielką literą."
+    },
+    {
+      "id": "r4-eng-019",
+      "type": "true_false",
+      "topic": "g4-eng-days",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "pl",
+      "prompt": "Po angielsku nazwy dni tygodnia piszemy małą literą, np. „monday”.",
+      "answer": false,
+      "explanation": "W angielskim dni tygodnia i miesiące piszemy wielką literą: Monday, May. Po polsku – małą."
+    },
+    {
+      "id": "r4-eng-020",
+      "type": "single_choice",
+      "topic": "g4-eng-havegot",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "She ___ got a dog.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Z he, she, it używamy „has got”. Z I, you, we, they – „have got”."
+    },
+    {
+      "id": "r4-eng-021",
+      "type": "fill_gap",
+      "topic": "g4-eng-havegot",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawne formy.",
+      "prompt": "I ___ got two brothers, but I ___ got a sister.",
+      "answer": [
+        "have",
+        "haven't"
+      ],
+      "gaps": [
+        [
+          "have",
+          "has"
+        ],
+        [
+          "haven't",
+          "hasn't"
+        ]
+      ],
+      "explanation": "„I” łączy się z „have”. Słowo „but” (ale) zapowiada przeczenie: haven't got = nie mam."
+    },
+    {
+      "id": "r4-eng-022",
+      "type": "type_answer",
+      "topic": "g4-eng-havegot",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Uzupełnij krótką odpowiedź (jedno słowo).",
+      "prompt": "Have you got a pet? – No, I ___.",
+      "answer": [
+        "haven't",
+        "have not"
+      ],
+      "explanation": "Krótka odpowiedź powtarza czasownik z pytania: Have you got…? – Yes, I have. / No, I haven't."
+    },
+    {
+      "id": "r4-eng-023",
+      "type": "single_choice",
+      "topic": "g4-eng-thereis",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "There ___ three books on the desk.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Gdy mówimy o kilku rzeczach (three books), używamy „there are”. „There is” – dla jednej rzeczy."
+    },
+    {
+      "id": "r4-eng-024",
+      "type": "multiple_choice",
+      "topic": "g4-eng-thereis",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Zaznacz wszystkie poprawne zdania.",
+      "prompt": "Which sentences are correct?",
+      "options": [
+        "There is a cat in the garden.",
+        "There are a pen on the desk.",
+        "There are two windows in my room.",
+        "There is five chairs in the kitchen."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "There is + jedna rzecz (a cat), there are + kilka rzeczy (two windows). W pozostałych zdaniach forma nie pasuje do liczby."
+    },
+    {
+      "id": "r4-eng-025",
+      "type": "single_choice",
+      "topic": "g4-eng-present",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "My brother ___ football every Saturday.",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "is play"
+      ],
+      "answer": 0,
+      "explanation": "W Present Simple z he, she, it (my brother = he) dodajemy do czasownika końcówkę -s: plays."
+    },
+    {
+      "id": "r4-eng-026",
+      "type": "order_words",
+      "topic": "g4-eng-present",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Ułóż zdanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+      "prompt": "Nie lubię mleka.",
+      "answer": [
+        "I",
+        "don't",
+        "like",
+        "milk"
+      ],
+      "words": [
+        "doesn't"
+      ],
+      "explanation": "Przeczenie w Present Simple z „I” tworzymy przez „don't” + czasownik. „Doesn't” używamy z he, she, it."
+    },
+    {
+      "id": "r4-eng-027",
+      "type": "type_answer",
+      "topic": "g4-eng-plurals",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Podaj liczbę mnogą.",
+      "prompt": "box",
+      "answer": [
+        "boxes"
+      ],
+      "explanation": "Do rzeczowników zakończonych na -x, -s, -sh, -ch dodajemy -es: box – boxes, bus – buses."
+    },
+    {
+      "id": "r4-eng-028",
+      "type": "true_false",
+      "topic": "g4-eng-plurals",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Czy liczba mnoga jest poprawna?",
+      "prompt": "Singular – plural",
+      "statements": [
+        {
+          "text": "one child – two children",
+          "answer": true
+        },
+        {
+          "text": "one foot – two foots",
+          "answer": false
+        },
+        {
+          "text": "one mouse – two mice",
+          "answer": true
+        }
+      ],
+      "explanation": "Child – children i mouse – mice to formy nieregularne i są poprawne. Foot ma nieregularną liczbę mnogą: feet, nie „foots”."
+    },
+    {
+      "id": "r4-eng-029",
+      "type": "fill_gap",
+      "topic": "g4-eng-pronouns",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawne zaimki.",
+      "prompt": "This is my mum. ___ name is Ewa. My grandparents live in Gdańsk. ___ house is big.",
+      "answer": [
+        "Her",
+        "Their"
+      ],
+      "gaps": [
+        [
+          "Her",
+          "His",
+          "Its"
+        ],
+        [
+          "Their",
+          "Our",
+          "Your"
+        ]
+      ],
+      "explanation": "Mum = she, więc „her name” (jej). Grandparents = they, więc „their house” (ich)."
+    },
+    {
+      "id": "r4-eng-030",
+      "type": "single_choice",
+      "topic": "g4-eng-pronouns",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz zaimek, który zastąpi słowa „Tom and I”.",
+      "prompt": "Tom and I are friends. → ___ are friends.",
+      "options": [
+        "We",
+        "They",
+        "You",
+        "He"
+      ],
+      "answer": 0,
+      "explanation": "„Tom i ja” to „my” – we. „They” oznaczałoby „oni”, bez osoby mówiącej."
+    },
+    {
+      "id": "r4-eng-031",
+      "type": "fill_gap",
+      "topic": "g4-eng-can",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawne słowa.",
+      "prompt": "A fish ___ swim, but it ___ fly.",
+      "answer": [
+        "can",
+        "can't"
+      ],
+      "gaps": [
+        [
+          "can",
+          "can't"
+        ],
+        [
+          "can",
+          "can't"
+        ]
+      ],
+      "explanation": "Ryba umie pływać (can swim), ale nie umie latać (can't fly). Po „can” czasownik jest bez „to” i bez -s."
+    },
+    {
+      "id": "r4-eng-032",
+      "type": "order_words",
+      "topic": "g4-eng-can",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Ułóż zdanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+      "prompt": "Moja siostra umie grać na pianinie.",
+      "answer": [
+        "My",
+        "sister",
+        "can",
+        "play",
+        "the",
+        "piano"
+      ],
+      "words": [
+        "cans"
+      ],
+      "explanation": "„Can” ma tę samą formę dla wszystkich osób – nigdy „cans”. Grać na instrumencie: play the piano."
+    }
+  ]
+}

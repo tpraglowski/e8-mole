@@ -1,0 +1,530 @@
+{
+  "id": "review-g4-math",
+  "grade": 4,
+  "subject": "math",
+  "title": "Powtórka z klasy 4 – matematyka",
+  "topics": {
+    "g4-math-numbers": "Liczby naturalne i system dziesiątkowy",
+    "g4-math-written": "Działania pisemne",
+    "g4-math-order": "Kolejność wykonywania działań",
+    "g4-math-fractions": "Ułamki zwykłe – podstawy",
+    "g4-math-decimals": "Ułamki dziesiętne – zapis i porównywanie",
+    "g4-math-units": "Jednostki długości, masy i czasu",
+    "g4-math-lines": "Odcinek, prosta, półprosta",
+    "g4-math-angles": "Kąty",
+    "g4-math-rect": "Prostokąt i kwadrat – obwód i pole",
+    "g4-math-scale": "Skala na planie"
+  },
+  "questions": [
+    {
+      "id": "r4-mat-001",
+      "type": "type_answer",
+      "topic": "g4-math-written",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oblicz pisemnie: 4528 + 3796",
+      "answer": [
+        "8324"
+      ],
+      "numeric": true,
+      "explanation": "Dodajemy od jedności: 8 + 6 = 14 (piszemy 4, 1 dalej), 2 + 9 + 1 = 12 (2, 1 dalej), 5 + 7 + 1 = 13 (3, 1 dalej), 4 + 3 + 1 = 8. Wynik: 8324.",
+      "hint": "Zapisz liczby jedna pod drugą i pamiętaj o przeniesieniach."
+    },
+    {
+      "id": "r4-mat-002",
+      "type": "type_answer",
+      "topic": "g4-math-written",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oblicz pisemnie: 7004 − 2357",
+      "answer": [
+        "4647"
+      ],
+      "numeric": true,
+      "explanation": "Przy zerach trzeba „pożyczać” z wyższego rzędu: 7004 − 2357 = 4647. Sprawdzenie: 4647 + 2357 = 7004.",
+      "hint": "Wynik odejmowania możesz sprawdzić dodawaniem."
+    },
+    {
+      "id": "r4-mat-003",
+      "type": "type_answer",
+      "topic": "g4-math-written",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oblicz pisemnie: 236 · 7",
+      "answer": [
+        "1652"
+      ],
+      "numeric": true,
+      "explanation": "7 · 6 = 42 (2, 4 dalej), 7 · 3 = 21, 21 + 4 = 25 (5, 2 dalej), 7 · 2 = 14, 14 + 2 = 16. Wynik: 1652."
+    },
+    {
+      "id": "r4-mat-004",
+      "type": "type_answer",
+      "topic": "g4-math-written",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oblicz pisemnie: 1512 : 6",
+      "answer": [
+        "252"
+      ],
+      "numeric": true,
+      "explanation": "15 : 6 = 2 r. 3, potem 31 : 6 = 5 r. 1, potem 12 : 6 = 2. Wynik: 252. Sprawdzenie: 252 · 6 = 1512."
+    },
+    {
+      "id": "r4-mat-005",
+      "type": "single_choice",
+      "topic": "g4-math-order",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Ile wynosi 20 − 4 · 3?",
+      "options": [
+        "8",
+        "48",
+        "12",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Mnożenie wykonujemy przed odejmowaniem: 4 · 3 = 12, a potem 20 − 12 = 8. Wynik 48 wychodzi, gdy błędnie liczymy od lewej."
+    },
+    {
+      "id": "r4-mat-006",
+      "type": "type_answer",
+      "topic": "g4-math-order",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Oblicz: (15 + 5) : 4 − 2",
+      "answer": [
+        "3"
+      ],
+      "numeric": true,
+      "explanation": "Najpierw nawias: 15 + 5 = 20. Potem dzielenie: 20 : 4 = 5. Na końcu odejmowanie: 5 − 2 = 3."
+    },
+    {
+      "id": "r4-mat-007",
+      "type": "fill_gap",
+      "topic": "g4-math-order",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "36 : (2 + 4) · 3 = ___",
+      "answer": [
+        "18"
+      ],
+      "numeric": true,
+      "explanation": "Nawias: 2 + 4 = 6. Mnożenie i dzielenie wykonujemy po kolei od lewej: 36 : 6 = 6, potem 6 · 3 = 18."
+    },
+    {
+      "id": "r4-mat-008",
+      "type": "single_choice",
+      "topic": "g4-math-decimals",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Jak zapisać ułamek 7/10 w postaci dziesiętnej?",
+      "options": [
+        "0,7",
+        "0,07",
+        "7,10",
+        "7,0"
+      ],
+      "answer": 0,
+      "explanation": "7/10 to siedem dziesiątych. Dziesiąte zapisujemy na pierwszym miejscu po przecinku: 0,7. Zapis 0,07 oznacza siedem setnych."
+    },
+    {
+      "id": "r4-mat-009",
+      "type": "single_choice",
+      "topic": "g4-math-decimals",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Która liczba jest największa?",
+      "options": [
+        "0,5",
+        "0,45",
+        "0,405",
+        "0,09"
+      ],
+      "answer": 0,
+      "explanation": "Porównujemy cyfry od lewej: na miejscu dziesiątych są 5, 4, 4 i 0. Największa cyfra dziesiątych to 5, więc 0,5 jest największe. Więcej cyfr po przecinku nie oznacza większej liczby.",
+      "hint": "Dopisz zera, żeby liczby miały tyle samo cyfr po przecinku: 0,500, 0,450…"
+    },
+    {
+      "id": "r4-mat-010",
+      "type": "fill_gap",
+      "topic": "g4-math-fractions",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "2/7 + 3/7 = ___    8/9 − 4/9 = ___",
+      "answer": [
+        "5/7",
+        "4/9"
+      ],
+      "numeric": true,
+      "explanation": "Gdy mianowniki są równe, dodajemy lub odejmujemy tylko liczniki, a mianownik zostaje: 2 + 3 = 5, więc 5/7; 8 − 4 = 4, więc 4/9."
+    },
+    {
+      "id": "r4-mat-011",
+      "type": "single_choice",
+      "topic": "g4-math-numbers",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Co oznacza cyfra 5 w liczbie 405 386?",
+      "options": [
+        "5 tysięcy",
+        "5 setek",
+        "5 dziesiątek tysięcy",
+        "5 jedności"
+      ],
+      "answer": 0,
+      "explanation": "Licząc od prawej: 6 – jedności, 8 – dziesiątki, 3 – setki, 5 – tysiące. Cyfra 5 oznacza więc 5000."
+    },
+    {
+      "id": "r4-mat-012",
+      "type": "type_answer",
+      "topic": "g4-math-numbers",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Zapisz cyframi: trzysta cztery tysiące dwadzieścia.",
+      "answer": [
+        "304020"
+      ],
+      "numeric": true,
+      "explanation": "Trzysta cztery tysiące to 304 000, a do tego dwadzieścia: 304 000 + 20 = 304 020. Puste rzędy setek i jedności wypełniamy zerami."
+    },
+    {
+      "id": "r4-mat-013",
+      "type": "flashcard",
+      "topic": "g4-math-lines",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Półprosta",
+      "back": "Część prostej ograniczona z jednej strony punktem (początkiem półprostej), a z drugiej strony nieskończona.",
+      "explanation": "Odcinek ma dwa końce, półprosta – jeden początek, a prosta nie ma ani początku, ani końca."
+    },
+    {
+      "id": "r4-mat-014",
+      "type": "fill_gap",
+      "topic": "g4-math-units",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "3 kg 200 g = ___ g",
+      "answer": [
+        "3200"
+      ],
+      "numeric": true,
+      "explanation": "1 kg = 1000 g, więc 3 kg = 3000 g. Dodajemy 200 g: 3000 + 200 = 3200 g."
+    },
+    {
+      "id": "r4-mat-015",
+      "type": "single_choice",
+      "topic": "g4-math-units",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Ile metrów to 2 km 50 m?",
+      "options": [
+        "2050 m",
+        "250 m",
+        "2500 m",
+        "20 050 m"
+      ],
+      "answer": 0,
+      "explanation": "1 km = 1000 m, więc 2 km = 2000 m. 2000 m + 50 m = 2050 m."
+    },
+    {
+      "id": "r4-mat-016",
+      "type": "true_false",
+      "topic": "g4-math-units",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Oceń, czy zdania są prawdziwe.",
+      "statements": [
+        {
+          "text": "1 cm = 10 mm",
+          "answer": true
+        },
+        {
+          "text": "1 t = 100 kg",
+          "answer": false
+        },
+        {
+          "text": "1 dag = 10 g",
+          "answer": true
+        }
+      ],
+      "explanation": "1 cm to 10 mm, a 1 dag to 10 g – prawda. Tona to 1000 kg, nie 100 kg."
+    },
+    {
+      "id": "r4-mat-017",
+      "type": "type_answer",
+      "topic": "g4-math-rect",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Prostokąt ma boki długości 6 cm i 4 cm. Oblicz jego pole.",
+      "answer": [
+        "24"
+      ],
+      "numeric": true,
+      "unit": "cm²",
+      "explanation": "Pole prostokąta to iloczyn długości sąsiednich boków: 6 · 4 = 24 cm². Nie myl pola z obwodem (tu obwód to 20 cm)."
+    },
+    {
+      "id": "r4-mat-018",
+      "type": "single_choice",
+      "topic": "g4-math-scale",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Plan pokoju narysowano w skali 1 : 100. Ściana na planie ma 3 cm. Jaka jest jej rzeczywista długość?",
+      "options": [
+        "3 m",
+        "30 cm",
+        "30 m",
+        "300 m"
+      ],
+      "answer": 0,
+      "explanation": "Skala 1 : 100 oznacza, że 1 cm na planie to 100 cm w rzeczywistości. 3 cm na planie to 300 cm, czyli 3 m."
+    },
+    {
+      "id": "r4-mat-019",
+      "type": "type_answer",
+      "topic": "g4-math-units",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Lekcja zaczęła się o 8:55 i trwała 45 minut. O której godzinie się skończyła? Wpisz w formacie gg:mm.",
+      "answer": [
+        "9:40",
+        "09:40",
+        "9.40",
+        "09.40"
+      ],
+      "numeric": false,
+      "explanation": "Od 8:55 do 9:00 mija 5 minut. Zostaje 45 − 5 = 40 minut, więc lekcja kończy się o 9:40."
+    },
+    {
+      "id": "r4-mat-020",
+      "type": "single_choice",
+      "topic": "g4-math-units",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 1,
+      "prompt": "Ile minut to 2 godziny i 15 minut?",
+      "options": [
+        "135",
+        "215",
+        "120",
+        "150"
+      ],
+      "answer": 0,
+      "explanation": "1 godzina = 60 minut, więc 2 godziny = 120 minut. 120 + 15 = 135 minut."
+    },
+    {
+      "id": "r4-mat-021",
+      "type": "single_choice",
+      "topic": "g4-math-fractions",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Pizzę podzielono na 8 równych kawałków. Zjedzono 3 kawałki. Jaka część pizzy została?",
+      "options": [
+        "5/8",
+        "3/8",
+        "3/5",
+        "5/3"
+      ],
+      "answer": 0,
+      "explanation": "Zostało 8 − 3 = 5 kawałków z 8, czyli 5/8 pizzy. Mianownik mówi, na ile części dzielimy całość, a licznik – ile części bierzemy."
+    },
+    {
+      "id": "r4-mat-022",
+      "type": "type_answer",
+      "topic": "g4-math-fractions",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Ile to jest 1/4 z 20?",
+      "answer": [
+        "5"
+      ],
+      "numeric": true,
+      "explanation": "Żeby obliczyć 1/4 liczby, dzielimy ją na 4 równe części: 20 : 4 = 5."
+    },
+    {
+      "id": "r4-mat-023",
+      "type": "single_choice",
+      "topic": "g4-math-fractions",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Który ułamek jest największy?",
+      "options": [
+        "7/9",
+        "2/9",
+        "5/9",
+        "4/9"
+      ],
+      "answer": 0,
+      "explanation": "Gdy mianowniki są równe, większy jest ułamek o większym liczniku. 7 jest największe, więc 7/9 jest największym ułamkiem."
+    },
+    {
+      "id": "r4-mat-024",
+      "type": "type_answer",
+      "topic": "g4-math-rect",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Prostokąt ma boki długości 7 cm i 4 cm. Oblicz jego obwód.",
+      "answer": [
+        "22"
+      ],
+      "numeric": true,
+      "unit": "cm",
+      "explanation": "Obwód to suma długości wszystkich boków: 7 + 4 + 7 + 4 = 22 cm, czyli 2 · 7 + 2 · 4."
+    },
+    {
+      "id": "r4-mat-025",
+      "type": "type_answer",
+      "topic": "g4-math-rect",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Obwód kwadratu wynosi 36 cm. Jaką długość ma jego bok?",
+      "answer": [
+        "9"
+      ],
+      "numeric": true,
+      "unit": "cm",
+      "explanation": "Kwadrat ma 4 równe boki, więc bok = 36 : 4 = 9 cm."
+    },
+    {
+      "id": "r4-mat-026",
+      "type": "word_problem",
+      "topic": "g4-math-rect",
+      "difficulty": 2,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Ogródek ma kształt prostokąta o wymiarach 12 m i 5 m. Metr siatki na ogrodzenie kosztuje 10 zł.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ile metrów siatki potrzeba, aby ogrodzić cały ogródek?",
+          "answer": "34",
+          "numeric": true,
+          "unit": "m"
+        },
+        {
+          "label": "b",
+          "prompt": "Ile będzie kosztować ta siatka?",
+          "answer": "340",
+          "numeric": true,
+          "unit": "zł"
+        }
+      ],
+      "steps": [
+        "Obwód: 2 · 12 + 2 · 5 = 24 + 10 = 34 m.",
+        "Koszt: 34 · 10 zł = 340 zł."
+      ],
+      "explanation": "Długość ogrodzenia to obwód prostokąta. Koszt to obwód pomnożony przez cenę jednego metra."
+    },
+    {
+      "id": "r4-mat-027",
+      "type": "match_pairs",
+      "topic": "g4-math-angles",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Połącz rodzaj kąta z jego miarą.",
+      "pairs": [
+        [
+          "kąt ostry",
+          "mniej niż 90°"
+        ],
+        [
+          "kąt prosty",
+          "dokładnie 90°"
+        ],
+        [
+          "kąt rozwarty",
+          "więcej niż 90°, mniej niż 180°"
+        ],
+        [
+          "kąt półpełny",
+          "dokładnie 180°"
+        ]
+      ],
+      "explanation": "Punktem odniesienia jest kąt prosty (90°): ostry jest od niego mniejszy, rozwarty – większy, ale mniejszy od półpełnego (180°)."
+    },
+    {
+      "id": "r4-mat-028",
+      "type": "single_choice",
+      "topic": "g4-math-angles",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Kąt o mierze 125° to kąt:",
+      "options": [
+        "rozwarty",
+        "ostry",
+        "prosty",
+        "półpełny"
+      ],
+      "answer": 0,
+      "explanation": "125° jest większe od 90°, ale mniejsze od 180°, więc to kąt rozwarty."
+    },
+    {
+      "id": "r4-mat-029",
+      "type": "true_false",
+      "topic": "g4-math-lines",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Oceń, czy zdania są prawdziwe.",
+      "statements": [
+        {
+          "text": "Odcinek ma dwa końce.",
+          "answer": true
+        },
+        {
+          "text": "Prosta ma początek i koniec.",
+          "answer": false
+        },
+        {
+          "text": "Dwie proste równoległe nie mają punktu wspólnego.",
+          "answer": true
+        }
+      ],
+      "explanation": "Odcinek jest ograniczony dwoma punktami (końcami). Prosta jest nieskończona w obie strony. Proste równoległe nigdy się nie przecinają."
+    },
+    {
+      "id": "r4-mat-030",
+      "type": "single_choice",
+      "topic": "g4-math-angles",
+      "difficulty": 1,
+      "grade": 4,
+      "semester": 2,
+      "prompt": "Jaki kąt tworzą wskazówki zegara o godzinie 3:00?",
+      "options": [
+        "prosty",
+        "ostry",
+        "rozwarty",
+        "półpełny"
+      ],
+      "answer": 0,
+      "explanation": "O 3:00 duża wskazówka pokazuje 12, a mała 3 – to ćwierć tarczy, czyli 360° : 4 = 90°, kąt prosty."
+    }
+  ]
+}

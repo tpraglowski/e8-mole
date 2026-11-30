@@ -1,0 +1,611 @@
+{
+  "id": "review-g5-english",
+  "grade": 5,
+  "subject": "english",
+  "title": "Powtórka z klasy 5 – język angielski",
+  "topics": {
+    "g5-eng-tenses": "Present Simple i Present Continuous",
+    "g5-eng-food": "Countable/uncountable: some/any, much/many",
+    "g5-eng-comparatives": "Stopniowanie przymiotników",
+    "g5-eng-past": "Past Simple: „to be” i czasowniki regularne",
+    "g5-eng-home": "Obowiązki domowe, sport, pogoda",
+    "g5-eng-town": "Zawody, sklepy, kierunki",
+    "g5-eng-health": "Zdrowie i wakacje"
+  },
+  "questions": [
+    {
+      "id": "r5-eng-001",
+      "type": "single_choice",
+      "topic": "g5-eng-tenses",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę czasownika.",
+      "prompt": "She ___ to school every day.",
+      "options": [
+        "goes",
+        "go",
+        "is going",
+        "going"
+      ],
+      "answer": 0,
+      "explanation": "„Every day” oznacza czynność powtarzającą się – Present Simple. W 3. osobie (she) dodajemy -es: goes."
+    },
+    {
+      "id": "r5-eng-002",
+      "type": "single_choice",
+      "topic": "g5-eng-tenses",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę czasownika.",
+      "prompt": "Look! The children ___ in the garden.",
+      "options": [
+        "are playing",
+        "play",
+        "plays",
+        "is playing"
+      ],
+      "answer": 0,
+      "explanation": "„Look!” pokazuje, że coś dzieje się teraz – Present Continuous. „Children” to liczba mnoga, więc „are playing”."
+    },
+    {
+      "id": "r5-eng-003",
+      "type": "fill_gap",
+      "topic": "g5-eng-tenses",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Uzupełnij zdanie właściwymi formami czasownika „drink”.",
+      "prompt": "I usually ___ tea, but today I ___ coffee.",
+      "answer": [
+        "drink",
+        "am drinking"
+      ],
+      "gaps": [
+        [
+          "drink",
+          "am drinking",
+          "drinks"
+        ],
+        [
+          "am drinking",
+          "drink",
+          "drinks"
+        ]
+      ],
+      "explanation": "„Usually” – nawyk, więc Present Simple (drink). „Today” w kontraście do zwyczaju – coś dzieje się teraz, więc Present Continuous (am drinking)."
+    },
+    {
+      "id": "r5-eng-004",
+      "type": "true_false",
+      "topic": "g5-eng-tenses",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Czy zdanie jest poprawne gramatycznie?",
+      "prompt": "He don't like pizza.",
+      "answer": false,
+      "explanation": "Z he/she/it przeczenie w Present Simple tworzymy z „doesn't”: He doesn't like pizza."
+    },
+    {
+      "id": "r5-eng-005",
+      "type": "single_choice",
+      "topic": "g5-eng-tenses",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz brakujące słowo.",
+      "prompt": "What ___ you doing now?",
+      "options": [
+        "are",
+        "do",
+        "does",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "„Now” – Present Continuous: am/is/are + czasownik z -ing. Z „you” używamy „are”."
+    },
+    {
+      "id": "r5-eng-006",
+      "type": "order_words",
+      "topic": "g5-eng-tenses",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "lang": "pl",
+      "instruction": "Ułóż to zdanie po angielsku.",
+      "prompt": "Ona zwykle wstaje o siódmej.",
+      "answer": [
+        "She",
+        "usually",
+        "gets",
+        "up",
+        "at",
+        "seven"
+      ],
+      "explanation": "Przysłówek częstotliwości (usually) stoi przed czasownikiem. Z „she” dodajemy -s: gets up. Godzina: at seven."
+    },
+    {
+      "id": "r5-eng-007",
+      "type": "single_choice",
+      "topic": "g5-eng-tenses",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Które zdanie jest poprawne?",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "I always have breakfast at 7.",
+        "I have always breakfast at 7.",
+        "I always has breakfast at 7.",
+        "I am always have breakfast at 7."
+      ],
+      "answer": 0,
+      "explanation": "Przysłówek „always” stoi przed zwykłym czasownikiem (have). Z „I” nie dodajemy -s."
+    },
+    {
+      "id": "r5-eng-008",
+      "type": "single_choice",
+      "topic": "g5-eng-food",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz brakujące słowo.",
+      "prompt": "There isn't ___ milk in the fridge.",
+      "options": [
+        "any",
+        "some",
+        "a",
+        "many"
+      ],
+      "answer": 0,
+      "explanation": "W przeczeniach i pytaniach używamy „any”. „Milk” jest niepoliczalne, więc nie pasuje „a” ani „many”."
+    },
+    {
+      "id": "r5-eng-009",
+      "type": "fill_gap",
+      "topic": "g5-eng-food",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Uzupełnij luki słowami „some” lub „any”.",
+      "prompt": "Can I have ___ water, please? There aren't ___ eggs left.",
+      "answer": [
+        "some",
+        "any"
+      ],
+      "gaps": [
+        [
+          "some",
+          "any"
+        ],
+        [
+          "some",
+          "any"
+        ]
+      ],
+      "explanation": "W prośbach i propozycjach używamy „some”, choć to pytanie. W przeczeniach – „any”."
+    },
+    {
+      "id": "r5-eng-010",
+      "type": "multiple_choice",
+      "topic": "g5-eng-food",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Zaznacz rzeczowniki niepoliczalne.",
+      "prompt": "Which nouns are uncountable?",
+      "options": [
+        "bread",
+        "rice",
+        "water",
+        "apple",
+        "egg"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chleba, ryżu i wody nie liczymy na sztuki (nie mówimy „two breads”). Jabłka i jajka możemy policzyć."
+    },
+    {
+      "id": "r5-eng-011",
+      "type": "single_choice",
+      "topic": "g5-eng-food",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz brakujące słowo.",
+      "prompt": "How ___ sugar do you need?",
+      "options": [
+        "much",
+        "many",
+        "any",
+        "some"
+      ],
+      "answer": 0,
+      "explanation": "„Sugar” jest niepoliczalny, więc pytamy „How much?”. „How many?” stosujemy z rzeczownikami policzalnymi."
+    },
+    {
+      "id": "r5-eng-012",
+      "type": "type_answer",
+      "topic": "g5-eng-comparatives",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz stopień wyższy przymiotnika.",
+      "prompt": "big → ___",
+      "answer": [
+        "bigger"
+      ],
+      "numeric": false,
+      "explanation": "Krótki przymiotnik zakończony na samogłoskę + spółgłoskę podwaja ostatnią literę: big – bigger."
+    },
+    {
+      "id": "r5-eng-013",
+      "type": "type_answer",
+      "topic": "g5-eng-comparatives",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz stopień wyższy przymiotnika.",
+      "prompt": "happy → ___",
+      "answer": [
+        "happier"
+      ],
+      "numeric": false,
+      "explanation": "Gdy przymiotnik kończy się na -y, zamieniamy -y na -i i dodajemy -er: happier."
+    },
+    {
+      "id": "r5-eng-014",
+      "type": "single_choice",
+      "topic": "g5-eng-comparatives",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "My sister is ___ than me.",
+      "options": [
+        "older",
+        "more old",
+        "oldest",
+        "the older"
+      ],
+      "answer": 0,
+      "explanation": "Krótkie przymiotniki stopniujemy przez -er, a porównując dwie osoby, dodajemy „than”: older than."
+    },
+    {
+      "id": "r5-eng-015",
+      "type": "single_choice",
+      "topic": "g5-eng-comparatives",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę.",
+      "prompt": "This book is ___ than that one.",
+      "options": [
+        "more interesting",
+        "interestinger",
+        "most interesting",
+        "more interestinger"
+      ],
+      "answer": 0,
+      "explanation": "Długie przymiotniki (np. interesting) stopniujemy za pomocą „more”: more interesting."
+    },
+    {
+      "id": "r5-eng-016",
+      "type": "type_answer",
+      "topic": "g5-eng-comparatives",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz stopień wyższy przymiotnika.",
+      "prompt": "bad → ___",
+      "answer": [
+        "worse"
+      ],
+      "numeric": false,
+      "explanation": "„Bad” stopniuje się nieregularnie: bad – worse – the worst."
+    },
+    {
+      "id": "r5-eng-017",
+      "type": "single_choice",
+      "topic": "g5-eng-past",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę czasownika „to be”.",
+      "prompt": "Yesterday I ___ at home all day.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "„Yesterday” – czas przeszły. Z „I” (oraz he/she/it) używamy „was”."
+    },
+    {
+      "id": "r5-eng-018",
+      "type": "single_choice",
+      "topic": "g5-eng-past",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz poprawną formę czasownika „to be”.",
+      "prompt": "They ___ at the cinema last night.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Z „you, we, they” w czasie przeszłym używamy „were”."
+    },
+    {
+      "id": "r5-eng-019",
+      "type": "type_answer",
+      "topic": "g5-eng-past",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz formę czasu Past Simple.",
+      "prompt": "play → ___",
+      "answer": [
+        "played"
+      ],
+      "numeric": false,
+      "explanation": "Czasowniki regularne w Past Simple dostają końcówkę -ed: play – played."
+    },
+    {
+      "id": "r5-eng-020",
+      "type": "type_answer",
+      "topic": "g5-eng-past",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz formę czasu Past Simple.",
+      "prompt": "study → ___",
+      "answer": [
+        "studied"
+      ],
+      "numeric": false,
+      "explanation": "Gdy czasownik kończy się na spółgłoskę + y, zamieniamy y na i i dodajemy -ed: studied."
+    },
+    {
+      "id": "r5-eng-021",
+      "type": "fill_gap",
+      "topic": "g5-eng-past",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wpisz czasownik „visit” w czasie Past Simple.",
+      "prompt": "We ___ our grandma last Sunday.",
+      "answer": [
+        "visited"
+      ],
+      "gaps": [
+        null
+      ],
+      "explanation": "„Last Sunday” to przeszłość, więc Past Simple: visit + -ed = visited. Forma jest taka sama dla wszystkich osób."
+    },
+    {
+      "id": "r5-eng-022",
+      "type": "match_pairs",
+      "topic": "g5-eng-home",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "prompt": "Połącz obowiązki domowe z tłumaczeniem.",
+      "pairs": [
+        [
+          "take out the rubbish",
+          "wynosić śmieci"
+        ],
+        [
+          "make the bed",
+          "ścielić łóżko"
+        ],
+        [
+          "do the washing-up",
+          "zmywać naczynia"
+        ],
+        [
+          "vacuum the floor",
+          "odkurzać podłogę"
+        ]
+      ],
+      "explanation": "To typowe „household chores”. Zwróć uwagę: łóżko się „robi” – make the bed."
+    },
+    {
+      "id": "r5-eng-023",
+      "type": "flashcard",
+      "topic": "g5-eng-home",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "prompt": "lay the table",
+      "back": "nakrywać do stołu",
+      "explanation": "„Lay the table” – przygotować stół do posiłku. Odwrotność to „clear the table” – sprzątnąć ze stołu."
+    },
+    {
+      "id": "r5-eng-024",
+      "type": "single_choice",
+      "topic": "g5-eng-home",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz czasownik, który pasuje do „football”.",
+      "prompt": "I ___ football every Saturday.",
+      "options": [
+        "play",
+        "go",
+        "do",
+        "make"
+      ],
+      "answer": 0,
+      "explanation": "Z grami zespołowymi z piłką używamy „play”: play football, play basketball. „Go” łączymy z -ing (go swimming)."
+    },
+    {
+      "id": "r5-eng-025",
+      "type": "single_choice",
+      "topic": "g5-eng-home",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 1,
+      "lang": "en",
+      "instruction": "Wybierz słowo opisujące pogodę.",
+      "prompt": "It's ___ today. Take an umbrella!",
+      "options": [
+        "rainy",
+        "sunny",
+        "hot",
+        "snowy"
+      ],
+      "answer": 0,
+      "explanation": "Parasol (umbrella) bierzemy, gdy pada deszcz – rainy."
+    },
+    {
+      "id": "r5-eng-026",
+      "type": "match_pairs",
+      "topic": "g5-eng-town",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Połącz zawody z tłumaczeniem.",
+      "pairs": [
+        [
+          "doctor",
+          "lekarz"
+        ],
+        [
+          "firefighter",
+          "strażak"
+        ],
+        [
+          "vet",
+          "weterynarz"
+        ],
+        [
+          "shop assistant",
+          "sprzedawca"
+        ],
+        [
+          "cook",
+          "kucharz"
+        ]
+      ],
+      "explanation": "Uwaga: „cook” to kucharz, a „cooker” – kuchenka!"
+    },
+    {
+      "id": "r5-eng-027",
+      "type": "single_choice",
+      "topic": "g5-eng-town",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Gdzie kupisz chleb?",
+      "prompt": "You can buy bread at the ___.",
+      "options": [
+        "baker's",
+        "chemist's",
+        "butcher's",
+        "newsagent's"
+      ],
+      "answer": 0,
+      "explanation": "Baker's – piekarnia, chemist's – drogeria/apteka, butcher's – sklep mięsny, newsagent's – kiosk z gazetami."
+    },
+    {
+      "id": "r5-eng-028",
+      "type": "match_pairs",
+      "topic": "g5-eng-town",
+      "difficulty": 2,
+      "grade": 5,
+      "semester": 2,
+      "prompt": "Połącz wskazówki dojazdu z tłumaczeniem.",
+      "pairs": [
+        [
+          "turn left",
+          "skręć w lewo"
+        ],
+        [
+          "go straight on",
+          "idź prosto"
+        ],
+        [
+          "next to",
+          "obok"
+        ],
+        [
+          "opposite",
+          "naprzeciwko"
+        ]
+      ],
+      "explanation": "Tych wyrażeń używamy, pytając o drogę i jej udzielając, np. „The bank is opposite the park.”"
+    },
+    {
+      "id": "r5-eng-029",
+      "type": "single_choice",
+      "topic": "g5-eng-health",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "en",
+      "instruction": "Wybierz dolegliwość pasującą do opisu.",
+      "prompt": "I've got a ___. My head hurts.",
+      "options": [
+        "headache",
+        "toothache",
+        "stomachache",
+        "sore throat"
+      ],
+      "answer": 0,
+      "explanation": "Head – głowa, więc ból głowy to headache. Toothache – ból zęba, stomachache – ból brzucha, sore throat – ból gardła."
+    },
+    {
+      "id": "r5-eng-030",
+      "type": "type_answer",
+      "topic": "g5-eng-health",
+      "difficulty": 1,
+      "grade": 5,
+      "semester": 2,
+      "lang": "pl",
+      "instruction": "Przetłumacz na angielski.",
+      "prompt": "wakacje",
+      "answer": [
+        "holidays",
+        "holiday",
+        "the holidays",
+        "vacation"
+      ],
+      "numeric": false,
+      "explanation": "W brytyjskim angielskim wakacje to „holidays” (on holiday – na wakacjach). Amerykanie mówią „vacation”."
+    }
+  ]
+}
