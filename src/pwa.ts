@@ -28,3 +28,15 @@ export async function promptInstall() {
   await deferred.userChoice;
   deferred = null;
 }
+
+/** iPhone/iPad: Safari nie ma przycisku instalacji – pokazujemy instrukcję. */
+export function iosInstallHint(): boolean {
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const standalone = (navigator as any).standalone === true || matchMedia('(display-mode: standalone)').matches;
+  return ios && !standalone && localStorage.getItem('e8mole:ios-hint-hidden') !== '1';
+}
+
+export function hideIosHint() {
+  localStorage.setItem('e8mole:ios-hint-hidden', '1');
+}

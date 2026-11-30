@@ -21,4 +21,6 @@ fs.writeFileSync('public/favicon.svg', mole(false).replace(' width="512" height=
 await sharp(Buffer.from(mole('round'))).resize(192, 192).png().toFile('public/icons/icon-192.png');
 await sharp(Buffer.from(mole('round'))).resize(512, 512).png().toFile('public/icons/icon-512.png');
 await sharp(Buffer.from(mole('mask'))).resize(512, 512).png().toFile('public/icons/icon-512-maskable.png');
+// iPhone: ikona 180×180 bez przezroczystości (iOS sam zaokrągla rogi).
+await sharp(Buffer.from(mole('mask'))).resize(180, 180).png().toFile('public/icons/apple-touch-icon.png');
 console.log('Ikony gotowe.');

@@ -17,7 +17,7 @@ import { daysBetween, h, isoWeek, plural, SUBJECT_NAMES, today } from '../../uti
 import { go, register } from '../app';
 import { icon } from '../icons';
 import { dailyQuestionId, dueCount, recapIds, startLesson } from './lesson';
-import { installPromptAvailable, promptInstall } from '../../pwa';
+import { hideIosHint, installPromptAvailable, iosInstallHint, promptInstall } from '../../pwa';
 
 register('home', (root) => {
   const s = state();
@@ -103,6 +103,16 @@ function examCard(): HTMLElement {
 }
 
 function installCard(): HTMLElement | null {
+  if (iosInstallHint()) {
+    // iPhone/iPad: instalacja tylko ręcznie z menu Udostępnij w Safari.
+    const card: HTMLElement = h('div', { class: 'home-card soft' },
+      h('span', { html: icon('install') }),
+      h('span', null, h('b', null, 'E8 Mole na ekranie głównym: '),
+        'w Safari stuknij Udostępnij (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”.'),
+      h('button', { type: 'button', class: 'icon-btn small', 'aria-label': 'Ukryj podpowiedź', html: icon('close', 16),
+        onclick: () => { hideIosHint(); card.remove(); } }));
+    return card;
+  }
   if (!installPromptAvailable()) return null;
   return h('button', { type: 'button', class: 'home-card soft', onclick: () => promptInstall() },
     h('span', { html: icon('install') }), 'Zainstaluj E8 Mole na ekranie głównym – działa też bez internetu.');
