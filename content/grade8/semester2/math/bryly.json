@@ -1,0 +1,1188 @@
+{
+  "id": "g8s2-mat-bryly",
+  "grade": 8,
+  "semester": 2,
+  "subject": "math",
+  "order": 2,
+  "title": "Twierdzenie Pitagorasa i bryły",
+  "theme": "Piaskowa Piramida",
+  "minigame": "boss",
+  "boss": "Strażnik Piramidy",
+  "topics": {
+    "pythagoras": "Twierdzenie Pitagorasa",
+    "solids-build": "Budowa brył",
+    "solids-volume": "Objętość brył",
+    "solids-area": "Pole powierzchni brył",
+    "solids-diagonals": "Przekątne i Pitagoras w bryłach",
+    "solids-word": "Zadania tekstowe z bryłami"
+  },
+  "story": "Strażnik Piramidy przez całą walkę mierzył krawędzie i liczył ściany, ale żadne obliczenie nie uszło Twojej uwadze. Gdy ostatnia przekątna zgodziła się z twierdzeniem Pitagorasa, kamienne drzwi u podstawy piramidy rozsunęły się ze zgrzytem.\n\nW środku, na idealnie kwadratowym postumencie, leżała przedostatnia strona Atlasu. Widać na niej port pełen statków i skrzyń z pocztówkami ze wszystkich stron świata. Stamtąd już tylko krok do ostatniej strony…",
+  "card": {
+    "name": "Złota Piramida",
+    "fact": "Piramida Cheopsa w Gizie ma kształt ostrosłupa prawidłowego czworokątnego. Przez ponad 3800 lat była najwyższą budowlą wzniesioną przez człowieka.",
+    "art": "pyramid"
+  },
+  "lessons": [
+    {
+      "id": "mat-sol-l1",
+      "type": "regular",
+      "title": "Twierdzenie Pitagorasa",
+      "intro": {
+        "title": "a² + b² = c²",
+        "text": "W trójkącie prostokątnym suma kwadratów przyprostokątnych jest równa kwadratowi przeciwprostokątnej: a² + b² = c².\n• Przeciwprostokątna leży naprzeciw kąta prostego i jest najdłuższa.\n• Trójki pitagorejskie: 3, 4, 5; 5, 12, 13; 8, 15, 17.\n• Przekątna kwadratu o boku a: a√2. Wysokość trójkąta równobocznego: a√3/2."
+      },
+      "questions": [
+        {
+          "id": "mat-sol-001",
+          "type": "single_choice",
+          "topic": "pythagoras",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przyprostokątne trójkąta prostokątnego mają długości 6 i 8. Ile wynosi przeciwprostokątna?",
+          "options": [
+            "10",
+            "14",
+            "12",
+            "48"
+          ],
+          "answer": 0,
+          "explanation": "6² + 8² = 36 + 64 = 100, a √100 = 10. Pułapka: 6 + 8 = 14 – długości się nie dodaje, dodaje się kwadraty."
+        },
+        {
+          "id": "mat-sol-002",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przyprostokątne trójkąta prostokątnego mają długości 5 i 12. Oblicz długość przeciwprostokątnej.",
+          "answer": [
+            "13"
+          ],
+          "explanation": "5² + 12² = 25 + 144 = 169, więc c = √169 = 13. To znana trójka pitagorejska: 5, 12, 13."
+        },
+        {
+          "id": "mat-sol-003",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeciwprostokątna trójkąta prostokątnego ma długość 25, a jedna z przyprostokątnych – 7. Oblicz długość drugiej przyprostokątnej.",
+          "answer": [
+            "24"
+          ],
+          "explanation": "b² = 25² − 7² = 625 − 49 = 576, więc b = √576 = 24. Szukając przyprostokątnej, odejmujemy kwadraty."
+        },
+        {
+          "id": "mat-sol-004",
+          "type": "true_false",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Trójkąt o bokach 4, 5 i 6 jest prostokątny.",
+          "answer": false,
+          "explanation": "Fałsz. Sprawdzamy twierdzenie odwrotne: 4² + 5² = 16 + 25 = 41, a 6² = 36. Skoro 41 ≠ 36, trójkąt nie jest prostokątny."
+        },
+        {
+          "id": "mat-sol-005",
+          "type": "multiple_choice",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz trójki liczb, które mogą być długościami boków trójkąta prostokątnego.",
+          "options": [
+            "3, 4, 5",
+            "8, 15, 17",
+            "5, 6, 7",
+            "9, 12, 15",
+            "2, 3, 4"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "3² + 4² = 25 = 5²; 8² + 15² = 64 + 225 = 289 = 17²; 9² + 12² = 81 + 144 = 225 = 15². Dla 5, 6, 7: 25 + 36 = 61 ≠ 49, a dla 2, 3, 4: 4 + 9 = 13 ≠ 16."
+        },
+        {
+          "id": "mat-sol-006",
+          "type": "single_choice",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile wynosi długość przekątnej kwadratu o boku 5?",
+          "options": [
+            "5√2",
+            "10",
+            "25",
+            "5√3"
+          ],
+          "answer": 0,
+          "explanation": "d² = 5² + 5² = 50, więc d = √50 = 5√2. Ogólnie przekątna kwadratu o boku a to a√2."
+        },
+        {
+          "id": "mat-sol-007",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz wysokość trójkąta równobocznego o boku 6. Wynik zapisz w postaci z pierwiastkiem, np. 2√5.",
+          "answer": [
+            "3√3",
+            "3*√3",
+            "3 √3",
+            "3·√3",
+            "√27"
+          ],
+          "numeric": false,
+          "explanation": "Wysokość dzieli trójkąt na dwa trójkąty prostokątne o przyprostokątnej 3 i przeciwprostokątnej 6: h² = 36 − 9 = 27, h = √27 = 3√3. Wzór: h = a√3/2."
+        },
+        {
+          "id": "mat-sol-008",
+          "type": "fill_gap",
+          "topic": "pythagoras",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W trójkącie prostokątnym o przyprostokątnych a i b oraz przeciwprostokątnej c zachodzi równość: a² + b² = ___",
+          "answer": [
+            "c²"
+          ],
+          "gaps": [
+            [
+              "c²",
+              "2c",
+              "c",
+              "(a + b)²"
+            ]
+          ],
+          "explanation": "To treść twierdzenia Pitagorasa: suma kwadratów przyprostokątnych równa się kwadratowi przeciwprostokątnej."
+        },
+        {
+          "id": "mat-sol-009",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Drabina o długości 5 m jest oparta o ścianę. Jej dolny koniec stoi 3 m od ściany. Na jakiej wysokości drabina dotyka ściany?",
+          "answer": [
+            "4"
+          ],
+          "unit": "m",
+          "explanation": "Drabina to przeciwprostokątna: h² = 5² − 3² = 25 − 9 = 16, więc h = 4 m."
+        },
+        {
+          "id": "mat-sol-010",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Prostokąt ma boki 9 cm i 12 cm. Oblicz długość jego przekątnej.",
+          "answer": [
+            "15"
+          ],
+          "unit": "cm",
+          "explanation": "d² = 9² + 12² = 81 + 144 = 225, więc d = 15 cm (trójka 3, 4, 5 pomnożona przez 3)."
+        },
+        {
+          "id": "mat-sol-011",
+          "type": "single_choice",
+          "topic": "pythagoras",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaka jest odległość między punktami A = (1, 2) i B = (4, 6) w układzie współrzędnych?",
+          "options": [
+            "5",
+            "7",
+            "√7",
+            "25"
+          ],
+          "answer": 0,
+          "explanation": "Różnica współrzędnych x: 4 − 1 = 3, różnica y: 6 − 2 = 4. Odległość = √(3² + 4²) = √25 = 5."
+        },
+        {
+          "id": "mat-sol-012",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przekątne rombu mają długości 12 i 16. Oblicz długość boku rombu.",
+          "answer": [
+            "10"
+          ],
+          "explanation": "Przekątne rombu przecinają się pod kątem prostym i dzielą się na połowy: 6 i 8. Bok = √(36 + 64) = √100 = 10."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l2",
+      "type": "regular",
+      "title": "Graniastosłupy i ostrosłupy",
+      "intro": {
+        "title": "Policz ściany, krawędzie, wierzchołki",
+        "text": "Graniastosłup n-kątny ma 2 podstawy i n ścian bocznych (prostokątów):\n• wierzchołki: 2n, krawędzie: 3n, ściany: n + 2.\nOstrosłup n-kątny ma 1 podstawę i n ścian bocznych (trójkątów):\n• wierzchołki: n + 1, krawędzie: 2n, ściany: n + 1."
+      },
+      "questions": [
+        {
+          "id": "mat-sol-013",
+          "type": "single_choice",
+          "topic": "solids-build",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile krawędzi ma graniastosłup sześciokątny?",
+          "options": [
+            "18",
+            "12",
+            "6",
+            "24"
+          ],
+          "answer": 0,
+          "explanation": "Graniastosłup n-kątny ma 3n krawędzi: n w dolnej podstawie, n w górnej i n bocznych. 3 · 6 = 18."
+        },
+        {
+          "id": "mat-sol-014",
+          "type": "type_answer",
+          "topic": "solids-build",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile wierzchołków ma ostrosłup pięciokątny?",
+          "answer": [
+            "6"
+          ],
+          "explanation": "Ostrosłup n-kątny ma n + 1 wierzchołków: n w podstawie i jeden wierzchołek na górze. 5 + 1 = 6."
+        },
+        {
+          "id": "mat-sol-015",
+          "type": "match_pairs",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz bryłę z liczbą jej ścian.",
+          "pairs": [
+            [
+              "czworościan",
+              "4 ściany"
+            ],
+            [
+              "graniastosłup trójkątny",
+              "5 ścian"
+            ],
+            [
+              "sześcian",
+              "6 ścian"
+            ],
+            [
+              "graniastosłup ośmiokątny",
+              "10 ścian"
+            ]
+          ],
+          "explanation": "Czworościan (ostrosłup trójkątny): 3 + 1 = 4. Graniastosłup trójkątny: 3 + 2 = 5. Sześcian: 6. Graniastosłup ośmiokątny: 8 + 2 = 10."
+        },
+        {
+          "id": "mat-sol-016",
+          "type": "true_false",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Każdy ostrosłup ma tyle samo ścian co wierzchołków.",
+          "answer": true,
+          "explanation": "Prawda. Ostrosłup n-kątny ma n + 1 ścian (podstawa i n ścian bocznych) oraz n + 1 wierzchołków."
+        },
+        {
+          "id": "mat-sol-017",
+          "type": "type_answer",
+          "topic": "solids-build",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Graniastosłup ma 24 krawędzie. Ile ma ścian?",
+          "answer": [
+            "10"
+          ],
+          "explanation": "3n = 24, więc n = 8 – to graniastosłup ośmiokątny. Ścian: n + 2 = 10."
+        },
+        {
+          "id": "mat-sol-018",
+          "type": "single_choice",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ostrosłup ma 10 krawędzi. Jaki wielokąt jest jego podstawą?",
+          "options": [
+            "pięciokąt",
+            "dziesięciokąt",
+            "sześciokąt",
+            "czworokąt"
+          ],
+          "answer": 0,
+          "explanation": "Ostrosłup n-kątny ma 2n krawędzi. 2n = 10, więc n = 5 – podstawą jest pięciokąt."
+        },
+        {
+          "id": "mat-sol-019",
+          "type": "multiple_choice",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz zdania prawdziwe o sześcianie.",
+          "options": [
+            "Ma 12 krawędzi.",
+            "Wszystkie jego ściany są kwadratami.",
+            "Ma 6 wierzchołków.",
+            "Jest graniastosłupem prawidłowym czworokątnym."
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Sześcian ma 12 krawędzi, 8 wierzchołków (nie 6!) i 6 ścian – przystających kwadratów. Jest graniastosłupem prawidłowym czworokątnym, w którym wysokość równa się krawędzi podstawy."
+        },
+        {
+          "id": "mat-sol-020",
+          "type": "single_choice",
+          "topic": "solids-build",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Z czego składa się siatka ostrosłupa prawidłowego czworokątnego?",
+          "options": [
+            "z kwadratu i czterech przystających trójkątów równoramiennych",
+            "z dwóch kwadratów i czterech prostokątów",
+            "z kwadratu i czterech prostokątów",
+            "z czterech trójkątów"
+          ],
+          "answer": 0,
+          "explanation": "Podstawa to kwadrat, a ściany boczne to cztery przystające trójkąty równoramienne."
+        },
+        {
+          "id": "mat-sol-021",
+          "type": "fill_gap",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Graniastosłup n-kątny ma ___ wierzchołków, ___ krawędzi i ___ ścian.",
+          "answer": [
+            "2n",
+            "3n",
+            "n + 2"
+          ],
+          "gaps": [
+            [
+              "2n",
+              "n + 1",
+              "3n"
+            ],
+            [
+              "3n",
+              "2n",
+              "n + 2"
+            ],
+            [
+              "n + 2",
+              "n + 1",
+              "2n"
+            ]
+          ],
+          "explanation": "Wierzchołki: n w każdej z dwóch podstaw → 2n. Krawędzie: 2n w podstawach + n bocznych → 3n. Ściany: 2 podstawy + n bocznych → n + 2."
+        },
+        {
+          "id": "mat-sol-022",
+          "type": "true_false",
+          "topic": "solids-build",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Prostopadłościan, którego wszystkie krawędzie mają tę samą długość, jest sześcianem.",
+          "answer": true,
+          "explanation": "Prawda. Jeśli wszystkie krawędzie są równe, każda ściana jest kwadratem – to sześcian."
+        },
+        {
+          "id": "mat-sol-023",
+          "type": "single_choice",
+          "topic": "solids-build",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Co jest podstawą graniastosłupa prawidłowego trójkątnego?",
+          "options": [
+            "trójkąt równoboczny",
+            "trójkąt prostokątny",
+            "dowolny trójkąt",
+            "trójkąt równoramienny o kącie rozwartym"
+          ],
+          "answer": 0,
+          "explanation": "„Prawidłowy” oznacza, że podstawa jest wielokątem foremnym. Foremny trójkąt to trójkąt równoboczny."
+        },
+        {
+          "id": "mat-sol-024",
+          "type": "flashcard",
+          "topic": "solids-build",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "ostrosłup prawidłowy",
+          "back": "ostrosłup, którego podstawą jest wielokąt foremny, a spodek wysokości leży w środku podstawy",
+          "explanation": "Przykład: ostrosłup prawidłowy czworokątny ma w podstawie kwadrat, a jego ściany boczne to przystające trójkąty równoramienne."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l3",
+      "type": "regular",
+      "title": "Objętość brył",
+      "intro": {
+        "title": "Ile się zmieści?",
+        "text": "• Graniastosłup: V = Pp · H.\n• Ostrosłup: V = 1/3 · Pp · H.\nPp – pole podstawy, H – wysokość bryły.\n• 1 dm³ = 1 litr = 1000 cm³, 1 m³ = 1000 litrów."
+      },
+      "questions": [
+        {
+          "id": "mat-sol-025",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz objętość sześcianu o krawędzi 4 cm.",
+          "answer": [
+            "64"
+          ],
+          "unit": "cm³",
+          "explanation": "V = a³ = 4 · 4 · 4 = 64 cm³."
+        },
+        {
+          "id": "mat-sol-026",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz objętość prostopadłościanu o wymiarach 3 cm × 5 cm × 8 cm.",
+          "answer": [
+            "120"
+          ],
+          "unit": "cm³",
+          "explanation": "V = a · b · c = 3 · 5 · 8 = 120 cm³."
+        },
+        {
+          "id": "mat-sol-027",
+          "type": "single_choice",
+          "topic": "solids-volume",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Którym wzorem obliczamy objętość graniastosłupa?",
+          "options": [
+            "V = Pp · H",
+            "V = 1/3 · Pp · H",
+            "V = 2 · Pp + Pb",
+            "V = Pp + H"
+          ],
+          "answer": 0,
+          "explanation": "Objętość graniastosłupa to pole podstawy razy wysokość. Wzór z 1/3 dotyczy ostrosłupa."
+        },
+        {
+          "id": "mat-sol-028",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Podstawą ostrosłupa jest kwadrat o boku 6 cm, a wysokość ostrosłupa ma 10 cm. Oblicz objętość.",
+          "answer": [
+            "120"
+          ],
+          "unit": "cm³",
+          "explanation": "Pp = 6² = 36 cm². V = 1/3 · 36 · 10 = 120 cm³."
+        },
+        {
+          "id": "mat-sol-029",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Podstawą graniastosłupa jest trójkąt prostokątny o przyprostokątnych 3 cm i 4 cm. Wysokość graniastosłupa wynosi 10 cm. Oblicz objętość.",
+          "answer": [
+            "60"
+          ],
+          "unit": "cm³",
+          "explanation": "Pole trójkąta prostokątnego: Pp = 1/2 · 3 · 4 = 6 cm². V = 6 · 10 = 60 cm³."
+        },
+        {
+          "id": "mat-sol-030",
+          "type": "true_false",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jeśli każdą krawędź sześcianu zwiększymy dwa razy, to jego objętość też wzrośnie dwa razy.",
+          "answer": false,
+          "explanation": "Fałsz. (2a)³ = 8a³ – objętość wzrośnie 8 razy, bo zwiększamy wszystkie trzy wymiary."
+        },
+        {
+          "id": "mat-sol-031",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Objętość sześcianu wynosi 125 cm³. Jaką długość ma jego krawędź?",
+          "answer": [
+            "5"
+          ],
+          "unit": "cm",
+          "explanation": "a³ = 125, a 5 · 5 · 5 = 125, więc a = 5 cm."
+        },
+        {
+          "id": "mat-sol-032",
+          "type": "single_choice",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile litrów mieści 1 m³?",
+          "options": [
+            "1000 litrów",
+            "100 litrów",
+            "10 litrów",
+            "1 000 000 litrów"
+          ],
+          "answer": 0,
+          "explanation": "1 m = 10 dm, więc 1 m³ = 10 · 10 · 10 dm³ = 1000 dm³ = 1000 litrów."
+        },
+        {
+          "id": "mat-sol-033",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Objętość ostrosłupa wynosi 48 cm³, a pole jego podstawy – 16 cm². Oblicz wysokość ostrosłupa.",
+          "answer": [
+            "9"
+          ],
+          "unit": "cm",
+          "explanation": "48 = 1/3 · 16 · H, więc 144 = 16 · H, czyli H = 9 cm."
+        },
+        {
+          "id": "mat-sol-034",
+          "type": "type_answer",
+          "topic": "solids-volume",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Akwarium ma kształt prostopadłościanu o wymiarach 50 cm × 30 cm × 40 cm. Ile litrów wody mieści?",
+          "answer": [
+            "60"
+          ],
+          "unit": "l",
+          "explanation": "V = 50 · 30 · 40 = 60 000 cm³. 1 litr = 1 dm³ = 1000 cm³, więc 60 000 cm³ = 60 litrów."
+        },
+        {
+          "id": "mat-sol-035",
+          "type": "multiple_choice",
+          "topic": "solids-volume",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz bryły, których objętość wynosi 24 cm³.",
+          "options": [
+            "prostopadłościan 2 cm × 3 cm × 4 cm",
+            "sześcian o krawędzi 3 cm",
+            "ostrosłup o polu podstawy 12 cm² i wysokości 6 cm",
+            "graniastosłup o polu podstawy 8 cm² i wysokości 3 cm",
+            "ostrosłup o polu podstawy 8 cm² i wysokości 3 cm"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "2 · 3 · 4 = 24 ✔; 3³ = 27 ✘; 1/3 · 12 · 6 = 24 ✔; 8 · 3 = 24 ✔; 1/3 · 8 · 3 = 8 ✘."
+        },
+        {
+          "id": "mat-sol-036",
+          "type": "fill_gap",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Objętość ostrosłupa jest ___ razy mniejsza niż objętość graniastosłupa o takiej samej podstawie i wysokości.",
+          "answer": [
+            "3"
+          ],
+          "numeric": true,
+          "explanation": "Wzory różnią się czynnikiem 1/3: V ostrosłupa = 1/3 · Pp · H, V graniastosłupa = Pp · H."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l4",
+      "type": "regular",
+      "title": "Pole powierzchni i przekątne",
+      "intro": {
+        "title": "Pitagoras w przestrzeni",
+        "text": "• Graniastosłup: Pc = 2 · Pp + Pb. Ostrosłup: Pc = Pp + Pb (Pb – suma pól ścian bocznych).\n• Przekątna prostopadłościanu a × b × c: d = √(a² + b² + c²). Przekątna sześcianu: a√3.\n• W ostrosłupie prawidłowym czworokątnym wysokość bryły, połowa krawędzi podstawy i wysokość ściany bocznej tworzą trójkąt prostokątny."
+      },
+      "questions": [
+        {
+          "id": "mat-sol-037",
+          "type": "type_answer",
+          "topic": "solids-area",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz pole powierzchni całkowitej sześcianu o krawędzi 3 cm.",
+          "answer": [
+            "54"
+          ],
+          "unit": "cm²",
+          "explanation": "Sześcian ma 6 ścian, każda o polu 3² = 9 cm². Pc = 6 · 9 = 54 cm²."
+        },
+        {
+          "id": "mat-sol-038",
+          "type": "type_answer",
+          "topic": "solids-area",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz pole powierzchni całkowitej prostopadłościanu o wymiarach 2 cm × 3 cm × 4 cm.",
+          "answer": [
+            "52"
+          ],
+          "unit": "cm²",
+          "explanation": "Pc = 2 · (2·3 + 2·4 + 3·4) = 2 · (6 + 8 + 12) = 2 · 26 = 52 cm²."
+        },
+        {
+          "id": "mat-sol-039",
+          "type": "single_choice",
+          "topic": "solids-diagonals",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaką długość ma przekątna sześcianu o krawędzi a?",
+          "options": [
+            "a√3",
+            "a√2",
+            "3a",
+            "a²"
+          ],
+          "answer": 0,
+          "explanation": "Przekątna ściany to a√2. Przekątna sześcianu: d² = (a√2)² + a² = 3a², więc d = a√3."
+        },
+        {
+          "id": "mat-sol-040",
+          "type": "type_answer",
+          "topic": "solids-diagonals",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz długość przekątnej prostopadłościanu o wymiarach 2 × 3 × 6.",
+          "answer": [
+            "7"
+          ],
+          "explanation": "d = √(2² + 3² + 6²) = √(4 + 9 + 36) = √49 = 7."
+        },
+        {
+          "id": "mat-sol-041",
+          "type": "type_answer",
+          "topic": "solids-diagonals",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oblicz długość przekątnej prostopadłościanu o wymiarach 3 × 4 × 12.",
+          "answer": [
+            "13"
+          ],
+          "explanation": "Przekątna podstawy: √(9 + 16) = 5. Przekątna bryły: √(5² + 12²) = √169 = 13."
+        },
+        {
+          "id": "mat-sol-042",
+          "type": "type_answer",
+          "topic": "solids-area",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6 cm, a wysokość ściany bocznej 5 cm. Oblicz pole powierzchni całkowitej.",
+          "answer": [
+            "96"
+          ],
+          "unit": "cm²",
+          "explanation": "Pp = 6² = 36 cm². Jedna ściana boczna: 1/2 · 6 · 5 = 15 cm², cztery: 60 cm². Pc = 36 + 60 = 96 cm²."
+        },
+        {
+          "id": "mat-sol-043",
+          "type": "type_answer",
+          "topic": "solids-diagonals",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ostrosłup prawidłowy czworokątny ma krawędź podstawy 6 cm i wysokość 4 cm. Oblicz wysokość ściany bocznej.",
+          "answer": [
+            "5"
+          ],
+          "unit": "cm",
+          "explanation": "Wysokość ostrosłupa (4), połowa krawędzi podstawy (3) i wysokość ściany bocznej tworzą trójkąt prostokątny: h = √(4² + 3²) = √25 = 5 cm."
+        },
+        {
+          "id": "mat-sol-044",
+          "type": "true_false",
+          "topic": "solids-area",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Pole powierzchni bocznej graniastosłupa to suma pól wszystkich jego ścian.",
+          "answer": false,
+          "explanation": "Fałsz. Pole boczne to suma pól tylko ścian bocznych. Suma pól wszystkich ścian (z podstawami) to pole powierzchni całkowitej."
+        },
+        {
+          "id": "mat-sol-045",
+          "type": "type_answer",
+          "topic": "solids-area",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Graniastosłup prawidłowy czworokątny ma krawędź podstawy 5 cm i wysokość 10 cm. Oblicz pole jego powierzchni bocznej.",
+          "answer": [
+            "200"
+          ],
+          "unit": "cm²",
+          "explanation": "Są 4 ściany boczne – prostokąty 5 cm × 10 cm. Pb = 4 · 50 = 200 cm²."
+        },
+        {
+          "id": "mat-sol-046",
+          "type": "type_answer",
+          "topic": "solids-diagonals",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przekątna sześcianu ma długość 6√3. Jaką długość ma krawędź tego sześcianu?",
+          "answer": [
+            "6"
+          ],
+          "explanation": "Przekątna sześcianu to a√3. Skoro a√3 = 6√3, to a = 6."
+        },
+        {
+          "id": "mat-sol-047",
+          "type": "match_pairs",
+          "topic": "solids-diagonals",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz wielkość związaną z sześcianem o krawędzi a z odpowiednim wzorem.",
+          "pairs": [
+            [
+              "pole powierzchni",
+              "6a²"
+            ],
+            [
+              "objętość",
+              "a³"
+            ],
+            [
+              "przekątna ściany",
+              "a√2"
+            ],
+            [
+              "przekątna sześcianu",
+              "a√3"
+            ]
+          ],
+          "explanation": "Pole: 6 ścian po a². Objętość: a³. Przekątna ściany (kwadratu): a√2. Przekątna bryły: a√3."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l5",
+      "type": "regular",
+      "title": "Bryły w zadaniach z treścią",
+      "intro": {
+        "title": "Krok po kroku",
+        "text": "Zadania z treścią rozwiązuj w krokach:\n1) narysuj bryłę i zaznacz dane,\n2) zapisz wzór,\n3) podstaw liczby z jednostkami,\n4) sprawdź, o co pytają – np. o litry, a nie o cm³."
+      },
+      "length": 6,
+      "questions": [
+        {
+          "id": "mat-sol-048",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Basen ma kształt prostopadłościanu o długości 25 m, szerokości 10 m i głębokości 2 m.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Oblicz objętość basenu.",
+              "answer": "500",
+              "unit": "m³"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile litrów wody jest w basenie, jeśli woda sięga do wysokości 1,5 m?",
+              "answer": "375000",
+              "unit": "l"
+            },
+            {
+              "label": "c",
+              "prompt": "Ile m² płytek potrzeba, by wyłożyć dno i ściany basenu?",
+              "answer": "390",
+              "unit": "m²"
+            }
+          ],
+          "steps": [
+            "V = 25 · 10 · 2 = 500 m³.",
+            "Woda do 1,5 m: 25 · 10 · 1,5 = 375 m³ = 375 000 litrów.",
+            "Dno: 25 · 10 = 250 m². Dłuższe ściany: 2 · 25 · 2 = 100 m². Krótsze ściany: 2 · 10 · 2 = 40 m².",
+            "Razem: 250 + 100 + 40 = 390 m²."
+          ],
+          "explanation": "Uważaj na jednostki: 1 m³ = 1000 litrów. Przy płytkach liczymy dno i cztery ściany – basen nie ma „sufitu”."
+        },
+        {
+          "id": "mat-sol-049",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Namiot ma kształt graniastosłupa trójkątnego leżącego na ścianie bocznej. Jego przód to trójkąt równoramienny o podstawie 3 m i ramionach 2,5 m. Namiot ma długość 4 m.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Oblicz wysokość namiotu.",
+              "answer": "2",
+              "unit": "m"
+            },
+            {
+              "label": "b",
+              "prompt": "Oblicz objętość namiotu.",
+              "answer": "12",
+              "unit": "m³"
+            },
+            {
+              "label": "c",
+              "prompt": "Ile m² materiału zużyto na dwa skośne boki namiotu (prostokąty o wymiarach 2,5 m × 4 m)?",
+              "answer": "20",
+              "unit": "m²"
+            }
+          ],
+          "steps": [
+            "Połowa podstawy: 3 : 2 = 1,5 m. h² = 2,5² − 1,5² = 6,25 − 2,25 = 4, więc h = 2 m.",
+            "Pole przodu: Pp = 1/2 · 3 · 2 = 3 m².",
+            "V = Pp · długość = 3 · 4 = 12 m³.",
+            "Boki: 2 · (2,5 · 4) = 2 · 10 = 20 m²."
+          ],
+          "explanation": "Wysokość trójkąta dzieli jego podstawę na połowy – powstaje trójkąt prostokątny 1,5; 2; 2,5 (to trójka 3, 4, 5 podzielona przez 2)."
+        },
+        {
+          "id": "mat-sol-050",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Model piramidy to ostrosłup prawidłowy czworokątny. Krawędź podstawy ma 10 cm, a wysokość ściany bocznej – 13 cm.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Oblicz wysokość ostrosłupa.",
+              "answer": "12",
+              "unit": "cm"
+            },
+            {
+              "label": "b",
+              "prompt": "Oblicz objętość ostrosłupa.",
+              "answer": "400",
+              "unit": "cm³"
+            },
+            {
+              "label": "c",
+              "prompt": "Oblicz pole powierzchni bocznej.",
+              "answer": "260",
+              "unit": "cm²"
+            }
+          ],
+          "steps": [
+            "H² = 13² − 5² = 169 − 25 = 144, więc H = 12 cm.",
+            "Pp = 10² = 100 cm². V = 1/3 · 100 · 12 = 400 cm³.",
+            "Jedna ściana boczna: 1/2 · 10 · 13 = 65 cm². Pb = 4 · 65 = 260 cm²."
+          ],
+          "explanation": "Klucz: trójkąt prostokątny z wysokością bryły H, połową krawędzi podstawy (5 cm) i wysokością ściany bocznej (13 cm) jako przeciwprostokątną."
+        },
+        {
+          "id": "mat-sol-051",
+          "type": "single_choice",
+          "topic": "solids-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Pudełko w kształcie sześcianu ma pole powierzchni całkowitej 96 cm². Jaka jest jego objętość?",
+          "options": [
+            "64 cm³",
+            "16 cm³",
+            "96 cm³",
+            "216 cm³"
+          ],
+          "answer": 0,
+          "explanation": "6a² = 96, więc a² = 16 i a = 4 cm. V = 4³ = 64 cm³. Liczba 16 to pole jednej ściany, nie objętość."
+        },
+        {
+          "id": "mat-sol-052",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Skrzynia na deszczówkę ma kształt prostopadłościanu o wymiarach 1,2 m × 0,5 m × 0,4 m.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile litrów wody mieści skrzynia?",
+              "answer": "240",
+              "unit": "l"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile 10-litrowych wiader wody potrzeba, aby ją napełnić?",
+              "answer": "24"
+            }
+          ],
+          "steps": [
+            "1,2 m = 12 dm, 0,5 m = 5 dm, 0,4 m = 4 dm.",
+            "V = 12 · 5 · 4 = 240 dm³ = 240 litrów.",
+            "240 : 10 = 24 wiadra."
+          ],
+          "explanation": "Najwygodniej zamienić metry na decymetry – wtedy wynik od razu wychodzi w dm³, czyli w litrach."
+        },
+        {
+          "id": "mat-sol-053",
+          "type": "type_answer",
+          "topic": "pythagoras",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Maszt ma wysokość 12 m. Linkę przymocowano do jego wierzchołka i do ziemi w odległości 5 m od podstawy masztu. Jaką długość ma linka?",
+          "answer": [
+            "13"
+          ],
+          "unit": "m",
+          "explanation": "Linka to przeciwprostokątna: √(12² + 5²) = √(144 + 25) = √169 = 13 m."
+        },
+        {
+          "id": "mat-sol-054",
+          "type": "true_false",
+          "topic": "solids-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń prawdziwość zdań o prostopadłościanie o wymiarach 3 cm × 4 cm × 5 cm.",
+          "statements": [
+            {
+              "text": "Suma długości wszystkich krawędzi wynosi 48 cm.",
+              "answer": true
+            },
+            {
+              "text": "Objętość wynosi 60 cm³.",
+              "answer": true
+            },
+            {
+              "text": "Pole powierzchni całkowitej wynosi 47 cm².",
+              "answer": false
+            }
+          ],
+          "explanation": "Suma krawędzi: 4 · (3 + 4 + 5) = 48 cm. V = 3 · 4 · 5 = 60 cm³. Pc = 2 · (12 + 15 + 20) = 94 cm², a nie 47 cm² – to tylko połowa."
+        },
+        {
+          "id": "mat-sol-055",
+          "type": "type_answer",
+          "topic": "solids-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile sześciennych klocków o krawędzi 2 cm zmieści się w sześciennym pudełku o krawędzi 10 cm?",
+          "answer": [
+            "125"
+          ],
+          "explanation": "W każdym kierunku zmieści się 10 : 2 = 5 klocków, więc 5 · 5 · 5 = 125. Można też podzielić objętości: 1000 : 8 = 125."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne: bryły",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w stylu egzaminu ósmoklasisty: „prawda/fałsz”, zadanie zamknięte i zadanie otwarte z kilkoma częściami. Po odpowiedzi zobaczysz rozwiązanie krok po kroku."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "mat-sol-056",
+          "type": "true_false",
+          "topic": "solids-diagonals",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń prawdziwość podanych zdań.",
+          "statements": [
+            {
+              "text": "Przekątna prostopadłościanu o wymiarach 1 × 2 × 2 ma długość 3.",
+              "answer": true
+            },
+            {
+              "text": "Graniastosłup siedmiokątny ma 14 ścian.",
+              "answer": false
+            }
+          ],
+          "points": 1,
+          "explanation": "Przekątna: √(1 + 4 + 4) = √9 = 3 – prawda. Graniastosłup siedmiokątny ma 7 + 2 = 9 ścian, a nie 14 – fałsz (14 to liczba jego wierzchołków)."
+        },
+        {
+          "id": "mat-sol-057",
+          "type": "single_choice",
+          "topic": "solids-volume",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Dokończ zdanie. Graniastosłup prawidłowy czworokątny ma wysokość 8 i objętość 200. Krawędź jego podstawy ma długość",
+          "options": [
+            "5",
+            "25",
+            "10",
+            "5√2"
+          ],
+          "answer": 0,
+          "points": 1,
+          "explanation": "V = a² · H, więc 200 = a² · 8, a² = 25, a = 5. Liczba 25 to pole podstawy, nie krawędź."
+        },
+        {
+          "id": "mat-sol-058",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Akwarium ma kształt prostopadłościanu o podstawie 40 cm × 25 cm. Wlano do niego 30 litrów wody.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Do jakiej wysokości sięga woda?",
+              "answer": "30",
+              "unit": "cm"
+            },
+            {
+              "label": "b",
+              "prompt": "Po wrzuceniu kamienia poziom wody podniósł się o 2 cm. Jaka jest objętość kamienia?",
+              "answer": "2000",
+              "unit": "cm³"
+            }
+          ],
+          "steps": [
+            "Pole podstawy: 40 · 25 = 1000 cm².",
+            "30 litrów = 30 dm³ = 30 000 cm³.",
+            "Wysokość wody: 30 000 : 1000 = 30 cm.",
+            "Objętość kamienia = objętość warstwy wody o grubości 2 cm: 1000 · 2 = 2000 cm³ (czyli 2 litry)."
+          ],
+          "points": 3,
+          "explanation": "Gdy kamień jest całkowicie zanurzony, objętość wody „wypchniętej” w górę równa się objętości kamienia."
+        }
+      ]
+    },
+    {
+      "id": "mat-sol-l7",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne: uzasadnij i oblicz",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Na egzaminie zawsze jest zadanie, w którym trzeba coś uzasadnić. Zapisuj rozumowanie na literach (np. a), a nie tylko na jednym przykładzie liczbowym. Do tego zadanie z treścią i zadanie zamknięte."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "mat-sol-059",
+          "type": "open",
+          "topic": "solids-area",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Uzasadnij, że jeśli każdą krawędź sześcianu zwiększymy 3 razy, to pole jego powierzchni całkowitej zwiększy się 9 razy.",
+          "modelAnswer": "Niech a oznacza krawędź sześcianu. Pole przed zmianą: P₁ = 6a². Po zwiększeniu krawędź ma długość 3a, więc P₂ = 6 · (3a)² = 6 · 9a² = 54a². Iloraz: P₂ : P₁ = 54a² : 6a² = 9. Zatem pole zwiększy się 9 razy.",
+          "points": 2,
+          "explanation": "Punktacja: 1 pkt – zapisanie pola sześcianu przed i po zmianie (6a² oraz 6 · (3a)²); 1 pkt – przekształcenie do 54a² i wykazanie, że to 9 razy więcej. Samo sprawdzenie na jednym przykładzie liczbowym (np. a = 1) nie jest pełnym uzasadnieniem."
+        },
+        {
+          "id": "mat-sol-060",
+          "type": "word_problem",
+          "topic": "solids-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Dach wieży ma kształt ostrosłupa prawidłowego czworokątnego (bez podstawy). Krawędź podstawy ma 8 m, a wysokość dachu wynosi 3 m. Puszka farby wystarcza na pomalowanie 12 m².",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Oblicz wysokość ściany bocznej dachu.",
+              "answer": "5",
+              "unit": "m"
+            },
+            {
+              "label": "b",
+              "prompt": "Oblicz pole powierzchni dachu.",
+              "answer": "80",
+              "unit": "m²"
+            },
+            {
+              "label": "c",
+              "prompt": "Ile co najmniej puszek farby trzeba kupić?",
+              "answer": "7"
+            }
+          ],
+          "steps": [
+            "Połowa krawędzi podstawy: 8 : 2 = 4 m.",
+            "Wysokość ściany bocznej: √(4² + 3²) = √25 = 5 m.",
+            "Jedna ściana: 1/2 · 8 · 5 = 20 m². Dach: 4 · 20 = 80 m².",
+            "80 : 12 ≈ 6,67, więc potrzeba 7 puszek."
+          ],
+          "points": 3,
+          "explanation": "Farbę kupuje się w całych puszkach, więc wynik zaokrąglamy w górę – 6 puszek by nie wystarczyło."
+        },
+        {
+          "id": "mat-sol-061",
+          "type": "single_choice",
+          "topic": "solids-diagonals",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Dokończ zdanie. Przekątna graniastosłupa prawidłowego czworokątnego o krawędzi podstawy 4 i wysokości 7 ma długość",
+          "options": [
+            "9",
+            "11",
+            "√65",
+            "15"
+          ],
+          "answer": 0,
+          "points": 1,
+          "explanation": "Przekątna podstawy: 4√2, jej kwadrat to 32. Przekątna bryły: √(32 + 49) = √81 = 9. Odpowiedź √65 to błąd – podstawiono 4² zamiast (4√2)²."
+        }
+      ]
+    }
+  ]
+}

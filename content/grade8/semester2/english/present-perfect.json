@@ -1,0 +1,1649 @@
+{
+  "id": "g8s2-ang-perfect",
+  "grade": 8,
+  "semester": 2,
+  "subject": "english",
+  "order": 3,
+  "title": "Present Perfect & life experiences",
+  "theme": "Port Pocztówek",
+  "minigame": "catch",
+  "topics": {
+    "pp-form": "Present Perfect – budowa",
+    "pp-adverbs": "ever, never, just, already, yet",
+    "for-since": "for i since",
+    "pp-vs-past": "Present Perfect a Past Simple",
+    "vocab-experiences": "Słownictwo: doświadczenia i osiągnięcia",
+    "vocab-tech": "Słownictwo: technologia i media",
+    "listening": "Rozumienie ze słuchu",
+    "functions": "Znajomość funkcji językowych",
+    "reading-en": "Rozumienie tekstów pisanych",
+    "grammar-en": "Środki językowe",
+    "writing-en": "Wypowiedź pisemna"
+  },
+  "story": "W Porcie Pocztówek każdy przybysz musi odpowiedzieć na jedno pytanie: „Have you ever…?”. Kapitanowie statków zbierają odpowiedzi jak stemple w paszporcie, a Twoich uzbierało się już tyle, że na kartce zabrakło miejsca na kolejne pieczątki.\n\nNa pożegnanie dostajesz ostatnią pocztówkę. Na jej odwrocie, zamiast znaczka, przyklejono ostatnią stronę Wielkiego Atlasu. Jest prawie pusta – widnieje na niej tylko jedno słowo: „Egzamin”. Cała wędrówka prowadziła właśnie tutaj. Czas zamknąć Atlas i pokazać, czego nauczyła Cię ta podróż.",
+  "card": {
+    "name": "Stempel z Portu",
+    "fact": "Pierwszy SMS w historii wysłano 3 grudnia 1992 roku w Wielkiej Brytanii. Miał treść „Merry Christmas”.",
+    "art": "globe-stamp"
+  },
+  "lessons": [
+    {
+      "id": "eng-per-l1",
+      "type": "regular",
+      "title": "Have you ever…?",
+      "intro": {
+        "title": "Present Perfect – doświadczenia",
+        "text": "Present Perfect = have/has + III forma czasownika (past participle). Używamy go, gdy mówimy o doświadczeniach, nie podając, kiedy coś się stało.\n• I have visited London. / She has never flown.\n• Have you ever…? – Yes, I have. / No, I haven't.\n• Czasowniki nieregularne: go – went – gone, see – saw – seen, eat – ate – eaten."
+      },
+      "questions": [
+        {
+          "id": "eng-per-001",
+          "type": "flashcard",
+          "topic": "vocab-experiences",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "win a competition",
+          "back": "wygrać konkurs",
+          "explanation": "„Win” – wygrać (konkurs, nagrodę, mecz). Formy: win – won – won.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-002",
+          "type": "flashcard",
+          "topic": "vocab-experiences",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "climb a mountain",
+          "back": "wspiąć się na górę",
+          "explanation": "„Climb” – wspinać się. Uwaga: „b” na końcu jest nieme: /klaɪm/.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-003",
+          "type": "single_choice",
+          "topic": "pp-form",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "She ___ visited Paris twice.",
+          "options": [
+            "has",
+            "have",
+            "is",
+            "did"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "She = he/she/it, więc w Present Perfect używamy „has” + III forma: She has visited.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-004",
+          "type": "type_answer",
+          "topic": "pp-form",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I (see) ___ this film three times.",
+          "answer": [
+            "have seen",
+            "'ve seen"
+          ],
+          "instruction": "Wpisz czasownik z nawiasu w czasie Present Perfect.",
+          "explanation": "Doświadczenie bez podanego czasu → Present Perfect: I have seen (skrót: I've seen). See – saw – seen.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-005",
+          "type": "match_pairs",
+          "topic": "pp-form",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz czasownik z jego trzecią formą (past participle).",
+          "pairs": [
+            [
+              "go",
+              "gone"
+            ],
+            [
+              "eat",
+              "eaten"
+            ],
+            [
+              "write",
+              "written"
+            ],
+            [
+              "fly",
+              "flown"
+            ]
+          ],
+          "explanation": "To czasowniki nieregularne – trzeba je znać na pamięć: go – went – gone, eat – ate – eaten, write – wrote – written, fly – flew – flown.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-006",
+          "type": "single_choice",
+          "topic": "pp-form",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "___ you ever ___ sushi?",
+          "options": [
+            "Have / eaten",
+            "Did / eaten",
+            "Have / ate",
+            "Has / eat"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Pytanie w Present Perfect: Have + podmiot + ever + III forma: Have you ever eaten…? „Ate” to II forma (Past Simple).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-007",
+          "type": "type_answer",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "He (never / ride) ___ a horse.",
+          "answer": [
+            "has never ridden",
+            "'s never ridden"
+          ],
+          "instruction": "Wpisz wyrazy z nawiasu w czasie Present Perfect.",
+          "explanation": "He → has; „never” stoi między „has” a III formą: He has never ridden. Ride – rode – ridden.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-008",
+          "type": "order_words",
+          "topic": "pp-form",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Czy twoja siostra była kiedyś w Rzymie?",
+          "answer": [
+            "Has",
+            "your",
+            "sister",
+            "ever",
+            "been",
+            "to",
+            "Rome?"
+          ],
+          "instruction": "Ułóż pytanie po angielsku.",
+          "explanation": "Pytanie: Has + podmiot (your sister) + ever + been to + miejsce. „Been to” oznacza, że ktoś gdzieś był i wrócił.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-009",
+          "type": "true_false",
+          "topic": "pp-vs-past",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I have been to Italy last year.",
+          "answer": false,
+          "instruction": "Czy to zdanie jest poprawne?",
+          "explanation": "Fałsz. „Last year” to konkretny czas w przeszłości, więc trzeba użyć Past Simple: I went to Italy last year.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-010",
+          "type": "single_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "– Have you ever won a prize?\n– …",
+          "options": [
+            "Yes, I have. I won a chess tournament in 2023.",
+            "Yes, I did. I have won a chess tournament.",
+            "Yes, I have. I have won a chess tournament in 2023.",
+            "Yes, I has."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz najlepszą odpowiedź.",
+          "explanation": "Na pytanie w Present Perfect odpowiadamy krótko „Yes, I have”. Gdy podajemy szczegół z konkretnym czasem (in 2023), przechodzimy na Past Simple: I won.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-011",
+          "type": "multiple_choice",
+          "topic": "pp-form",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Choose the correct sentences.",
+          "options": [
+            "We've never been to Spain.",
+            "Tom has broke his arm.",
+            "Have they finished the project?",
+            "She has went home.",
+            "I've lost my keys."
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "instruction": "Zaznacz poprawne zdania.",
+          "explanation": "Poprawne: We've never been…, Have they finished…?, I've lost… Błędy: „has broke” (powinno być broken), „has went” (powinno być gone).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-012",
+          "type": "flashcard",
+          "topic": "vocab-experiences",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "achievement",
+          "back": "osiągnięcie",
+          "explanation": "Od czasownika „achieve” – osiągnąć. Np. „Winning the race was my biggest achievement.”",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l2",
+      "type": "regular",
+      "title": "Just, already, yet",
+      "intro": {
+        "title": "Małe słowa, duże znaczenie",
+        "text": "• just – właśnie, przed chwilą: I've just eaten.\n• already – już (w zdaniach twierdzących): She has already left.\n• yet – już (w pytaniach) / jeszcze (w przeczeniach), na końcu zdania: Have you finished yet? I haven't finished yet.\nJust i already stoją między have/has a III formą."
+      },
+      "questions": [
+        {
+          "id": "eng-per-013",
+          "type": "single_choice",
+          "topic": "pp-adverbs",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Have you done your homework ___?",
+          "options": [
+            "yet",
+            "already",
+            "just",
+            "ago"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Yet” (już) używamy w pytaniach i stawiamy na końcu zdania.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-014",
+          "type": "single_choice",
+          "topic": "pp-adverbs",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "She hasn't replied to my message ___.",
+          "options": [
+            "yet",
+            "already",
+            "just",
+            "never"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "W przeczeniach „yet” znaczy „jeszcze” i stoi na końcu: She hasn't replied yet.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-015",
+          "type": "type_answer",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Hurry up! The film hasn't started ___, but it will start in two minutes.",
+          "answer": [
+            "yet"
+          ],
+          "instruction": "Wpisz brakujące słowo: just, already albo yet.",
+          "explanation": "Przeczenie + „jeszcze nie” → yet na końcu zdania.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-016",
+          "type": "order_words",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Pociąg właśnie przyjechał.",
+          "answer": [
+            "The",
+            "train",
+            "has",
+            "just",
+            "arrived"
+          ],
+          "instruction": "Ułóż zdanie po angielsku.",
+          "explanation": "„Just” (właśnie, przed chwilą) stoi między „has” a III formą czasownika.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-017",
+          "type": "fill_gap",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "A: Have you watched the new episode ___?\nB: Yes, I've ___ seen it twice!",
+          "answer": [
+            "yet",
+            "already"
+          ],
+          "gaps": [
+            [
+              "yet",
+              "already",
+              "just"
+            ],
+            [
+              "already",
+              "yet",
+              "ever"
+            ]
+          ],
+          "instruction": "Wybierz słowa, aby uzupełnić dialog.",
+          "explanation": "W pytaniu „już” to yet (na końcu). W twierdzeniu „już” to already (przed III formą).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-018",
+          "type": "true_false",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Słowo „yet” zwykle stoi na końcu pytania lub zdania przeczącego.",
+          "answer": true,
+          "explanation": "Prawda. Have you finished yet? / I haven't finished yet. Natomiast „already” i „just” stoją między have/has a III formą.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-019",
+          "type": "single_choice",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Choose the sentence with the correct word order.",
+          "options": [
+            "I have already sent the email.",
+            "I have sent already the email.",
+            "I already have sent the email yet.",
+            "Already I have sent the email yet."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Already” stoi między „have” a III formą: I have already sent…",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-020",
+          "type": "type_answer",
+          "topic": "pp-adverbs",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ona jeszcze nie odpisała.",
+          "answer": [
+            "She hasn't replied yet",
+            "She has not replied yet",
+            "She hasn't answered yet",
+            "She has not answered yet",
+            "She hasn't written back yet",
+            "She has not written back yet"
+          ],
+          "instruction": "Przetłumacz zdanie na angielski.",
+          "explanation": "Przeczenie w Present Perfect: She hasn't + III forma + yet. „Odpisać” to reply, answer albo write back.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-021",
+          "type": "match_pairs",
+          "topic": "pp-adverbs",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz słowo z jego znaczeniem.",
+          "pairs": [
+            [
+              "just",
+              "właśnie, przed chwilą"
+            ],
+            [
+              "already",
+              "już"
+            ],
+            [
+              "not … yet",
+              "jeszcze nie"
+            ],
+            [
+              "ever",
+              "kiedykolwiek"
+            ],
+            [
+              "never",
+              "nigdy"
+            ]
+          ],
+          "explanation": "just – przed chwilą; already – już (wcześniej, niż ktoś się spodziewał); not … yet – jeszcze nie; ever – kiedykolwiek; never – nigdy.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-022",
+          "type": "single_choice",
+          "topic": "vocab-tech",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I've just ___ a new app on my phone. It's for learning languages.",
+          "options": [
+            "downloaded",
+            "uploaded",
+            "charged",
+            "logged"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Aplikację pobieramy, czyli „download”. „Upload” to wysyłanie pliku do internetu, „charge” – ładowanie baterii.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-023",
+          "type": "flashcard",
+          "topic": "vocab-tech",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "upload",
+          "back": "przesłać (plik) do internetu, wrzucić",
+          "explanation": "Upload – wysyłać z urządzenia do internetu; download – pobierać z internetu na urządzenie.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-024",
+          "type": "single_choice",
+          "topic": "pp-adverbs",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Which sentence means: „Przed chwilą wyszła”?",
+          "options": [
+            "She's just gone out.",
+            "She's already gone out.",
+            "She hasn't gone out yet.",
+            "She went out yesterday."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Just” = przed chwilą. „Already gone out” to „już wyszła”, a „went out yesterday” – wczoraj (Past Simple).",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l3",
+      "type": "regular",
+      "title": "For or since?",
+      "intro": {
+        "title": "Jak długo?",
+        "text": "Gdy coś zaczęło się w przeszłości i trwa do teraz, używamy Present Perfect:\n• for + okres: for two years, for a week, for ages\n• since + punkt w czasie: since 2020, since Monday, since I was ten\n• How long have you known her? – I've known her for three years."
+      },
+      "questions": [
+        {
+          "id": "eng-per-025",
+          "type": "single_choice",
+          "topic": "for-since",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I've known Kasia ___ five years.",
+          "options": [
+            "for",
+            "since",
+            "ago",
+            "from"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Five years” to okres czasu, więc używamy „for”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-026",
+          "type": "single_choice",
+          "topic": "for-since",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "We've lived here ___ 2019.",
+          "options": [
+            "since",
+            "for",
+            "ago",
+            "during"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "2019 to punkt w czasie (od kiedy?), więc „since”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-027",
+          "type": "multiple_choice",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz wyrażenia, które łączą się z „since”.",
+          "options": [
+            "last summer",
+            "three weeks",
+            "Monday",
+            "I was ten",
+            "a long time"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "instruction": "Zaznacz poprawne odpowiedzi.",
+          "explanation": "Since + punkt w czasie: last summer, Monday, I was ten. For + okres: three weeks, a long time.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-028",
+          "type": "type_answer",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "She has had this phone ___ her birthday.",
+          "answer": [
+            "since"
+          ],
+          "instruction": "Wpisz for albo since.",
+          "explanation": "„Her birthday” to moment, od którego coś trwa → since.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-029",
+          "type": "fill_gap",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "My dad has worked at the hospital ___ 2015, so he has worked there ___ over ten years.",
+          "answer": [
+            "since",
+            "for"
+          ],
+          "gaps": [
+            [
+              "since",
+              "for",
+              "ago"
+            ],
+            [
+              "for",
+              "since",
+              "ago"
+            ]
+          ],
+          "instruction": "Wybierz poprawne słowa.",
+          "explanation": "Since 2015 – od konkretnego roku. For over ten years – przez okres ponad dziesięciu lat.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-030",
+          "type": "single_choice",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "How long ___ you ___ a member of the club?",
+          "options": [
+            "have / been",
+            "did / be",
+            "are / being",
+            "have / was"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Pytanie „jak długo?” o sytuację trwającą do teraz: How long have you been…? Be – was/were – been.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-031",
+          "type": "order_words",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jak długo masz tego psa?",
+          "answer": [
+            "How",
+            "long",
+            "have",
+            "you",
+            "had",
+            "this",
+            "dog?"
+          ],
+          "instruction": "Ułóż pytanie po angielsku.",
+          "explanation": "Po polsku czas teraźniejszy („masz”), ale po angielsku sytuacja trwająca od przeszłości do teraz → Present Perfect: How long have you had…?",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-032",
+          "type": "true_false",
+          "topic": "for-since",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I have lived in Gdańsk for 2010.",
+          "answer": false,
+          "instruction": "Czy to zdanie jest poprawne?",
+          "explanation": "Fałsz. 2010 to punkt w czasie, więc poprawnie: I have lived in Gdańsk since 2010.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-033",
+          "type": "type_answer",
+          "topic": "for-since",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Uczę się angielskiego od sześciu lat.",
+          "answer": [
+            "I have learned English for six years",
+            "I've learned English for six years",
+            "I have learnt English for six years",
+            "I've learnt English for six years",
+            "I have studied English for six years",
+            "I've studied English for six years",
+            "I have been learning English for six years",
+            "I've been learning English for six years",
+            "I have been studying English for six years",
+            "I've been studying English for six years"
+          ],
+          "instruction": "Przetłumacz zdanie na angielski.",
+          "explanation": "Polski czas teraźniejszy + „od sześciu lat” → angielski Present Perfect (lub Present Perfect Continuous) + for six years. Nie: „I learn English since six years”.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-034",
+          "type": "single_choice",
+          "topic": "for-since",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "I haven't seen him since we left school.",
+            "I didn't see him since we left school.",
+            "I don't see him since we left school.",
+            "I haven't seen him for we left school."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Since + zdanie w Past Simple (since we left school), a w zdaniu głównym Present Perfect: I haven't seen him…",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-035",
+          "type": "flashcard",
+          "topic": "pp-vs-past",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "ago",
+          "back": "temu (np. two years ago – dwa lata temu)",
+          "explanation": "„Ago” łączy się z Past Simple: I bought it two years ago. Z Present Perfect używamy „for” i „since”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-036",
+          "type": "single_choice",
+          "topic": "for-since",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "It's 2026. Ola started playing the guitar in 2022. Ola has played the guitar ___.",
+          "options": [
+            "for four years",
+            "since four years",
+            "four years ago",
+            "for 2022"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Od 2022 do 2026 minęły cztery lata → for four years (albo since 2022). „Four years ago” wymagałoby Past Simple.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l4",
+      "type": "regular",
+      "title": "Yesterday or ever?",
+      "intro": {
+        "title": "Present Perfect czy Past Simple?",
+        "text": "• Past Simple – konkretny czas w przeszłości: yesterday, last week, in 2020, two days ago, When…?\n• Present Perfect – doświadczenie lub skutek widoczny teraz, bez podanego czasu: ever, never, just, already, yet, for, since, so far.\nI've lost my keys (nie mam ich teraz). I lost my keys yesterday (konkretny dzień)."
+      },
+      "questions": [
+        {
+          "id": "eng-per-037",
+          "type": "single_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I ___ my phone yesterday.",
+          "options": [
+            "lost",
+            "have lost",
+            "has lost",
+            "lose"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Yesterday” to konkretny czas w przeszłości → Past Simple: I lost.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-038",
+          "type": "single_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oh no! I ___ my keys. I can't open the door.",
+          "options": [
+            "'ve lost",
+            "lose",
+            "was losing",
+            "am losing"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Skutek widać teraz (nie mogę otworzyć drzwi), a czasu nie podano → Present Perfect: I've lost.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-039",
+          "type": "fill_gap",
+          "topic": "pp-vs-past",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "When ___ you ___ this laptop? (buy)",
+          "answer": [
+            "did",
+            "buy"
+          ],
+          "instruction": "Uzupełnij pytanie w odpowiednim czasie.",
+          "explanation": "Pytanie „When?” dotyczy konkretnego momentu, więc zawsze Past Simple: When did you buy…?",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-040",
+          "type": "single_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I've used this app ___.",
+          "options": [
+            "for two years",
+            "two years ago",
+            "last year",
+            "in 2024"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "Z Present Perfect pasuje „for two years”. „Two years ago”, „last year” i „in 2024” łączą się z Past Simple.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-041",
+          "type": "match_pairs",
+          "topic": "vocab-tech",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz słowa z tłumaczeniem.",
+          "pairs": [
+            [
+              "screen",
+              "ekran"
+            ],
+            [
+              "charger",
+              "ładowarka"
+            ],
+            [
+              "password",
+              "hasło"
+            ],
+            [
+              "update",
+              "aktualizacja"
+            ]
+          ],
+          "explanation": "Słownictwo z działu „Nauka i technika”: screen – ekran, charger – ładowarka, password – hasło, update – aktualizacja.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-042",
+          "type": "flashcard",
+          "topic": "vocab-tech",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "log in",
+          "back": "zalogować się",
+          "explanation": "Log in – zalogować się; log out – wylogować się.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-043",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Usłyszysz rozmowę dwojga znajomych. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi Leo, have you finished your school video yet? ... Not yet. I've recorded all the scenes, but I haven't edited them. ... Have you ever used an editing app? ... Yes, I've used one before. My cousin showed me how it works last summer. ... Great! When is the deadline? ... On Friday. So I've got three more days. ... Good luck! Send me the link when you upload it.",
+            "lang": "en"
+          },
+          "explanation": "Zwracaj uwagę na „already”, „not yet” i określenia czasu – to one rozstrzygają odpowiedzi.",
+          "questions": [
+            {
+              "id": "eng-per-043a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What has Leo already done?",
+              "options": [
+                "He has recorded the scenes.",
+                "He has edited the video.",
+                "He has uploaded the video.",
+                "He has sent the link."
+              ],
+              "answer": 0,
+              "explanation": "„I've recorded all the scenes, but I haven't edited them.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-043b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "When did Leo learn how to use an editing app?",
+              "options": [
+                "last summer",
+                "last month",
+                "on Friday",
+                "three days ago"
+              ],
+              "answer": 0,
+              "explanation": "„My cousin showed me how it works last summer.” Friday to termin oddania filmu.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-043c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Leo has already uploaded the video.",
+              "answer": false,
+              "explanation": "Fałsz. Film nie jest jeszcze zmontowany, a druga osoba prosi o link, „when you upload it” – czyli w przyszłości.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-044",
+          "type": "true_false",
+          "topic": "pp-vs-past",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "I've seen this film last week.",
+          "answer": false,
+          "instruction": "Czy to zdanie jest poprawne?",
+          "explanation": "Fałsz. „Last week” to konkretny czas w przeszłości → Past Simple: I saw this film last week.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-045",
+          "type": "type_answer",
+          "topic": "pp-form",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "She (write) ___ three posts on her blog so far this week.",
+          "answer": [
+            "has written",
+            "'s written"
+          ],
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie.",
+          "explanation": "„So far this week” – tydzień jeszcze trwa → Present Perfect: She has written. Write – wrote – written.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-046",
+          "type": "order_words",
+          "topic": "pp-adverbs",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Czy już zaktualizowaliście aplikację?",
+          "answer": [
+            "Have",
+            "you",
+            "updated",
+            "the",
+            "app",
+            "yet?"
+          ],
+          "words": [
+            "already"
+          ],
+          "instruction": "Ułóż pytanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+          "explanation": "Pytanie w Present Perfect: Have + you + III forma + yet (na końcu).",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-per-047",
+          "type": "single_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "A: Where's Tom?\nB: He ___ to the shop. He'll be back soon.",
+          "options": [
+            "has gone",
+            "has been",
+            "went yesterday",
+            "goes"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Has gone” – poszedł i jeszcze go nie ma. „Has been” – był i już wrócił, więc nie pasuje do „He'll be back soon”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-048",
+          "type": "multiple_choice",
+          "topic": "pp-vs-past",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Choose the time expressions used with the Past Simple.",
+          "options": [
+            "yesterday",
+            "ever",
+            "in 2019",
+            "so far",
+            "two days ago"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "instruction": "Zaznacz poprawne odpowiedzi.",
+          "explanation": "Past Simple: yesterday, in 2019, two days ago – konkretny czas. „Ever” i „so far” łączą się z Present Perfect.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l5",
+      "type": "regular",
+      "title": "Exam strategies",
+      "intro": {
+        "title": "Strategie egzaminacyjne",
+        "text": "Na egzaminie z angielskiego są m.in.:\n• reakcje językowe – wybierz, co powiedzieć w danej sytuacji,\n• teksty z lukami – sprawdź czas i określenia czasu wokół luki,\n• dobieranie – szukaj synonimów, a nie identycznych słów,\n• słuchanie – przeczytaj pytania przed nagraniem."
+      },
+      "length": 6,
+      "questions": [
+        {
+          "id": "eng-per-049",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeczytaj wpis na blogu i wykonaj zadania.",
+          "textTitle": "My Year of Firsts",
+          "text": "Last January I made a promise: every month I would try something I had never done before. Well, it's December now, and I've kept my promise! I've tried rock climbing, I've baked bread and I've even sung in front of the whole school. The scariest moment? Definitely the singing. My hands were shaking, but my friends cheered so loudly that I forgot about my fear.\n\nNot everything has gone well. I've tried skateboarding three times, and I've fallen off every time. My knees still remember it! I haven't given up, though.\n\nThe best thing about this year is that I've met lots of new people. Next year I want to try volunteering at an animal shelter. Have you ever done something like that? Tell me in the comments!",
+          "explanation": "Na egzaminie najpierw przeczytaj pytania, potem tekst – łatwiej znaleźć potrzebne informacje.",
+          "lang": "en",
+          "questions": [
+            {
+              "id": "eng-per-049a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What is the main purpose of the blog post?",
+              "options": [
+                "to describe the writer's new experiences",
+                "to advertise a climbing centre",
+                "to complain about the school",
+                "to explain how to bake bread"
+              ],
+              "answer": 0,
+              "explanation": "Wpis opisuje rzeczy zrobione w tym roku po raz pierwszy.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-049b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "The writer was nervous when singing.",
+                  "answer": true
+                },
+                {
+                  "text": "The writer has learned to skateboard well.",
+                  "answer": false
+                },
+                {
+                  "text": "The writer has already volunteered at an animal shelter.",
+                  "answer": false
+                }
+              ],
+              "explanation": "Ręce się trzęsły („my hands were shaking”) – prawda. Na deskorolce był upadek za każdym razem – fałsz. Wolontariat dopiero planuje („Next year I want to try”) – fałsz.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-049c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Which experience was the most frightening for the writer?",
+              "options": [
+                "singing in front of the school",
+                "rock climbing",
+                "skateboarding",
+                "baking bread"
+              ],
+              "answer": 0,
+              "explanation": "„The scariest moment? Definitely the singing.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-049d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 3,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What does the writer ask the readers to do?",
+              "options": [
+                "share their own experiences in the comments",
+                "join the writer at an animal shelter",
+                "teach the writer to skateboard",
+                "come to the school concert"
+              ],
+              "answer": 0,
+              "explanation": "Ostatnie zdania: „Have you ever done something like that? Tell me in the comments!”",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-050",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Usłyszysz trzy krótkie wypowiedzi o sprzęcie elektronicznym. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Speaker one: I've had my tablet for two years, and I use it mainly for drawing. I'm not really into games. ... Speaker two: I've never had a smartwatch. My brother bought one last month, but I think they're too expensive. ... Speaker three: I've just bought a new pair of wireless headphones. I listen to podcasts on the bus every day.",
+            "lang": "en"
+          },
+          "explanation": "Przy kilku mówiących notuj przy każdym numerze jedno słowo-klucz: tablet, smartwatch, headphones.",
+          "questions": [
+            {
+              "id": "eng-per-050a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What does Speaker 1 mainly use the tablet for?",
+              "options": [
+                "drawing",
+                "playing games",
+                "listening to podcasts",
+                "reading books"
+              ],
+              "answer": 0,
+              "explanation": "„I use it mainly for drawing. I'm not really into games.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-050b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who bought a smartwatch last month?",
+              "options": [
+                "Speaker 2's brother",
+                "Speaker 2",
+                "Speaker 1",
+                "Speaker 3"
+              ],
+              "answer": 0,
+              "explanation": "„My brother bought one last month” – mówi to Speaker 2 – sam nigdy nie miał smartwatcha.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-050c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Speaker 3 bought the headphones a long time ago.",
+              "answer": false,
+              "explanation": "Fałsz. „I've just bought” – słuchawki są kupione przed chwilą.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-051",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Your friend says: „I've just won the school chess competition!” What do you say?",
+          "options": [
+            "Congratulations! Well done!",
+            "Never mind.",
+            "Bless you!",
+            "Help yourself."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz właściwą reakcję.",
+          "explanation": "Gratulujemy: Congratulations! / Well done! „Never mind” to pocieszenie, „Bless you” mówimy po kichnięciu, „Help yourself” – częstuj się.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-052",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "You want to know if your friend has finished the book you lent him. You ask:",
+          "options": [
+            "Have you finished the book yet?",
+            "Did you finish the book tomorrow?",
+            "Are you finishing the book ever?",
+            "Have you finish the book already?"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz właściwą reakcję.",
+          "explanation": "Pytanie o to, czy coś się już wydarzyło: Have you finished … yet?",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-053",
+          "type": "match_pairs",
+          "topic": "functions",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz wypowiedzi z najlepszymi reakcjami.",
+          "pairs": [
+            [
+              "I've lost my phone!",
+              "Oh no! Where did you last see it?"
+            ],
+            [
+              "Have you ever been to Scotland?",
+              "No, never. But I'd love to go."
+            ],
+            [
+              "I've just got my results – I passed!",
+              "That's brilliant news!"
+            ],
+            [
+              "Sorry, I haven't finished your book yet.",
+              "No problem, take your time."
+            ]
+          ],
+          "explanation": "Reakcja musi pasować do sytuacji: zgubiony telefon – pytanie, gdzie był ostatnio; pytanie o doświadczenie – odpowiedź „No, never”; dobra wiadomość – radość; przeprosiny – „No problem”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-054",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Hi Jen! Guess what? I ___ my first marathon! I ___ it last Sunday in Kraków. I ___ so tired in my life!",
+          "answer": [
+            "have run",
+            "ran",
+            "have never been"
+          ],
+          "gaps": [
+            [
+              "have run",
+              "run",
+              "am running"
+            ],
+            [
+              "ran",
+              "have run",
+              "run"
+            ],
+            [
+              "have never been",
+              "never was",
+              "was never being"
+            ]
+          ],
+          "instruction": "Wybierz poprawne formy, aby uzyskać logiczny i poprawny tekst.",
+          "explanation": "1) Nowina bez podanego czasu → have run. 2) „Last Sunday” → Past Simple: ran. 3) Doświadczenie „nigdy w życiu” → have never been.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-055",
+          "type": "single_choice",
+          "topic": "vocab-tech",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "My channel has ___ 200 followers!",
+          "options": [
+            "got",
+            "made",
+            "done",
+            "taken"
+          ],
+          "answer": 0,
+          "instruction": "Wybierz poprawną odpowiedź.",
+          "explanation": "„Get followers” – zdobyć obserwujących. Has got = ma/zdobył.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l6",
+      "type": "exam",
+      "title": "Exam tasks: listening & reading",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w formacie egzaminu ósmoklasisty: rozumienie ze słuchu (nagranie najwyżej 2 razy), dobieranie osób do pytań i środki językowe w tekście z lukami."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "eng-per-056",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Usłyszysz wywiad z młodą wynalazczynią. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Today we're talking to Maya, who is only fifteen but has already won two science competitions. Maya, how long have you been interested in robots? ... Since I was nine. My grandad gave me a robot kit for my birthday. ... What have you built recently? ... I've just finished a small robot that waters plants. It checks the soil every hour. ... Have you ever travelled abroad with your projects? ... Yes, once. Last year I went to Berlin for a competition. I didn't win, but I met amazing people.",
+            "lang": "en"
+          },
+          "points": 3,
+          "explanation": "W wywiadach pytania często pojawiają się w tej samej kolejności co odpowiedzi w nagraniu.",
+          "questions": [
+            {
+              "id": "eng-per-056a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "When did Maya become interested in robots?",
+              "options": [
+                "when she was nine",
+                "when she was fifteen",
+                "last year",
+                "an hour ago"
+              ],
+              "answer": 0,
+              "explanation": "„Since I was nine.” Piętnaście lat ma teraz.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-056b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What does Maya's latest robot do?",
+              "options": [
+                "It waters plants.",
+                "It cleans the floor.",
+                "It plays chess.",
+                "It checks the weather."
+              ],
+              "answer": 0,
+              "explanation": "„I've just finished a small robot that waters plants.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-056c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Maya won the competition in Berlin.",
+              "answer": false,
+              "explanation": "Fałsz. „I didn't win, but I met amazing people.” Wygrała dwa inne konkursy.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-057",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeczytaj wypowiedzi trojga nastolatków. Do każdego pytania wybierz osobę.",
+          "textTitle": "My favourite gadget",
+          "text": "Zoe: I bought my e-reader with my own money two years ago. Since then I've read more than forty books on it! It's very light, so I always take it on holiday.\n\nKuba: My most useful gadget is my power bank. I've forgotten to charge my phone so many times that my mum bought it for me last Christmas. Now my phone never dies.\n\nAmira: I've just started using a fitness tracker. It counts my steps and tells me when I've been sitting too long. I haven't reached my goal of 10,000 steps a day yet, but I'm getting closer.",
+          "points": 4,
+          "explanation": "W zadaniach na dobieranie szukaj synonimów: „present from a parent” = „my mum bought it for me”, „travelling” = „on holiday”.",
+          "lang": "en",
+          "questions": [
+            {
+              "id": "eng-per-057a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who got the gadget as a present from a parent?",
+              "options": [
+                "Zoe",
+                "Kuba",
+                "Amira"
+              ],
+              "answer": 1,
+              "explanation": "Kuba: „my mum bought it for me last Christmas”. Zoe kupiła czytnik za własne pieniądze.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-057b",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who hasn't achieved a goal yet?",
+              "options": [
+                "Zoe",
+                "Kuba",
+                "Amira"
+              ],
+              "answer": 2,
+              "explanation": "Amira: „I haven't reached my goal of 10,000 steps a day yet”.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-057c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who takes the gadget when travelling?",
+              "options": [
+                "Zoe",
+                "Kuba",
+                "Amira"
+              ],
+              "answer": 0,
+              "explanation": "Zoe: „I always take it on holiday”.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-057d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 3,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who often had a problem with a flat phone battery?",
+              "options": [
+                "Zoe",
+                "Kuba",
+                "Amira"
+              ],
+              "answer": 1,
+              "explanation": "Kuba: „I've forgotten to charge my phone so many times…”.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-058",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Sorry, I ___ answered your message yet. I ___ really busy since Monday. Yesterday I ___ my history project, so now I'm free!",
+          "answer": [
+            "haven't",
+            "have been",
+            "finished"
+          ],
+          "gaps": [
+            [
+              "haven't",
+              "didn't",
+              "don't"
+            ],
+            [
+              "have been",
+              "was",
+              "am"
+            ],
+            [
+              "finished",
+              "have finished",
+              "finish"
+            ]
+          ],
+          "instruction": "Wybierz poprawne formy, aby uzyskać logiczny i poprawny tekst.",
+          "points": 3,
+          "explanation": "1) „yet” + przeczenie → haven't answered. 2) „since Monday” → have been. 3) „Yesterday” → Past Simple: finished.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-per-l7",
+      "type": "exam",
+      "title": "Exam tasks: reading & writing",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania: rozumienie tekstu pisanego, reakcja językowa i wypowiedź pisemna. W wypracowaniu rozwiń każdy punkt polecenia i pilnuj limitu 50–100 słów."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "eng-per-059",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeczytaj artykuł i wykonaj zadania.",
+          "textTitle": "School Radio Celebrates Ten Years",
+          "text": "Ten years ago, two students from Green Park School asked their headteacher if they could start a radio station. Today Radio Green is the most popular club in the school. Over the years, more than 150 students have worked there as presenters, reporters and sound technicians.\n\nThe station has interviewed many interesting guests, including a well-known footballer and an author of children's books. \"I've learned how to speak clearly and how to work in a team,\" says Lena, 14, who has presented the morning news since September.\n\nTo celebrate the anniversary, the club has planned a special 24-hour broadcast next Friday. The students have already collected money for new microphones, but they still haven't found a sponsor for the party after the event. If you'd like to help, contact the club through the school website.",
+          "points": 4,
+          "explanation": "Pytanie o cel akapitu wymaga spojrzenia na całość: tu – informacja o wydarzeniu i prośba o pomoc.",
+          "lang": "en",
+          "questions": [
+            {
+              "id": "eng-per-059a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Who had the idea for the radio station?",
+              "options": [
+                "two students",
+                "the headteacher",
+                "Lena",
+                "a famous footballer"
+              ],
+              "answer": 0,
+              "explanation": "„Two students from Green Park School asked their headteacher…”.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-059b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Lena has presented the morning news since September.",
+                  "answer": true
+                },
+                {
+                  "text": "The students have already found a sponsor for the party.",
+                  "answer": false
+                }
+              ],
+              "explanation": "Lena prowadzi poranne wiadomości „since September” – prawda. Sponsora „still haven't found” – fałsz.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-059c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 3,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "What is the main purpose of the last paragraph?",
+              "options": [
+                "to inform about a planned event and ask for help",
+                "to describe the history of the club",
+                "to complain about the old microphones",
+                "to present a famous guest"
+              ],
+              "answer": 0,
+              "explanation": "Ostatni akapit zapowiada 24-godzinną audycję i prosi o pomoc w znalezieniu sponsora.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-per-059d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "The word „broadcast” in the text means…",
+              "options": [
+                "a programme on radio or TV",
+                "a broken radio",
+                "a school trip",
+                "a newspaper article"
+              ],
+              "answer": 0,
+              "explanation": "Broadcast – audycja, program nadawany w radiu lub telewizji.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-per-060",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Your friend asks: „How long have you had your bike?” You answer:",
+          "options": [
+            "Since my birthday.",
+            "Two days ago.",
+            "Last year I bought.",
+            "Yes, I have."
+          ],
+          "answer": 0,
+          "instruction": "Wybierz właściwą reakcję.",
+          "points": 1,
+          "explanation": "Na „How long…?” odpowiadamy okresem lub punktem startowym: Since my birthday / For a year. „Two days ago” odpowiada na pytanie „When?”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-per-061",
+          "type": "open",
+          "topic": "writing-en",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Write a blog post (50–100 words) about an achievement you are proud of. Write:\n• what you have achieved,\n• when and how it happened,\n• how this achievement has changed you or what you plan to do next.",
+          "modelAnswer": "Hi everyone!\nI'm really proud of myself because I have finally finished my first 10-kilometre run! It happened last Sunday in Poznań. I started training in March, and I ran three times a week, even when it was raining. The last two kilometres were very hard, but my family cheered for me at the finish line. Since then I have felt much more confident. I've already signed up for another race in spring. Have you ever achieved something you thought was impossible?\nBye for now,\nAlex",
+          "instruction": "Napisz wpis na blogu po angielsku (50–100 słów).",
+          "points": 4,
+          "explanation": "Punktacja uproszczona (4 pkt): 1 pkt za każdy z 3 punktów polecenia (rozwinięty, a nie tylko wspomniany) + 1 pkt za poprawność językową, zwłaszcza za właściwe użycie Present Perfect (osiągnięcie, zmiana do teraz) i Past Simple (kiedy i jak to się stało). Tekst krótszy niż 50 słów traci punkt za poprawność.",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

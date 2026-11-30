@@ -1,0 +1,1295 @@
+{
+  "id": "g8s2-pol-kamienie",
+  "grade": 8,
+  "semester": 2,
+  "subject": "polish",
+  "order": 1,
+  "title": "„Kamienie na szaniec” – lektura, rozprawka i charakterystyka",
+  "theme": "Wzgórze Szańców",
+  "minigame": "catch",
+  "topics": {
+    "kam-plot": "Fabuła lektury",
+    "kam-characters": "Bohaterowie lektury",
+    "kam-context": "Kontekst historyczny i gatunek",
+    "kam-values": "Wartości w lekturze",
+    "argument": "Argumentacja",
+    "rozprawka": "Rozprawka",
+    "charakterystyka": "Charakterystyka",
+    "reading": "Czytanie ze zrozumieniem",
+    "writing": "Wypowiedź pisemna"
+  },
+  "story": "Na Wzgórzu Szańców wiatr niósł szare liście i ciche echo harcerskich piosenek. Każdy kamień w starym wale miał wyryte jedno słowo: „przyjaźń”, „odwaga”, „służba”. Gdy argumenty ułożyły się w mocny mur, wał przestał się kruszyć, a w szczelinie między kamieniami błysnął złożony na czworo pergamin.\n\nTo jedna z ostatnich stron Wielkiego Atlasu. Narysowano na niej pustynię, a pośrodku – piramidę o idealnie równych ścianach. Do końca wędrówki zostało już niewiele kroków…",
+  "card": {
+    "name": "Kamień Braterstwa",
+    "fact": "„Kamienie na szaniec” ukazały się po raz pierwszy w 1943 roku w konspiracji – Aleksander Kamiński podpisał książkę pseudonimem Juliusz Górecki.",
+    "art": "stones"
+  },
+  "lessons": [
+    {
+      "id": "pol-kam-l1",
+      "type": "regular",
+      "title": "Szare Szeregi i mały sabotaż",
+      "intro": {
+        "title": "Harcerze w konspiracji",
+        "text": "„Kamienie na szaniec” Aleksandra Kamińskiego to opowieść o prawdziwych ludziach – warszawskich harcerzach, którzy w czasie okupacji niemieckiej działali w konspiracji.\n• Szare Szeregi – tajna nazwa harcerstwa w czasie wojny.\n• Mały sabotaż – akcje bez broni: napisy na murach, zrywanie niemieckich flag, ulotki.\n• Wawer – organizacja małego sabotażu, w której działali bohaterowie."
+      },
+      "questions": [
+        {
+          "id": "pol-kam-001",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Kto jest autorem „Kamieni na szaniec”?",
+          "options": [
+            "Aleksander Kamiński",
+            "Henryk Sienkiewicz",
+            "Juliusz Słowacki",
+            "Adam Mickiewicz"
+          ],
+          "answer": 0,
+          "explanation": "Książkę napisał Aleksander Kamiński – harcerz, instruktor i pedagog, który osobiście znał bohaterów."
+        },
+        {
+          "id": "pol-kam-002",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W jakim mieście rozgrywa się większość wydarzeń książki?",
+          "options": [
+            "w Warszawie",
+            "w Krakowie",
+            "w Gdańsku",
+            "w Poznaniu"
+          ],
+          "answer": 0,
+          "explanation": "Bohaterowie to warszawscy harcerze – akcje małego sabotażu i akcja pod Arsenałem odbywają się w okupowanej Warszawie."
+        },
+        {
+          "id": "pol-kam-003",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Czym były Szare Szeregi?",
+          "options": [
+            "konspiracyjną nazwą harcerstwa w czasie okupacji",
+            "oddziałem armii niemieckiej",
+            "przedwojenną szkołą wojskową",
+            "nazwą gimnazjum, do którego chodzili bohaterowie"
+          ],
+          "answer": 0,
+          "explanation": "Szare Szeregi to konspiracyjna (tajna) nazwa harcerstwa w czasie okupacji niemieckiej."
+        },
+        {
+          "id": "pol-kam-004",
+          "type": "true_false",
+          "topic": "kam-context",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Rudy, Alek i Zośka to postacie wymyślone przez autora.",
+          "answer": false,
+          "explanation": "Fałsz. To prawdziwi ludzie: Jan Bytnar, Aleksy Dawidowski i Tadeusz Zawadzki. Dlatego książkę zalicza się do literatury faktu."
+        },
+        {
+          "id": "pol-kam-005",
+          "type": "multiple_choice",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz działania, które należały do małego sabotażu.",
+          "options": [
+            "malowanie na murach kotwicy – znaku Polski Walczącej",
+            "zrywanie niemieckich flag",
+            "pisanie patriotycznych haseł na murach",
+            "zbrojne odbicie więźniów",
+            "atak na niemiecki posterunek"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Mały sabotaż to akcje bez broni: napisy i znaki na murach, zrywanie niemieckich flag, ulotki. Odbijanie więźniów czy atak na posterunek to już akcje zbrojne (dywersja)."
+        },
+        {
+          "id": "pol-kam-006",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jak nazywała się organizacja małego sabotażu, w której działali Rudy i Alek?",
+          "options": [
+            "Wawer",
+            "Zawisza",
+            "Pomarańczarnia",
+            "Arsenał"
+          ],
+          "answer": 0,
+          "explanation": "„Wawer” to organizacja małego sabotażu. Pomarańczarnia to przezwisko ich drużyny harcerskiej, Zawisza – grupa najmłodszych harcerzy, a Arsenał – miejsce słynnej akcji."
+        },
+        {
+          "id": "pol-kam-007",
+          "type": "single_choice",
+          "topic": "kam-values",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaki był najważniejszy cel małego sabotażu?",
+          "options": [
+            "podtrzymanie ducha Polaków i pokazanie, że opór trwa",
+            "zdobycie jak największej ilości broni",
+            "zarobienie pieniędzy na konspirację",
+            "wywołanie powstania w ciągu jednego dnia"
+          ],
+          "answer": 0,
+          "explanation": "Akcje małego sabotażu miały podtrzymywać ducha mieszkańców i pokazywać, że Polacy się nie poddali, a okupant nie jest wszechmocny."
+        },
+        {
+          "id": "pol-kam-008",
+          "type": "fill_gap",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Bohaterowie należeli do drużyny harcerskiej nazywanej ___ i uczyli się w Gimnazjum im. Stefana ___.",
+          "answer": [
+            "Pomarańczarnią",
+            "Batorego"
+          ],
+          "gaps": [
+            [
+              "Pomarańczarnią",
+              "Zawiszą",
+              "Wawrem"
+            ],
+            [
+              "Batorego",
+              "Żeromskiego",
+              "Kopernika"
+            ]
+          ],
+          "explanation": "Ich drużynę nazywano Pomarańczarnią, a szkołą było warszawskie Gimnazjum im. Stefana Batorego."
+        },
+        {
+          "id": "pol-kam-009",
+          "type": "true_false",
+          "topic": "kam-plot",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Alek zdjął niemiecką tablicę z pomnika Mikołaja Kopernika w Warszawie.",
+          "answer": true,
+          "explanation": "Prawda. To jedna z najsłynniejszych akcji małego sabotażu opisanych w książce – świadectwo odwagi Alka."
+        },
+        {
+          "id": "pol-kam-010",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Dlaczego mówi się o „małym” sabotażu, choć akcje były niebezpieczne?",
+          "options": [
+            "bo były prowadzone bez broni i uderzały w morale okupanta",
+            "bo brali w nich udział wyłącznie mali chłopcy",
+            "bo każda trwała najwyżej kilka minut",
+            "bo odbywały się tylko w małych miastach"
+          ],
+          "answer": 0,
+          "explanation": "„Mały” nie znaczy „bezpieczny”. Chodzi o to, że akcje były prowadzone bez broni i uderzały głównie w propagandę i morale okupanta."
+        },
+        {
+          "id": "pol-kam-011",
+          "type": "type_answer",
+          "topic": "kam-context",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaki znak – symbol Polski Walczącej – harcerze malowali na murach? Wpisz jedno słowo.",
+          "answer": [
+            "kotwica",
+            "kotwicę",
+            "kotwice"
+          ],
+          "explanation": "Znak Polski Walczącej to kotwica złożona z liter P i W."
+        },
+        {
+          "id": "pol-kam-012",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W jakim czasie rozgrywa się większość wydarzeń książki?",
+          "options": [
+            "w czasie II wojny światowej, podczas okupacji niemieckiej",
+            "w czasie I wojny światowej",
+            "w czasie powstania styczniowego",
+            "po zakończeniu II wojny światowej"
+          ],
+          "answer": 0,
+          "explanation": "Akcja obejmuje głównie lata okupacji niemieckiej podczas II wojny światowej (do 1943 roku)."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l2",
+      "type": "regular",
+      "title": "Rudy, Alek i Zośka",
+      "intro": {
+        "title": "Trzej przyjaciele",
+        "text": "• Rudy – Jan Bytnar: wszechstronny, pomysłowy, pełen zainteresowań.\n• Alek – Aleksy Dawidowski: wesoły, odważny, lubiący ryzyko.\n• Zośka – Tadeusz Zawadzki: opanowany, odpowiedzialny, urodzony dowódca.\nŁączyła ich przyjaźń, braterstwo i służba ojczyźnie."
+      },
+      "questions": [
+        {
+          "id": "pol-kam-013",
+          "type": "match_pairs",
+          "topic": "kam-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz pseudonim z imieniem i nazwiskiem bohatera.",
+          "pairs": [
+            [
+              "Rudy",
+              "Jan Bytnar"
+            ],
+            [
+              "Alek",
+              "Aleksy Dawidowski"
+            ],
+            [
+              "Zośka",
+              "Tadeusz Zawadzki"
+            ]
+          ],
+          "explanation": "Rudy – Jan Bytnar, Alek – Aleksy Dawidowski, Zośka – Tadeusz Zawadzki."
+        },
+        {
+          "id": "pol-kam-014",
+          "type": "single_choice",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Który bohater był najbardziej opanowany i rozważny, a z czasem został dowódcą?",
+          "options": [
+            "Zośka",
+            "Alek",
+            "Rudy"
+          ],
+          "answer": 0,
+          "explanation": "Zośka był spokojny, odpowiedzialny i dobrze zorganizowany – dlatego powierzano mu dowodzenie."
+        },
+        {
+          "id": "pol-kam-015",
+          "type": "single_choice",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "O którym bohaterze mowa: wesoły, pełen energii, lubi sport i ryzyko, pochodzi z zamożnego domu?",
+          "options": [
+            "Alek",
+            "Rudy",
+            "Zośka"
+          ],
+          "answer": 0,
+          "explanation": "To Alek – najbardziej żywiołowy z trójki przyjaciół, czasem wręcz brawurowy."
+        },
+        {
+          "id": "pol-kam-016",
+          "type": "single_choice",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "O którym bohaterze mowa: ma bardzo wiele zainteresowań, dużo czyta, jest wszechstronny i pomysłowy?",
+          "options": [
+            "Rudy",
+            "Alek",
+            "Zośka"
+          ],
+          "answer": 0,
+          "explanation": "To Rudy (Jan Bytnar) – chłopak o szerokich zainteresowaniach, pomysłowy i pracowity."
+        },
+        {
+          "id": "pol-kam-017",
+          "type": "true_false",
+          "topic": "kam-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przezwisko „Zośka” wzięło się z delikatnej, dziewczęcej urody Tadeusza Zawadzkiego.",
+          "answer": true,
+          "explanation": "Prawda. Tadeusz Zawadzki miał delikatne rysy twarzy, stąd żartobliwe przezwisko, które stało się jego pseudonimem."
+        },
+        {
+          "id": "pol-kam-018",
+          "type": "multiple_choice",
+          "topic": "kam-values",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz wartości, które łączyły trzech przyjaciół.",
+          "options": [
+            "przyjaźń",
+            "patriotyzm",
+            "chęć zdobycia sławy",
+            "braterstwo i lojalność",
+            "obojętność wobec innych"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Bohaterów łączyły przyjaźń, braterstwo i miłość do ojczyzny. Nie działali dla sławy, a obojętność była im obca."
+        },
+        {
+          "id": "pol-kam-019",
+          "type": "flashcard",
+          "topic": "kam-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "bohater zbiorowy",
+          "back": "grupa postaci przedstawiona jako całość, np. pokolenie młodych harcerzy z Szarych Szeregów",
+          "explanation": "Choć książka opisuje trzech przyjaciół, mówi także o całym pokoleniu – młodych harcerzach z Szarych Szeregów."
+        },
+        {
+          "id": "pol-kam-020",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jak nazywa się pokolenie młodych ludzi urodzonych około 1920 roku, które dorastało w czasie wojny – do niego należeli bohaterowie książki?",
+          "options": [
+            "pokolenie Kolumbów",
+            "pokolenie Napoleonów",
+            "pokolenie Szarych Ptaków",
+            "pokolenie Odkrywców"
+          ],
+          "answer": 0,
+          "explanation": "Pokolenie Kolumbów to rówieśnicy Rudego, Alka i Zośki – młodzi ludzie, którzy musieli „odkrywać” świat w czasie wojny."
+        },
+        {
+          "id": "pol-kam-021",
+          "type": "single_choice",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jak zmieniają się bohaterowie w czasie wojny?",
+          "options": [
+            "Z beztroskich uczniów stają się dojrzałymi, odpowiedzialnymi ludźmi.",
+            "Tracą zainteresowanie sprawami kraju.",
+            "Zrywają przyjaźń i działają osobno.",
+            "W ogóle się nie zmieniają."
+          ],
+          "answer": 0,
+          "explanation": "Wojna sprawia, że beztroscy uczniowie szybko dojrzewają: biorą odpowiedzialność za siebie, przyjaciół i kraj."
+        },
+        {
+          "id": "pol-kam-022",
+          "type": "fill_gap",
+          "topic": "kam-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Alek miał na imię ___, a Rudy nazywał się Jan ___.",
+          "answer": [
+            "Aleksy",
+            "Bytnar"
+          ],
+          "gaps": [
+            [
+              "Aleksy",
+              "Aleksander",
+              "Aleksiej"
+            ],
+            [
+              "Bytnar",
+              "Zawadzki",
+              "Dawidowski"
+            ]
+          ],
+          "explanation": "Alek to Aleksy Dawidowski (nie Aleksander!), a Rudy – Jan Bytnar."
+        },
+        {
+          "id": "pol-kam-023",
+          "type": "type_answer",
+          "topic": "kam-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaki pseudonim nosił Tadeusz Zawadzki?",
+          "answer": [
+            "Zośka"
+          ],
+          "explanation": "Tadeusz Zawadzki to Zośka."
+        },
+        {
+          "id": "pol-kam-024",
+          "type": "true_false",
+          "topic": "kam-characters",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W książce Rudy jest przedstawiony jako chłopak, który nie interesował się nauką ani książkami.",
+          "answer": false,
+          "explanation": "Fałsz. Rudy miał ogromne zainteresowania, dużo czytał i chętnie się uczył – był jednym z najbardziej wszechstronnych bohaterów."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l3",
+      "type": "regular",
+      "title": "Arsenał i Sieczychy",
+      "intro": {
+        "title": "Najtrudniejsze chwile",
+        "text": "W marcu 1943 roku gestapo aresztowało Rudego. Przyjaciele odbili go w akcji pod Arsenałem, ale Rudy był tak ciężko pobity, że zmarł kilka dni później. Tego samego dnia zmarł ranny w akcji Alek. Zośka zginął w sierpniu 1943 roku w akcji pod Sieczychami.\nTytuł książki pochodzi z wiersza Juliusza Słowackiego „Testament mój”."
+      },
+      "questions": [
+        {
+          "id": "pol-kam-025",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Kogo aresztowało gestapo, co doprowadziło do akcji pod Arsenałem?",
+          "options": [
+            "Rudego",
+            "Alka",
+            "Zośkę",
+            "autora książki"
+          ],
+          "answer": 0,
+          "explanation": "W marcu 1943 roku gestapo aresztowało Rudego. Przyjaciele postanowili go odbić."
+        },
+        {
+          "id": "pol-kam-026",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Na czym polegała akcja pod Arsenałem?",
+          "options": [
+            "na odbiciu więźniów przewożonych z siedziby gestapo na Pawiak",
+            "na wysadzeniu mostu kolejowego",
+            "na zdobyciu magazynu broni",
+            "na zerwaniu flagi z budynku Arsenału"
+          ],
+          "answer": 0,
+          "explanation": "Harcerze z Grup Szturmowych zaatakowali samochód wiozący więźniów z siedziby gestapo na Pawiak i uwolnili ich – w tym Rudego."
+        },
+        {
+          "id": "pol-kam-027",
+          "type": "order_words",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ułóż wydarzenia w kolejności, w jakiej następują w książce.",
+          "answer": [
+            "działalność w małym sabotażu",
+            "aresztowanie Rudego",
+            "akcja pod Arsenałem",
+            "akcja pod Sieczychami"
+          ],
+          "explanation": "Najpierw mały sabotaż, potem aresztowanie Rudego i akcja pod Arsenałem (marzec 1943), a na końcu akcja pod Sieczychami (sierpień 1943)."
+        },
+        {
+          "id": "pol-kam-028",
+          "type": "true_false",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Rudy po odbiciu wrócił do zdrowia i dalej działał w konspiracji.",
+          "answer": false,
+          "explanation": "Fałsz. Rudy był tak ciężko pobity podczas przesłuchań, że zmarł kilka dni po akcji."
+        },
+        {
+          "id": "pol-kam-029",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jak zginął Alek?",
+          "options": [
+            "zmarł z powodu ran odniesionych w akcji pod Arsenałem",
+            "zginął w akcji pod Sieczychami",
+            "zginął podczas powstania warszawskiego",
+            "zmarł w więzieniu na Pawiaku"
+          ],
+          "answer": 0,
+          "explanation": "Alek został ciężko ranny w akcji pod Arsenałem i zmarł kilka dni później – w tym samym dniu co Rudy."
+        },
+        {
+          "id": "pol-kam-030",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Gdzie zginął Zośka?",
+          "options": [
+            "w akcji pod Sieczychami",
+            "w akcji pod Arsenałem",
+            "na Pawiaku",
+            "w powstaniu warszawskim"
+          ],
+          "answer": 0,
+          "explanation": "Zośka zginął w sierpniu 1943 roku, prowadząc akcję na niemiecki posterunek pod Sieczychami."
+        },
+        {
+          "id": "pol-kam-031",
+          "type": "single_choice",
+          "topic": "kam-values",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaką postawę pokazuje udział Zośki i Alka w akcji odbicia Rudego?",
+          "options": [
+            "braterstwo i lojalność – przyjaciela nie zostawia się w potrzebie",
+            "chęć zdobycia sławy i odznaczeń",
+            "posłuszeństwo bez zastanowienia",
+            "zamiłowanie do przygód i ryzyka dla samej zabawy"
+          ],
+          "answer": 0,
+          "explanation": "Przyjaciele narażają życie, by ratować Rudego – to przykład braterstwa i lojalności: przyjaciela nie zostawia się w potrzebie."
+        },
+        {
+          "id": "pol-kam-032",
+          "type": "true_false",
+          "topic": "kam-values",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Rudy podczas przesłuchań na gestapo nie wydał nikogo z kolegów.",
+          "answer": true,
+          "explanation": "Prawda. Mimo tortur Rudy nikogo nie zdradził. Jego postawa to przykład wierności zasadom i odpowiedzialności za innych."
+        },
+        {
+          "id": "pol-kam-033",
+          "type": "match_pairs",
+          "topic": "kam-values",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz wartość z przykładem z lektury.",
+          "pairs": [
+            [
+              "przyjaźń",
+              "odbicie Rudego z rąk gestapo"
+            ],
+            [
+              "odwaga",
+              "zdjęcie niemieckiej tablicy z pomnika Kopernika"
+            ],
+            [
+              "wierność zasadom",
+              "milczenie Rudego podczas przesłuchań"
+            ],
+            [
+              "patriotyzm",
+              "działalność w Szarych Szeregach dla wolnej Polski"
+            ]
+          ],
+          "explanation": "Każda wartość ma swój przykład: przyjaźń – odbicie Rudego, odwaga – akcja przy pomniku Kopernika, wierność zasadom – milczenie Rudego, patriotyzm – służba w Szarych Szeregach."
+        },
+        {
+          "id": "pol-kam-034",
+          "type": "single_choice",
+          "topic": "kam-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W którym roku przeprowadzono akcję pod Arsenałem?",
+          "options": [
+            "1943",
+            "1939",
+            "1944",
+            "1941"
+          ],
+          "answer": 0,
+          "explanation": "Akcja pod Arsenałem odbyła się w marcu 1943 roku."
+        },
+        {
+          "id": "pol-kam-035",
+          "type": "single_choice",
+          "topic": "kam-context",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Skąd pochodzi tytuł książki?",
+          "options": [
+            "z wiersza Juliusza Słowackiego „Testament mój”",
+            "z „Pana Tadeusza” Adama Mickiewicza",
+            "z hymnu Polski",
+            "z harcerskiej piosenki napisanej przez Zośkę"
+          ],
+          "answer": 0,
+          "explanation": "Tytuł nawiązuje do wiersza Juliusza Słowackiego „Testament mój”, w którym ludzie oddający życie za ojczyznę są porównani do kamieni rzucanych na szaniec."
+        },
+        {
+          "id": "pol-kam-036",
+          "type": "flashcard",
+          "topic": "kam-values",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Co znaczy przenośnia „kamienie rzucane na szaniec”?",
+          "back": "ludzie, którzy jak kamienie wzmacniające umocnienie obronne poświęcają siebie – nawet życie – dla ojczyzny",
+          "explanation": "Szaniec to umocnienie obronne (wał ziemny), wzmacniane kamieniami. Bohaterowie są jak takie kamienie: każdy z osobna jest mały, ale razem tworzą obronę."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l4",
+      "type": "regular",
+      "title": "Teza, argument, przykład",
+      "intro": {
+        "title": "Jak zbudować rozprawkę?",
+        "text": "Rozprawka to wypowiedź, w której trzeba uzasadnić swoje stanowisko.\n• Wstęp – teza (stanowisko) albo hipoteza (przypuszczenie do sprawdzenia).\n• Rozwinięcie – co najmniej dwa argumenty, każdy w osobnym akapicie i poparty przykładem z lektury.\n• Zakończenie – podsumowanie i potwierdzenie tezy."
+      },
+      "questions": [
+        {
+          "id": "pol-kam-037",
+          "type": "single_choice",
+          "topic": "rozprawka",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Czym jest teza w rozprawce?",
+          "options": [
+            "stanowiskiem, które autor rozprawki uzasadnia",
+            "pytaniem bez odpowiedzi",
+            "streszczeniem lektury",
+            "cytatem z lektury"
+          ],
+          "answer": 0,
+          "explanation": "Teza to stanowisko postawione we wstępie, które w rozwinięciu uzasadnia się argumentami."
+        },
+        {
+          "id": "pol-kam-038",
+          "type": "single_choice",
+          "topic": "argument",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Które zdanie może być tezą rozprawki?",
+          "options": [
+            "Prawdziwa przyjaźń sprawdza się w trudnych chwilach.",
+            "Czy przyjaźń jest ważna?",
+            "Rudy nazywał się Jan Bytnar.",
+            "W tej pracy napiszę o pewnej książce."
+          ],
+          "answer": 0,
+          "explanation": "Teza to twierdzenie, z którym można się zgodzić lub nie. Pytanie to problem, a zdanie „Rudy nazywał się Jan Bytnar” to fakt – nie ma czego udowadniać."
+        },
+        {
+          "id": "pol-kam-039",
+          "type": "match_pairs",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Połącz element rozprawki z jego rolą.",
+          "pairs": [
+            [
+              "teza",
+              "stanowisko przedstawione we wstępie"
+            ],
+            [
+              "argument",
+              "uzasadnienie, dlaczego teza jest słuszna"
+            ],
+            [
+              "przykład",
+              "wydarzenie z lektury potwierdzające argument"
+            ],
+            [
+              "zakończenie",
+              "podsumowanie i potwierdzenie tezy"
+            ]
+          ],
+          "explanation": "Teza – stanowisko, argument – uzasadnienie, przykład – konkret z lektury, zakończenie – podsumowanie."
+        },
+        {
+          "id": "pol-kam-040",
+          "type": "single_choice",
+          "topic": "argument",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Teza: „Przyjaźń wymaga poświęcenia”. Który argument z przykładem jest najtrafniejszy?",
+          "options": [
+            "Prawdziwy przyjaciel jest gotów zaryzykować dla drugiej osoby własne bezpieczeństwo – jak Alek i Zośka w akcji pod Arsenałem.",
+            "Alek miał w szkole wielu kolegów.",
+            "Książkę „Kamienie na szaniec” napisał Aleksander Kamiński.",
+            "Przyjaźń jest miła, bo z przyjacielem można chodzić do kina."
+          ],
+          "answer": 0,
+          "explanation": "Dobry argument uzasadnia tezę, a przykład pokazuje go w działaniu. Pozostałe zdania to fakty niezwiązane z poświęceniem albo uzasadnienia powierzchowne."
+        },
+        {
+          "id": "pol-kam-041",
+          "type": "multiple_choice",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz wyrażenia, które pomagają wprowadzić kolejny argument.",
+          "options": [
+            "po pierwsze",
+            "ponadto",
+            "kolejnym argumentem jest",
+            "dawno, dawno temu",
+            "nagle"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "„Po pierwsze”, „ponadto”, „kolejnym argumentem jest” porządkują wywód. „Dawno, dawno temu” i „nagle” pasują do opowiadania."
+        },
+        {
+          "id": "pol-kam-042",
+          "type": "true_false",
+          "topic": "rozprawka",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W rozprawce każdy argument najlepiej zapisać w osobnym akapicie.",
+          "answer": true,
+          "explanation": "Prawda. Osobny akapit dla każdego argumentu (z przykładem i komentarzem) sprawia, że praca jest przejrzysta."
+        },
+        {
+          "id": "pol-kam-043",
+          "type": "single_choice",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Czym różni się hipoteza od tezy?",
+          "options": [
+            "Hipotezę sprawdza się w trakcie wywodu, a tezy broni się od początku.",
+            "Hipoteza zawsze jest fałszywa.",
+            "Teza pojawia się dopiero w zakończeniu.",
+            "Niczym – to dwa słowa na to samo."
+          ],
+          "answer": 0,
+          "explanation": "Tezę stawia się na początku i jej się broni. Hipoteza to przypuszczenie – sprawdza się ją w wywodzie i dopiero w zakończeniu potwierdza lub odrzuca."
+        },
+        {
+          "id": "pol-kam-044",
+          "type": "fill_gap",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Rozprawkę kończy ___, w którym autor ___ swoją tezę.",
+          "answer": [
+            "zakończenie",
+            "potwierdza"
+          ],
+          "gaps": [
+            [
+              "zakończenie",
+              "wstęp",
+              "argument"
+            ],
+            [
+              "potwierdza",
+              "zmienia",
+              "pomija"
+            ]
+          ],
+          "explanation": "W zakończeniu podsumowuje się argumenty i potwierdza tezę postawioną we wstępie."
+        },
+        {
+          "id": "pol-kam-045",
+          "type": "order_words",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ułóż elementy rozprawki w poprawnej kolejności.",
+          "answer": [
+            "wstęp z tezą",
+            "pierwszy argument z przykładem",
+            "drugi argument z przykładem",
+            "zakończenie"
+          ],
+          "explanation": "Kompozycja trójdzielna: wstęp z tezą → argumenty z przykładami → zakończenie."
+        },
+        {
+          "id": "pol-kam-046",
+          "type": "true_false",
+          "topic": "argument",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zdanie „Tak uważa większość moich kolegów” jest mocnym argumentem w rozprawce egzaminacyjnej.",
+          "answer": false,
+          "explanation": "Fałsz. Odwołanie się do opinii większości to słaby argument. Liczy się logiczne uzasadnienie poparte przykładem z lektury."
+        },
+        {
+          "id": "pol-kam-047",
+          "type": "type_answer",
+          "topic": "writing",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ile wyrazów co najmniej powinno liczyć wypracowanie na egzaminie ósmoklasisty z języka polskiego? Wpisz liczbę.",
+          "answer": [
+            "200"
+          ],
+          "explanation": "Wypracowanie powinno mieć co najmniej 200 wyrazów – krótsza praca traci punkty."
+        },
+        {
+          "id": "pol-kam-048",
+          "type": "single_choice",
+          "topic": "rozprawka",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Które wyrażenie najlepiej rozpoczyna zakończenie rozprawki?",
+          "options": [
+            "Podsumowując,",
+            "Po pierwsze,",
+            "Na przykład,",
+            "Z drugiej strony,"
+          ],
+          "answer": 0,
+          "explanation": "„Podsumowując” sygnalizuje zakończenie. „Po pierwsze” otwiera argument, a „na przykład” wprowadza przykład."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l5",
+      "type": "regular",
+      "title": "Rozprawka i charakterystyka w praktyce",
+      "intro": {
+        "title": "Zadania jak na egzaminie",
+        "text": "Na egzaminie spotkasz zadania do tekstu i dłuższą wypowiedź pisemną.\n• Charakterystyka: przedstawienie postaci → wygląd → cechy z przykładami → ocena.\n• Rozprawka: teza → argumenty z przykładami → zakończenie.\nW obu formach najważniejsze są przykłady z lektury."
+      },
+      "length": 6,
+      "questions": [
+        {
+          "id": "pol-kam-049",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeczytaj tekst i wykonaj zadania.",
+          "textTitle": "Harcerze w podziemiu",
+          "text": "Gdy jesienią 1939 roku Warszawa znalazła się pod okupacją niemiecką, harcerstwo nie przestało działać – zeszło do podziemia. Konspiracyjna organizacja harcerzy przyjęła nazwę Szare Szeregi. Jej członkowie musieli zachowywać tajemnicę: posługiwali się pseudonimami i nikomu nie zdradzali, czym się zajmują.\n\nNajmłodsi harcerze, zgrupowani w tak zwanym Zawiszy, uczyli się między innymi udzielania pierwszej pomocy i służby łączności – przygotowywali się do zadań, które mogły się przydać w przyszłości. Starsi prowadzili mały sabotaż: malowali na murach hasła i znaki, rozrzucali ulotki, ośmieszali propagandę okupanta. Najstarsi wchodzili w skład Grup Szturmowych, które wykonywały akcje zbrojne.\n\nDla wielu młodych ludzi działalność w Szarych Szeregach była nie tylko walką, lecz także szkołą charakteru. Harcerze starali się żyć zgodnie ze swoimi zasadami: uczyć się – często na tajnych kompletach – pomagać innym i dbać o to, by wojna nie odebrała im człowieczeństwa.",
+          "explanation": "Odpowiedzi szukaj w konkretnych zdaniach tekstu – na egzaminie liczy się to, co jest napisane, a nie to, co wiadomo z innych źródeł.",
+          "questions": [
+            {
+              "id": "pol-kam-049a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Jaki jest główny temat tekstu?",
+              "options": [
+                "działalność harcerzy w konspiracji w czasie okupacji",
+                "historia Warszawy przed wojną",
+                "zasady udzielania pierwszej pomocy",
+                "losy jednego harcerza"
+              ],
+              "answer": 0,
+              "explanation": "Cały tekst opisuje, jak harcerze działali tajnie w czasie okupacji."
+            },
+            {
+              "id": "pol-kam-049b",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Oceń prawdziwość zdań.",
+              "statements": [
+                {
+                  "text": "Członkowie Szarych Szeregów posługiwali się pseudonimami.",
+                  "answer": true
+                },
+                {
+                  "text": "Najmłodsi harcerze brali udział w akcjach zbrojnych.",
+                  "answer": false
+                },
+                {
+                  "text": "Według autora działalność w Szarych Szeregach kształtowała charakter.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Pseudonimy – prawda (akapit 1). Akcje zbrojne prowadziły Grupy Szturmowe, czyli najstarsi, nie najmłodsi. Szkoła charakteru – prawda (akapit 3)."
+            },
+            {
+              "id": "pol-kam-049c",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Co oznacza w tekście wyrażenie „zeszło do podziemia”?",
+              "options": [
+                "zaczęło działać tajnie",
+                "przeniosło się do piwnic",
+                "przestało istnieć",
+                "wyjechało z kraju"
+              ],
+              "answer": 0,
+              "explanation": "To związek frazeologiczny: „zejść do podziemia” to zacząć działać tajnie, w konspiracji."
+            },
+            {
+              "id": "pol-kam-049d",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 3,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Do której grupy według tekstu należałby harcerz malujący hasła na murach?",
+              "options": [
+                "do starszych harcerzy prowadzących mały sabotaż",
+                "do Zawiszy",
+                "do Grup Szturmowych",
+                "do żadnej z grup"
+              ],
+              "answer": 0,
+              "explanation": "Malowanie haseł to mały sabotaż – zajmowali się nim „starsi”, czyli grupa między Zawiszą a Grupami Szturmowymi."
+            }
+          ]
+        },
+        {
+          "id": "pol-kam-050",
+          "type": "single_choice",
+          "topic": "charakterystyka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Od czego zwykle zaczyna się charakterystykę postaci?",
+          "options": [
+            "od przedstawienia postaci: kim jest i jaką rolę odgrywa w utworze",
+            "od oceny postaci",
+            "od streszczenia całej lektury",
+            "od cytatu z innego utworu"
+          ],
+          "answer": 0,
+          "explanation": "Charakterystyka zaczyna się od przedstawienia: kim jest postać, z jakiego utworu pochodzi, jaką odgrywa w nim rolę. Ocena pojawia się na końcu."
+        },
+        {
+          "id": "pol-kam-051",
+          "type": "order_words",
+          "topic": "charakterystyka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Ułóż elementy charakterystyki w poprawnej kolejności.",
+          "answer": [
+            "przedstawienie postaci",
+            "wygląd zewnętrzny",
+            "cechy charakteru z przykładami",
+            "ocena postaci"
+          ],
+          "explanation": "Plan charakterystyki: przedstawienie → wygląd → cechy charakteru poparte przykładami → ocena postaci."
+        },
+        {
+          "id": "pol-kam-052",
+          "type": "true_false",
+          "topic": "charakterystyka",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń, czy zdania o charakterystyce są prawdziwe.",
+          "statements": [
+            {
+              "text": "Cechy charakteru należy poprzeć przykładami zachowań bohatera.",
+              "answer": true
+            },
+            {
+              "text": "W charakterystyce nie wolno wyrażać własnej opinii o postaci.",
+              "answer": false
+            },
+            {
+              "text": "Charakterystykę można zakończyć oceną, czy postać może być wzorem do naśladowania.",
+              "answer": true
+            }
+          ],
+          "explanation": "Cechy trzeba udowodnić zachowaniem bohatera. Własna opinia jest potrzebna – to ocena postaci, którą często kończy się pracę, np. pytaniem, czy bohater może być wzorem."
+        },
+        {
+          "id": "pol-kam-053",
+          "type": "single_choice",
+          "topic": "charakterystyka",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Który przykład najlepiej potwierdza cechę „odwaga” w charakterystyce Alka?",
+          "options": [
+            "Zdjął niemiecką tablicę z pomnika Kopernika, choć groziła za to surowa kara.",
+            "Lubił sport.",
+            "Chodził do Gimnazjum im. Stefana Batorego.",
+            "Miał wielu przyjaciół."
+          ],
+          "answer": 0,
+          "explanation": "Przykład musi pokazywać cechę w działaniu. Zdjęcie tablicy z pomnika groziło surową karą – to dowód odwagi. Pozostałe zdania to informacje, a nie dowody odwagi."
+        },
+        {
+          "id": "pol-kam-054",
+          "type": "fill_gap",
+          "topic": "argument",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W rozprawce argumenty należy popierać ___ z lektury.",
+          "answer": [
+            "przykładami"
+          ],
+          "gaps": [
+            [
+              "przykładami",
+              "pytaniami",
+              "rymami"
+            ]
+          ],
+          "explanation": "Argument bez przykładu jest gołosłowny. Przykład z lektury pokazuje, że argument „działa”."
+        },
+        {
+          "id": "pol-kam-055",
+          "type": "single_choice",
+          "topic": "argument",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Teza: „Warto poświęcać się dla innych”. Który przykład z „Kamieni na szaniec” NIE pasuje do tej tezy?",
+          "options": [
+            "Rudy miał wiele zainteresowań i dużo czytał.",
+            "Alek i Zośka ryzykowali życie, by odbić Rudego.",
+            "Rudy podczas przesłuchań nie wydał kolegów.",
+            "Harcerze z narażeniem życia prowadzili mały sabotaż, by podtrzymać ducha Polaków."
+          ],
+          "answer": 0,
+          "explanation": "Zainteresowania Rudego to prawdziwa informacja, ale nie ma nic wspólnego z poświęceniem. Pozostałe przykłady pokazują ryzyko podjęte dla innych."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne: tekst i charakterystyka",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w stylu egzaminu ósmoklasisty: czytanie ze zrozumieniem, krótka charakterystyka i zadanie „prawda/fałsz”. Przy zadaniu otwartym porównaj swoją odpowiedź ze wzorem i uczciwie przyznaj sobie punkty."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "pol-kam-056",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Przeczytaj tekst i wykonaj zadania.",
+          "textTitle": "Skąd wziął się tytuł?",
+          "text": "Tytuł książki Aleksandra Kamińskiego nawiązuje do wiersza Juliusza Słowackiego „Testament mój”. Poeta zwraca się w nim do przyjaciół i do kolejnych pokoleń. Prosi, by żywi nie tracili nadziei, a gdy będzie trzeba – byli gotowi oddać życie za ojczyznę jak kamienie rzucane na szaniec.\n\nSzaniec to dawne umocnienie obronne, najczęściej wał usypany z ziemi. Aby był wytrzymały, wzmacniano go kamieniami. Pojedynczy kamień niewiele znaczy, ale wiele kamieni razem tworzy mur, który zatrzymuje wroga. Kamiński użył tej przenośni, by pokazać, że jego bohaterowie – zwykli chłopcy z Warszawy – stali się częścią wspólnej obrony kraju.\n\nKsiążka ukazała się w 1943 roku, w konspiracji. Autor podpisał ją pseudonimem, ponieważ wydawanie takich książek było surowo karane przez okupanta. Czytali ją młodzi ludzie w całej okupowanej Polsce, a dla wielu z nich stała się wzorem postawy.",
+          "points": 4,
+          "explanation": "Przy zadaniach do tekstu wracaj do konkretnych akapitów: tytuł i wiersz – akapit 1, szaniec – akapit 2, wydanie książki – akapit 3.",
+          "questions": [
+            {
+              "id": "pol-kam-056a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Do jakiego utworu nawiązuje tytuł książki?",
+              "options": [
+                "„Testament mój” Juliusza Słowackiego",
+                "„Pan Tadeusz” Adama Mickiewicza",
+                "„Rota” Marii Konopnickiej",
+                "„Bogurodzica”"
+              ],
+              "answer": 0,
+              "explanation": "Pierwsze zdanie tekstu: tytuł nawiązuje do wiersza „Testament mój”."
+            },
+            {
+              "id": "pol-kam-056b",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Czym jest szaniec?",
+              "options": [
+                "umocnieniem obronnym, np. wałem ziemnym",
+                "rodzajem broni",
+                "harcerskim zastępem",
+                "pomnikiem ku czci poległych"
+              ],
+              "answer": 0,
+              "explanation": "Akapit 2: „Szaniec to dawne umocnienie obronne, najczęściej wał usypany z ziemi”."
+            },
+            {
+              "id": "pol-kam-056c",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Oceń prawdziwość zdań.",
+              "statements": [
+                {
+                  "text": "Według tekstu pojedynczy kamień może sam zatrzymać wroga.",
+                  "answer": false
+                },
+                {
+                  "text": "Książka została wydana w czasie wojny.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Tekst mówi wprost, że pojedynczy kamień „niewiele znaczy”. Książka ukazała się w 1943 roku, czyli w czasie wojny."
+            },
+            {
+              "id": "pol-kam-056d",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 3,
+              "grade": 8,
+              "semester": 2,
+              "prompt": "Jaką funkcję pełni w tekście przenośnia o kamieniach?",
+              "options": [
+                "pokazuje, że wspólny wysiłek wielu ludzi tworzy siłę obrony",
+                "wyjaśnia, jak budowano domy w Warszawie",
+                "ośmiesza bohaterów książki",
+                "opisuje wygląd okładki książki"
+              ],
+              "answer": 0,
+              "explanation": "Przenośnia pokazuje, że siła rodzi się ze wspólnoty – wielu zwykłych ludzi razem tworzy obronę."
+            }
+          ]
+        },
+        {
+          "id": "pol-kam-057",
+          "type": "open",
+          "topic": "charakterystyka",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Napisz krótką charakterystykę Alka (6–8 zdań). Przedstaw bohatera, wymień co najmniej dwie cechy charakteru, każdą potwierdź przykładem z lektury, i oceń postać.",
+          "modelAnswer": "Aleksy Dawidowski, pseudonim Alek, to jeden z trzech głównych bohaterów „Kamieni na szaniec” Aleksandra Kamińskiego. Był warszawskim harcerzem z drużyny nazywanej Pomarańczarnią i uczniem Gimnazjum im. Stefana Batorego. Był pogodny, pełen energii i lubił ryzyko. Jego najważniejszą cechą była odwaga: w ramach małego sabotażu zdjął niemiecką tablicę z pomnika Mikołaja Kopernika, choć groziła za to surowa kara. Był też wiernym przyjacielem – wziął udział w akcji pod Arsenałem, w której odbito Rudego, i został w niej ciężko ranny. Zmarł kilka dni później. Uważam, że Alek może być wzorem odwagi i lojalności, choć jego skłonność do brawury bywała niebezpieczna.",
+          "points": 4,
+          "explanation": "Punktacja: 1 pkt – przedstawienie postaci; 1 pkt – dwie trafne cechy charakteru; 1 pkt – przykłady z lektury potwierdzające cechy; 1 pkt – ocena postaci z uzasadnieniem. Jeśli brakuje przykładów, cechy są tylko wyliczone – wtedy nie przyznaje się punktu za przykłady."
+        },
+        {
+          "id": "pol-kam-058",
+          "type": "true_false",
+          "topic": "kam-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń prawdziwość zdań.",
+          "statements": [
+            {
+              "text": "Celem akcji pod Arsenałem było odbicie Rudego i innych więźniów.",
+              "answer": true
+            },
+            {
+              "text": "Zośka zginął w akcji pod Arsenałem.",
+              "answer": false
+            }
+          ],
+          "points": 1,
+          "explanation": "Akcja pod Arsenałem miała uwolnić Rudego i innych więźniów. Zośka przeżył tę akcję – zginął kilka miesięcy później pod Sieczychami."
+        }
+      ]
+    },
+    {
+      "id": "pol-kam-l7",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne: rozprawka",
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania sprawdzające umiejętność argumentowania: wybór trafnego przykładu, skrócona rozprawka i budowa rozprawki. Pamiętaj: teza, argumenty z przykładami, zakończenie."
+      },
+      "length": 3,
+      "questions": [
+        {
+          "id": "pol-kam-059",
+          "type": "single_choice",
+          "topic": "argument",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Teza: „Przyjaźń sprawdza się w sytuacjach zagrożenia”. Który przykład z „Kamieni na szaniec” najlepiej ją potwierdza?",
+          "options": [
+            "Zośka i Alek biorą udział w akcji odbicia aresztowanego Rudego.",
+            "Bohaterowie chodzą razem do jednej szkoły.",
+            "Rudy ma wiele zainteresowań.",
+            "Alek pochodzi z zamożnej rodziny."
+          ],
+          "answer": 0,
+          "points": 1,
+          "explanation": "Przykład musi dotyczyć zagrożenia i przyjaźni jednocześnie. Akcja pod Arsenałem to przyjaciele ratujący Rudego z narażeniem życia."
+        },
+        {
+          "id": "pol-kam-060",
+          "type": "open",
+          "topic": "writing",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Napisz rozprawkę w skróconej formie (8–12 zdań) na temat: „Czy warto poświęcać się dla innych?”. Postaw tezę, podaj dwa argumenty, każdy poprzyj przykładem z „Kamieni na szaniec”, i napisz zakończenie.",
+          "modelAnswer": "Uważam, że warto poświęcać się dla innych, ponieważ to, co robimy dla drugiego człowieka, nadaje sens naszemu życiu. Po pierwsze, poświęcenie buduje prawdziwą przyjaźń. W „Kamieniach na szaniec” Aleksandra Kamińskiego, gdy gestapo aresztowało Rudego, Zośka i Alek wzięli udział w akcji pod Arsenałem, aby go uwolnić, choć narażali własne życie. Ich przyjaźń okazała się silniejsza niż strach. Po drugie, poświęcenie dla wspólnego dobra daje innym nadzieję. Harcerze z Szarych Szeregów ryzykowali, malując na murach kotwicę – znak Polski Walczącej – bo chcieli podtrzymać ducha mieszkańców okupowanej Warszawy. Ich odwaga pokazywała, że Polacy się nie poddali. Podsumowując, warto poświęcać się dla innych, bo dzięki temu wzmacniamy więzi między ludźmi i dodajemy innym sił – tak jak bohaterowie książki Kamińskiego.",
+          "points": 5,
+          "explanation": "Punktacja (5 pkt): 1 pkt – jasno sformułowana teza; po 1 pkt za każdy z dwóch argumentów trafnie poparty przykładem z lektury (razem 2 pkt); 1 pkt – zakończenie potwierdzające tezę; 1 pkt – spójność i poprawność językowa (np. słowa „po pierwsze”, „ponadto”, „podsumowując”). Uwaga: na egzaminie pełne wypracowanie liczy co najmniej 200 wyrazów."
+        },
+        {
+          "id": "pol-kam-061",
+          "type": "multiple_choice",
+          "topic": "rozprawka",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Zaznacz elementy, które muszą znaleźć się w rozprawce.",
+          "options": [
+            "teza lub hipoteza",
+            "argumenty",
+            "przykłady",
+            "zakończenie",
+            "dialog bohaterów",
+            "rymy"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "points": 1,
+          "explanation": "Rozprawka to teza (lub hipoteza), argumenty, przykłady i zakończenie. Dialog bohaterów i rymy nie są jej elementami."
+        }
+      ]
+    }
+  ]
+}
