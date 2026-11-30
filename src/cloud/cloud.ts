@@ -59,7 +59,9 @@ export async function initCloud() {
   f.auth.onAuthStateChanged(f.authInst, async (u) => {
     const wasSignedIn = !!user;
     user = u;
-    if (u && !wasSignedIn) await withLoading(syncAll()).catch(() => toast('Nie udało się zsynchronizować z chmurą.'));
+    // Bez kreta na całą synchronizację: w trakcie mogą pojawić się pytania (okienka),
+    // a ekran ładowania nie może ich zasłaniać. Kret pokazuje się tylko przy pobieraniu.
+    if (u && !wasSignedIn) await syncAll().catch(() => toast('Nie udało się zsynchronizować z chmurą.'));
     authListeners.forEach((fn) => fn(!!u));
   });
   // Po każdym zapisie lokalnym: wyślij do chmury (z małym opóźnieniem).
@@ -88,7 +90,7 @@ async function upload(s: SaveState) {
 export async function syncAll() {
   const f = await load();
   if (!f || !user) return;
-  const snap = await f.fs.getDocs(f.fs.collection(f.db, 'users', user.uid, 'profiles'));
+  const snap = await withLoading(f.fs.getDocs(f.fs.collection(f.db, 'users', user.uid, 'profiles')));
   const cloud = new Map<string, SaveState>();
   snap.forEach((d) => { try { cloud.set(d.id, migrate(d.data())); } catch { /* pomiń uszkodzony */ } });
 
@@ -112,7 +114,7 @@ export async function syncAll() {
     const drop = choice === 0 ? winner : loser;
     backupProfile(drop, 'sync-' + Date.now());
     putProfile(keep);
-    await upload(keep);
+    await withLoading(upload(keep));
   }
 
   // 2) Profile tylko na tym urządzeniu (tryb gościa): zaproponuj przeniesienie na konto.
@@ -126,7 +128,7 @@ export async function syncAll() {
     if (move === 1) {
       for (const p of localOnly.slice(0, free)) {
         const s = peekProfile(p.id);
-        if (s) await upload(s);
+        if (s) await withLoading(upload(s));
       }
       toast('Profile zapisane na koncie.');
     }

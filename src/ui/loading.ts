@@ -18,9 +18,30 @@ function show() {
   overlay.setAttribute('aria-live', 'polite');
   overlay.innerHTML = `${moleInHoleSVG()}<p class="loading-text">E8 Mole · Ładuję…</p>`;
   document.body.append(overlay);
+  // Bezpiecznik: jeśli coś trwa podejrzanie długo (np. zamknięte okno logowania
+  // albo brak internetu), pozwól schować kreta i wrócić do aplikacji.
+  const el = overlay;
+  slowTimer = window.setTimeout(() => {
+    if (overlay !== el) return;
+    const box = document.createElement('div');
+    box.className = 'loading-slow';
+    box.innerHTML = '<p class="small">To trwa dłużej niż zwykle. Sprawdź internet albo okno logowania.</p>';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn soft';
+    btn.textContent = 'Ukryj';
+    btn.onclick = () => hide();
+    box.append(btn);
+    el.append(box);
+    btn.focus();
+  }, 15000);
 }
 
+let slowTimer: number | null = null;
+
 function hide() {
+  if (slowTimer) clearTimeout(slowTimer);
+  slowTimer = null;
   overlay?.remove();
   overlay = null;
 }
