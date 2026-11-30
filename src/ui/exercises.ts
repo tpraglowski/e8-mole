@@ -32,6 +32,7 @@ export interface ExerciseOptions {
   lang: 'pl' | 'en';          // język treści
   mathKeyboard: boolean;      // pokaż klawiaturę matematyczną przy polach liczbowych
   examMode?: boolean;         // egzamin próbny: bez kolorów do końca
+  nested?: boolean;           // podpunkt zadania (czytanie/słuchanie) – bez ramki z lekturą
 }
 
 // Pliki mp3 z folderu content (do zadań ze słuchania).
@@ -509,7 +510,7 @@ function openView(q: Question, o: ExerciseOptions): ExerciseView {
 // ---------- czytanie / słuchanie: tekst + kilka pytań ----------
 
 function compositeView(q: Question, o: ExerciseOptions, kind: 'reading' | 'listening'): ExerciseView {
-  const subs = (q.questions ?? []).map((sq) => renderExercise(sq, { ...o, submit: o.onChange }));
+  const subs = (q.questions ?? []).map((sq) => renderExercise(sq, { ...o, submit: o.onChange, nested: true }));
   let left: HTMLElement;
   if (kind === 'reading') {
     left = h('div', { class: 'passage', tabindex: '0', 'aria-label': 'Tekst do przeczytania' },
@@ -578,6 +579,17 @@ function listeningPlayer(q: Question, o: ExerciseOptions): HTMLElement {
 
 /** Tworzy widok ćwiczenia dla dowolnego typu pytania. */
 export function renderExercise(q: Question, o: ExerciseOptions): ExerciseView {
+  const view = renderByType(q, o);
+  // Pytanie o lekturę: pełny tytuł w osobnej ramce nad zadaniem.
+  if (q.lektura && !o.nested) {
+    view.el.prepend(h('aside', { class: 'lektura-box', 'aria-label': 'Lektura' },
+      h('span', { html: icon('book', 20) }),
+      h('span', null, h('span', { class: 'lektura-label' }, 'Lektura: '), q.lektura)));
+  }
+  return view;
+}
+
+function renderByType(q: Question, o: ExerciseOptions): ExerciseView {
   const lang = q.lang ?? o.lang;
   const opts = { ...o, lang };
   switch (q.type) {

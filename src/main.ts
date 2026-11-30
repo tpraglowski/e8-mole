@@ -18,6 +18,7 @@ import './ui/screens/grade';
 import './ui/screens/home';
 import './ui/screens/lesson';
 import './ui/screens/summary';
+import './ui/screens/refresher';
 import './ui/screens/minigame';
 import './ui/screens/exam';
 import './ui/screens/progressScreens';

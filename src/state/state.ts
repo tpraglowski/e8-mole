@@ -35,6 +35,7 @@ export interface ComboProgress {
   minigames: Record<string, 'done' | 'skipped'>; // id sekcji → stan
   celebratedSections: string[];       // sekcje, dla których była już animacja
   celebratedSemester: boolean;
+  refresherAsked: string[];           // sekcje, przy których zapytano już o powtórkę
 }
 
 /** Lekcja przerwana w połowie – wznawiana od tego samego pytania. */
@@ -107,7 +108,7 @@ export function defaultSettings(): Settings {
 export function emptyCombo(): ComboProgress {
   return {
     currentSection: null, currentLesson: null, completedLessons: [],
-    minigames: {}, celebratedSections: [], celebratedSemester: false,
+    minigames: {}, celebratedSections: [], celebratedSemester: false, refresherAsked: [],
   };
 }
 

@@ -38,6 +38,7 @@ export async function loadAllSections(): Promise<Section[]> {
   for (const b of banks) {
     Object.assign(TOPIC_NAMES, b.topics ?? {});
     for (const q of b.questions) {
+      tagLektura(q, b.lektury);
       q.grade ??= b.grade;
       q.semester ??= 1;
       questionIndex.set(q.id, { q, sectionId: b.id, lessonId: '', subject: b.subject, grade: q.grade, semester: q.semester, review: true });
@@ -49,6 +50,7 @@ export async function loadAllSections(): Promise<Section[]> {
     Object.assign(TOPIC_NAMES, s.topics ?? {});
     for (const l of s.lessons) {
       for (const q of l.questions) {
+        tagLektura(q, s.lektury);
         // Pytanie dziedziczy klasę i semestr z sekcji, jeśli ich nie ma.
         q.grade ??= s.grade;
         q.semester ??= s.semester;
@@ -58,6 +60,12 @@ export async function loadAllSections(): Promise<Section[]> {
     }
   }
   return allSections;
+}
+
+/** Ustawia pełny tytuł lektury na podstawie tematu pytania (także w podpunktach). */
+function tagLektura(q: Question, map?: Record<string, string>) {
+  if (map?.[q.topic]) q.lektura ??= map[q.topic];
+  q.questions?.forEach((sq) => { if (map?.[sq.topic]) sq.lektura ??= map[sq.topic]; });
 }
 
 /** Sekcje wybranej klasy i semestru w kolejności na mapie. */

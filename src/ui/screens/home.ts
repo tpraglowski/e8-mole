@@ -172,7 +172,9 @@ function mapView(s: SaveState, sections: Section[]): HTMLElement {
         h('div', { class: 'banner-text' },
           h('p', { class: 'eyebrow' }, `${SUBJECT_NAMES[sec.subject]} · sekcja ${si + 1}`),
           h('h2', null, sec.theme),
-          h('p', { class: 'small' }, sec.title)),
+          h('p', { class: 'small' }, sec.title),
+          sec.refresher && st !== 'locked' ? h('button', { type: 'button', class: 'chip-btn small refresher-btn', onclick: () => go('refresher', { sectionId: sec.id }),
+            html: `${icon('book', 16)}<span>Ściąga</span>` }) : null),
         h('span', { class: 'banner-state', title: `Sekcja ${stLabel}`, 'aria-label': `Sekcja ${stLabel}`,
           html: icon(st === 'done' ? 'star' : st === 'locked' ? 'lock' : 'flag', 26) })));
 

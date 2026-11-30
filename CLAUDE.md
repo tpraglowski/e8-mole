@@ -24,9 +24,10 @@ TypeScript + Vite + zwykły DOM (bez frameworka) + zwykły CSS (zmienne CSS na w
 
 ## Zasady
 - Każda zmiana zapisu (`SaveState`) = podbij `STATE_VERSION` i dopisz krok w `migrate()`. Nigdy nie kasuj postępu.
+- Sekcja może mieć `refresher` (ściąga proponowana na start działu) i `lektury` (temat → pełny tytuł lektury, pokazywany w ramce nad pytaniem).
 - Nowe pytanie musi mieć: `id` (unikalne), `type`, `topic`, `difficulty` (1–3), `grade`, `semester`, `prompt`, `explanation`.
 - Pytania piszemy sami, w stylu egzaminu – nie kopiujemy arkuszy CKE ani podręczników. Fabuła i karty: własne postacie i nazwy.
-- Kret pojawia się tylko w logo i na ekranie ładowania. Ikonki jednokolorowe (SVG, currentColor), zawsze z tekstem lub aria-label.
+- Kret pojawia się w logo, na ekranie ładowania, przy seriach 5/10/15 idealnych odpowiedzi i na podsumowaniu lekcji (decyzja właściciela) – nie jest gadającą maskotką. Ikonki jednokolorowe (SVG, currentColor), zawsze z tekstem lub aria-label.
 - Commit po każdej skończonej zmianie, krótkie wiadomości po angielsku w trybie rozkazującym, push na `main`.
 
 ## Bezpieczeństwo (bez wyjątków)

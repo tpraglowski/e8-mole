@@ -417,6 +417,20 @@ export async function startLesson(p: LessonParams) {
     s.activeLesson = null;
     save(); // porzucenie lekcji też zapisujemy
   }
+  // Początek działu: zapytaj, czy przypomnieć temat (np. lekturę czytaną dawno temu).
+  const sec = p.sectionId ? sectionById(p.sectionId) : undefined;
+  if (sec?.refresher && p.kind === 'regular' && sec.lessons[0]?.id === p.lessonId) {
+    const c = comboOf(s, `${sec.grade}-${sec.semester}`);
+    if (!c.completedLessons.includes(p.lessonId!) && !c.refresherAsked.includes(sec.id)) {
+      c.refresherAsked.push(sec.id);
+      save();
+      const want = await dialog('Potrzebujesz powtórzenia?',
+        `Zaczynasz nowy dział: „${sec.theme}”.\nCzy chcesz najpierw przypomnieć sobie ${sec.refresher.title}?`,
+        [{ label: 'Nie, pamiętam' }, { label: 'Tak, przypomnij mi', kind: 'primary' }]);
+      if (want === 1) { go('refresher', { sectionId: sec.id, then: p }); return; }
+      if (want !== 0) return; // zamknięte okienko – zostajemy na mapie (zapytamy przez przycisk „Ściąga”)
+    }
+  }
   if ((p.kind === 'regular' || p.kind === 'exam') && needsRecap(s)) {
     go('lesson', { kind: 'recap', then: p });
     return;

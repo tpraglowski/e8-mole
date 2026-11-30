@@ -546,3 +546,18 @@ body[data-subject="english"] .lesson { --c: var(--english); --c-soft: var(--engl
 .tile-stat.gold { background: var(--warn-soft); }
 .tile-stat.green { background: var(--ok-soft); }
 .tile-stat.violet { background: var(--accent-soft); }
+
+/* ramka z pełnym tytułem lektury */
+.lektura-box { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: var(--polish-soft); color: var(--polish-ink); border: 1px solid color-mix(in srgb, var(--polish) 40%, transparent); font-weight: 600; }
+.lektura-label { font-weight: 800; }
+
+/* ściąga */
+.refresher-btn { margin-top: 8px; }
+.refresher .lektura-box { margin: 6px 0 14px; }
+.refresher-page { background: var(--c-soft, var(--surface-2)); border-radius: var(--radius); padding: 18px 20px; min-height: 180px; }
+.refresher-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.refresher-head h2 { margin: 0 0 8px; }
+.refresher-text { font-size: 1.06rem; line-height: 1.75; margin: 0; }
+.refresher-dots { display: flex; justify-content: center; gap: 8px; margin: 14px 0; }
+.refresher-dots .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+.refresher-dots .dot.on { background: var(--accent); }

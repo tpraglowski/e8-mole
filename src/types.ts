@@ -34,6 +34,7 @@ export interface Question {
   semester?: Semester;  // jeśli brak – bierzemy z sekcji
   lang?: 'pl' | 'en';   // język treści (do czytania na głos)
   instruction?: string; // polecenie po polsku (np. nad angielskim zdaniem)
+  lektura?: string;     // pełny tytuł lektury, której dotyczy pytanie (pokazywany w ramce)
   prompt: string;
   explanation: string;
   hint?: string;
@@ -91,6 +92,9 @@ export interface Section {
   story: string;          // scenka fabularna po ukończeniu sekcji
   card: { name: string; fact: string; art: string }; // karta kolekcjonerska
   topics?: Record<string, string>; // czytelne nazwy tematów, np. { "fractions-add": "Dodawanie ułamków" }
+  lektury?: Record<string, string>; // temat → pełny tytuł lektury, np. { "wig-plot": "Charles Dickens, „Opowieść wigilijna”" }
+  /** Ściąga proponowana na start działu („Potrzebujesz powtórzenia?”). */
+  refresher?: { title: string; pages: { title: string; text: string }[] };
   lessons: Lesson[];
 }
 
@@ -102,6 +106,7 @@ export interface ReviewBank {
   subject: Subject;
   title: string;
   topics?: Record<string, string>;
+  lektury?: Record<string, string>;
   questions: Question[];
 }
 
