@@ -1,7 +1,7 @@
 {
-  "id": "g7s2-pol-zemsta",
+  "id": "g7s1-pol-zemsta",
   "grade": 7,
-  "semester": 2,
+  "semester": 1,
   "subject": "polish",
   "order": 1,
   "title": "„Zemsta” – komedia, dramat, komizm",
@@ -37,7 +37,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Co jest głównym powodem sporu Cześnika i Rejenta?",
           "options": [
             "naprawa muru granicznego, który dzieli zamek",
@@ -54,7 +54,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Gdzie mieszkają Cześnik Raptusiewicz i Rejent Milczek?",
           "options": [
             "w dwóch częściach tego samego zamku",
@@ -71,7 +71,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Cześnik Raptusiewicz i Rejent Milczek są dobrymi przyjaciółmi i razem remontują zamek.",
           "answer": false,
           "explanation": "Fałsz. Cześnik i Rejent to zawzięci wrogowie, a remont muru staje się powodem ich najostrzejszej kłótni."
@@ -82,7 +82,7 @@
           "topic": "zemsta-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Kogo Cześnik wysyła z poselstwem do Rejenta?",
           "options": [
             "Papkina",
@@ -99,7 +99,7 @@
           "topic": "zemsta-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Kim jest Wacław?",
           "options": [
             "synem Rejenta Milczka",
@@ -116,7 +116,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Kogo kocha Wacław?",
           "options": [
             "Klarę",
@@ -133,7 +133,7 @@
           "topic": "zemsta-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Cześnik zamierza ożenić się z Podstoliną.",
           "answer": true,
           "explanation": "Prawda. Cześnik planuje ślub z Podstoliną, wdową. Ostatecznie jednak Podstolina wybiera inny układ, co jeszcze bardziej zaostrza konflikt."
@@ -144,7 +144,7 @@
           "topic": "zemsta-plot",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Na czym polega tytułowa zemsta Cześnika?",
           "options": [
             "zmusza Wacława do natychmiastowego ślubu z Klarą",
@@ -161,7 +161,7 @@
           "topic": "zemsta-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Ułóż wydarzenia w kolejności, w jakiej następują w komedii.",
           "answer": [
             "robotnicy Rejenta naprawiają mur",
@@ -177,7 +177,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Jak kończy się „Zemsta”?",
           "options": [
             "ślubem Klary i Wacława oraz pogodzeniem się sąsiadów",
@@ -194,7 +194,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "instruction": "Wybierz właściwe słowa.",
           "prompt": "„Zemsta” to ___ w czterech aktach, a jej autorem jest Aleksander ___.",
           "answer": [
@@ -232,7 +232,7 @@
           "topic": "zemsta-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Połącz bohatera z cechą, która najlepiej go opisuje.",
           "pairs": [
             [
@@ -260,7 +260,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Które nazwisko jest znaczące i podpowiada, że bohater wybucha gniewem?",
           "options": [
             "Raptusiewicz",
@@ -277,7 +277,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Jak brzmi powiedzonko, które ciągle powtarza Cześnik Raptusiewicz? Wpisz dwa słowa.",
           "answer": [
             "Mocium Panie",
@@ -293,7 +293,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Kto w „Zemście” powtarza słowa: „Niech się dzieje wola nieba, z nią się zawsze zgadzać trzeba”?",
           "options": [
             "Rejent Milczek",
@@ -310,7 +310,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Zaznacz cechy Papkina.",
           "options": [
             "tchórzliwy",
@@ -332,7 +332,7 @@
           "topic": "zemsta-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Papkin nazywa sam siebie „lwem Północy”.",
           "answer": true,
           "explanation": "Prawda. Ten wielki przydomek jest śmieszny, bo zupełnie nie pasuje do tchórzliwego Papkina."
@@ -343,7 +343,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Kim jest Klara dla Cześnika?",
           "options": [
             "jego synowicą (bratanicą), którą się opiekuje",
@@ -360,7 +360,7 @@
           "topic": "zemsta-characters",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Zaznacz cechy Rejenta Milczka.",
           "options": [
             "obłudny",
@@ -382,7 +382,7 @@
           "topic": "zemsta-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "nazwisko znaczące",
           "back": "nazwisko, które mówi coś o charakterze bohatera, np. Raptusiewicz – raptus, Milczek – milczący",
           "explanation": "Fredro często nadawał bohaterom nazwiska znaczące, żeby od razu podpowiedzieć widzom, jacy są."
@@ -393,7 +393,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "instruction": "Wybierz właściwe słowa.",
           "prompt": "Cześnik jest ___ i działa pod wpływem emocji, a Rejent mówi cicho i pokornie, ale jest ___.",
           "answer": [
@@ -420,7 +420,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Oceń, czy zdania są prawdziwe.",
           "statements": [
             {
@@ -455,7 +455,7 @@
           "topic": "drama",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "didaskalia",
           "back": "tekst poboczny – wskazówki autora: kto mówi, gdzie toczy się akcja, jak zachowują się postaci",
           "explanation": "Didaskalia pomagają reżyserowi i aktorom. Czytelnik dzięki nim wyobraża sobie scenę."
@@ -466,7 +466,7 @@
           "topic": "drama",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Jak nazywamy wskazówki autora dotyczące miejsca akcji, wyglądu sceny i zachowania postaci?",
           "options": [
             "didaskalia",
@@ -483,7 +483,7 @@
           "topic": "drama",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "W dramacie, tak jak w powieści, wydarzenia opowiada narrator.",
           "answer": false,
           "explanation": "Fałsz. W dramacie nie ma narratora – o wydarzeniach dowiadujemy się z wypowiedzi postaci i z didaskaliów."
@@ -494,7 +494,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Połącz pojęcie z wyjaśnieniem.",
           "pairs": [
             [
@@ -522,7 +522,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Co w „Zemście” najczęściej wyznacza początek nowej sceny?",
           "options": [
             "wejście lub wyjście postaci",
@@ -539,7 +539,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "instruction": "Wybierz właściwe słowa.",
           "prompt": "Wypowiedzi postaci to tekst ___, a didaskalia to tekst ___.",
           "answer": [
@@ -564,7 +564,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Zaznacz cechy dramatu jako rodzaju literackiego.",
           "options": [
             "jest przeznaczony do wystawienia na scenie",
@@ -586,7 +586,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Który fragment jest didaskalium?",
           "options": [
             "(wchodzi, trzymając w ręku list)",
@@ -603,7 +603,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "„Zemsta” jest napisana wierszem.",
           "answer": true,
           "explanation": "Prawda. Postaci „Zemsty” mówią rymowanym wierszem – ośmiozgłoskowcem. Dzięki temu wiele kwestii łatwo zapamiętać."
@@ -614,7 +614,7 @@
           "topic": "drama",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Jak nazywa się dłuższa wypowiedź jednej postaci w dramacie? Wpisz jedno słowo.",
           "answer": [
             "monolog"
@@ -627,7 +627,7 @@
           "topic": "drama",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Dramat to jeden z trzech rodzajów literackich. Jakie są dwa pozostałe?",
           "options": [
             "epika i liryka",
@@ -655,7 +655,7 @@
           "topic": "comedy",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "komizm sytuacyjny",
           "back": "śmieszy zdarzenie: pomyłka, nieporozumienie, ukrywanie się, zbieg okoliczności",
           "explanation": "Komizm sytuacyjny bierze się z tego, co się dzieje, a nie z tego, jak ktoś mówi."
@@ -666,7 +666,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Połącz rodzaj komizmu z jego opisem.",
           "pairs": [
             [
@@ -690,7 +690,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Papkin jest przekonany, że wypił zatrute wino, więc w pośpiechu pisze testament – choć nic mu nie grozi. To przede wszystkim przykład komizmu:",
           "options": [
             "sytuacyjnego",
@@ -707,7 +707,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Powtarzane bez przerwy przez Cześnika „Mocium Panie” to przykład komizmu:",
           "options": [
             "słownego",
@@ -724,7 +724,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Papkin opowiada o swojej wielkiej odwadze, a przy pierwszym zagrożeniu drży ze strachu. To przede wszystkim komizm:",
           "options": [
             "postaci",
@@ -741,7 +741,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Zaznacz cechy komedii.",
           "options": [
             "bawi i śmieszy",
@@ -763,7 +763,7 @@
           "topic": "comedy",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Komedia zwykle kończy się szczęśliwie.",
           "answer": true,
           "explanation": "Prawda. Tak jest też w „Zemście”: ślub zakochanych i zgoda zwaśnionych sąsiadów."
@@ -774,7 +774,7 @@
           "topic": "comedy",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "instruction": "Wybierz właściwe słowa.",
           "prompt": "Zemsta Cześnika kończy się ___ Klary i Wacława, więc zamiast kary przynosi młodym ___.",
           "answer": [
@@ -801,7 +801,7 @@
           "topic": "comedy",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Na czym polega ironia tytułu „Zemsta”?",
           "options": [
             "Zemsta Cześnika spełnia marzenie zakochanych i prowadzi do zgody.",
@@ -818,7 +818,7 @@
           "topic": "comedy",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Ułóż zdanie o komedii.",
           "answer": [
             "komedia",
@@ -838,7 +838,7 @@
           "topic": "comedy",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Wyjaśnij w 2–3 zdaniach, na czym polega komizm postaci Papkina. Podaj jeden przykład z utworu.",
           "modelAnswer": "Papkin jest zabawny, bo uważa się za wielkiego bohatera, a naprawdę jest tchórzem. Nazywa siebie „lwem Północy” i opowiada o swoich czynach, ale gdy myśli, że wypił truciznę, w panice pisze testament. Śmieszy więc różnica między tym, co o sobie mówi, a tym, jak się zachowuje.",
           "points": 2,
@@ -862,7 +862,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Przeczytaj scenę i odpowiedz na pytania.",
           "textTitle": "Sąsiedzi zza płotu",
           "text": "OSOBY: PAN GROMSKI – sąsiad z lewej strony płotu, PAN CICHOWICZ – sąsiad z prawej strony, MARCYŚ – służący Gromskiego\n\nOgród przedzielony niskim płotem. W środku płotu brakuje jednej deski.\n\nSCENA 1\nGROMSKI (wymachuje laską)\nKto mi deskę z płotu zabrał?! Marcyś! Do mnie!\nMARCYŚ (wbiega zdyszany, w jednym bucie)\nJestem, panie! Biegłem, ile sił w nogach… a właściwie w jednej nodze.\nGROMSKI\nIdź do sąsiada i powiedz mu, że jeśli do wieczora deska nie wróci, to… to… sam wiesz co!\nMARCYŚ\nNie wiem, panie.\nGROMSKI\nTo się dowiesz!\n\nSCENA 2\nCICHOWICZ (wychyla się zza płotu, uśmiecha się słodko)\nDzień dobry, drogi sąsiedzie! Ja o niczym nie wiem, ja tylko wyszedłem podlać różyczki.\n(na stronie)\nA deska tak pięknie pasuje do mojej szopy…",
@@ -874,7 +874,7 @@
               "topic": "drama",
               "difficulty": 1,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Który fragment należy do tekstu pobocznego?",
               "options": [
                 "(wbiega zdyszany, w jednym bucie)",
@@ -891,7 +891,7 @@
               "topic": "drama",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Co oznacza didaskalium „(na stronie)”?",
               "options": [
                 "Postać mówi coś tak, jakby inni bohaterowie tego nie słyszeli – zwraca się do widzów.",
@@ -908,7 +908,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Oceń, czy zdania są zgodne z tekstem.",
               "statements": [
                 {
@@ -928,7 +928,7 @@
               "topic": "comedy",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Słowa Marcysia „Biegłem, ile sił w nogach… a właściwie w jednej nodze” to przede wszystkim przykład komizmu:",
               "options": [
                 "słownego",
@@ -945,7 +945,7 @@
               "topic": "zemsta-characters",
               "difficulty": 3,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Do którego bohatera „Zemsty” najbardziej podobny jest Cichowicz?",
               "options": [
                 "do Rejenta Milczka",
@@ -964,7 +964,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Ile aktów ma „Zemsta”?",
           "options": [
             "cztery",
@@ -981,7 +981,7 @@
           "topic": "zemsta-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Na końcu komedii Cześnik i Rejent godzą się.",
           "answer": true,
           "explanation": "Prawda. Po ślubie Klary i Wacława wrogowie zostają rodziną i podają sobie ręce na zgodę."
@@ -992,7 +992,7 @@
           "topic": "drama",
           "difficulty": 1,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "instruction": "Wybierz właściwe słowo.",
           "prompt": "Didaskalia zapisuje się zwykle w ___ albo kursywą.",
           "answer": [
@@ -1013,7 +1013,7 @@
           "topic": "zemsta-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Połącz słowa z bohaterem, który je wypowiada lub który tak o sobie mówi.",
           "pairs": [
             [
@@ -1037,7 +1037,7 @@
           "topic": "writing",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Czy Cześnik naprawdę się zemścił? Napisz 3–4 zdania i uzasadnij swoje zdanie, odwołując się do zakończenia komedii.",
           "modelAnswer": "Moim zdaniem Cześnik tylko pozornie się zemścił. Chciał zrobić na złość Rejentowi, dlatego zmusił Wacława do natychmiastowego ślubu z Klarą. Tymczasem młodzi bardzo się kochali i właśnie tego pragnęli. Zemsta przyniosła więc szczęście zakochanym i doprowadziła do zgody sąsiadów.",
           "points": 2,
@@ -1061,7 +1061,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Przeczytaj tekst i wykonaj zadania.",
           "textTitle": "Dlaczego śmiejemy się w teatrze?",
           "text": "Komedia jest jednym z najstarszych gatunków teatralnych – wystawiano ją już w starożytnej Grecji. Od tamtej pory jej cel się nie zmienił: ma bawić, ale też uczyć. Autorzy komedii pokazują ludzkie wady w krzywym zwierciadle. Widz śmieje się z chciwego skąpca albo tchórzliwego samochwały i nagle zauważa, że podobne cechy ma czasem on sam.\n\nŚmiech w teatrze działa jak bezpieczne lustro. Nie obraża, nie poucza wprost, a jednak skłania do refleksji. Dlatego komedie sprzed dwustu lat nadal bawią publiczność – ludzie wciąż kłócą się o drobiazgi, przechwalają się i trudno im przyznać się do błędu.",
@@ -1074,7 +1074,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Główna myśl tekstu to:",
               "options": [
                 "Komedia bawi, a zarazem pomaga dostrzec własne wady.",
@@ -1091,7 +1091,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Oceń, czy zdania są zgodne z tekstem.",
               "statements": [
                 {
@@ -1111,7 +1111,7 @@
               "topic": "reading",
               "difficulty": 3,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Sformułowanie „krzywe zwierciadło” oznacza w tekście, że komedia:",
               "options": [
                 "pokazuje ludzi w przesadny, wyolbrzymiony sposób",
@@ -1128,7 +1128,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 2,
+              "semester": 1,
               "prompt": "Który bohater „Zemsty” najlepiej pasuje do określenia „tchórzliwy samochwała” z tekstu?",
               "options": [
                 "Papkin",
@@ -1147,7 +1147,7 @@
           "topic": "writing",
           "difficulty": 3,
           "grade": 7,
-          "semester": 2,
+          "semester": 1,
           "prompt": "Napisz 5–6 zdań: który bohater „Zemsty” wydaje się najzabawniejszy? Nazwij rodzaj komizmu związany z tą postacią i podaj dwa przykłady z utworu.",
           "modelAnswer": "Najzabawniejszym bohaterem „Zemsty” jest według mnie Papkin. Nazywa siebie „lwem Północy” i opowiada o swojej odwadze, a tak naprawdę jest tchórzem. To przykład komizmu postaci, bo śmieszy różnica między tym, za kogo się uważa, a tym, jaki jest. Gdy Cześnik wysyła go z poselstwem do Rejenta, Papkin szybko traci pewność siebie. Później, przekonany, że wypił truciznę, w pośpiechu pisze testament – to z kolei komizm sytuacyjny. Papkin bawi widzów, ale pokazuje też, jak śmieszne jest przechwalanie się.",
           "points": 4,

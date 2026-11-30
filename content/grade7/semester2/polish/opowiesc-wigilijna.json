@@ -1,7 +1,7 @@
 {
-  "id": "g7s1-pol-wigilia",
+  "id": "g7s2-pol-wigilia",
   "grade": 7,
-  "semester": 1,
+  "semester": 2,
   "subject": "polish",
   "order": 1,
   "title": "„Opowieść wigilijna” – fabuła, duchy, przemiana bohatera",
@@ -16,7 +16,7 @@
     "reading": "Czytanie ze zrozumieniem",
     "writing": "Wypowiedź pisemna"
   },
-  "story": "W Świecowej Dolinie w każdym oknie stała świeca, ale od lat żadna się nie paliła – mieszkańcy zapomnieli, dla kogo mieliby je zapalać. Gdy ostatnia zagadka o skąpcu, który w jedną noc odzyskał serce, została rozwiązana, w pierwszym oknie błysnął płomyk, potem w drugim i w trzecim, aż cała dolina zajaśniała jak niebo pełne gwiazd.\n\nNajstarsza świeca nie stopiła się jednak w wosk, lecz w kartkę papieru – pierwszą odnalezioną stronę Wielkiego Atlasu. Narysowano na niej wysoką, krętą wieżę, w której każde piętro jest kilka razy wyższe od poprzedniego. Kto wie, ile stopni trzeba będzie pokonać, by dotrzeć na szczyt…",
+  "story": "W Świecowej Dolinie w każdym oknie stała świeca, ale od lat żadna się nie paliła – mieszkańcy zapomnieli, dla kogo mieliby je zapalać. Gdy ostatnia zagadka o skąpcu, który w jedną noc odzyskał serce, została rozwiązana, w pierwszym oknie błysnął płomyk, potem w drugim i w trzecim, aż cała dolina zajaśniała jak niebo pełne gwiazd.\n\nNajstarsza świeca nie stopiła się jednak w wosk, lecz w kartkę papieru – kolejną stronę Wielkiego Atlasu. Narysowano na niej wysoką, krętą wieżę, w której każde piętro jest kilka razy wyższe od poprzedniego. Kto wie, ile stopni trzeba będzie pokonać, by dotrzeć na szczyt…",
   "card": {
     "name": "Świeca Przemiany",
     "fact": "Charles Dickens wydał „Opowieść wigilijną” w grudniu 1843 roku, a pierwszy nakład książki wyprzedał się jeszcze przed Wigilią.",
@@ -38,7 +38,7 @@
           "topic": "wig-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "W jakim mieście rozgrywa się akcja „Opowieści wigilijnej”?",
           "options": [
             "w Londynie",
@@ -55,7 +55,7 @@
           "topic": "wig-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Kiedy rozpoczyna się akcja utworu?",
           "options": [
             "w Wigilię Bożego Narodzenia",
@@ -72,7 +72,7 @@
           "topic": "wig-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jakub Marley był wspólnikiem Ebenezera Scrooge’a.",
           "answer": true,
           "explanation": "Prawda. Marley i Scrooge razem prowadzili interesy, a po śmierci Marleya Scrooge został jedynym właścicielem firmy."
@@ -83,7 +83,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Ile lat przed rozpoczęciem akcji zmarł Jakub Marley?",
           "options": [
             "siedem",
@@ -100,7 +100,7 @@
           "topic": "wig-plot",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jak Scrooge reaguje na zaproszenie siostrzeńca Freda na świąteczny obiad?",
           "options": [
             "Odmawia i wyśmiewa święta.",
@@ -117,7 +117,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Na początku utworu Scrooge chętnie daje pieniądze panom, którzy zbierają datki dla ubogich.",
           "answer": false,
           "explanation": "Fałsz. Scrooge odmawia i pyta, czy nie ma już więzień i przytułków dla biednych. Pokazuje to jego skąpstwo i brak współczucia."
@@ -128,7 +128,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co dźwiga ze sobą duch Jakuba Marleya?",
           "options": [
             "ciężki łańcuch, który sam wykuł za życia",
@@ -145,7 +145,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Ułóż wydarzenia w kolejności, w jakiej następują w utworze.",
           "answer": [
             "Scrooge odmawia Fredowi",
@@ -161,7 +161,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co Scrooge robi rano w dzień Bożego Narodzenia, gdy budzi się po nocy z duchami?",
           "options": [
             "Posyła rodzinie Cratchitów wielkiego indyka.",
@@ -178,7 +178,7 @@
           "topic": "wig-plot",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Scrooge’owi wydaje się, że wizje trwały wiele nocy, a w rzeczywistości duchy odwiedziły go w ciągu jednej nocy.",
           "answer": true,
           "explanation": "Prawda. Rano Scrooge z radością odkrywa, że jest pierwszy dzień świąt – duchy „zrobiły wszystko w jedną noc”, więc może jeszcze naprawić swoje życie."
@@ -189,7 +189,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Po śmierci wspólnika Scrooge nie zmienił szyldu – nad drzwiami wciąż widniał napis „Scrooge i ___”.",
           "answer": [
             "Marley"
@@ -221,7 +221,7 @@
           "topic": "wig-spirits",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Który duch odwiedza Scrooge’a jako pierwszy po Marleyu?",
           "options": [
             "Duch Wigilijnej Przeszłości",
@@ -238,7 +238,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz ducha z tym, co pokazuje Scrooge’owi.",
           "pairs": [
             [
@@ -262,7 +262,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jakie radosne wspomnienie z młodości pokazuje Scrooge’owi Duch Wigilijnej Przeszłości?",
           "options": [
             "świąteczny bal u dawnego pracodawcy, pana Fezziwiga",
@@ -279,7 +279,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Narzeczona odchodzi od młodego Scrooge’a, bo uważa, że pieniądze stały się dla niego ważniejsze niż ona.",
           "answer": true,
           "explanation": "Prawda. Dziewczyna mówi, że jej miejsce w jego sercu zajęło złoto. To moment, w którym widać początek samotności Scrooge’a."
@@ -290,7 +290,7 @@
           "topic": "wig-spirits",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jak zachowuje się Duch Wigilijnej Przyszłości?",
           "options": [
             "milczy i tylko wskazuje ręką",
@@ -307,7 +307,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Czyje skromne, ale radosne święta pokazuje Scrooge’owi Duch Wigilijnej Teraźniejszości?",
           "options": [
             "rodziny Boba Cratchita",
@@ -324,7 +324,7 @@
           "topic": "wig-spirits",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co Scrooge widzi na końcu wizji z Duchem Wigilijnej Przyszłości?",
           "options": [
             "zaniedbany grób ze swoim nazwiskiem",
@@ -341,7 +341,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Zaznacz elementy fantastyczne w „Opowieści wigilijnej”.",
           "options": [
             "duch Jakuba Marleya",
@@ -363,7 +363,7 @@
           "topic": "wig-spirits",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Wizyty ilu duchów zapowiada Scrooge’owi Marley? Wpisz liczbę.",
           "answer": [
             "3",
@@ -378,7 +378,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Wizje duchów pokazują Scrooge’owi, że jeśli nic się nie zmieni, Mały Tim umrze.",
           "answer": true,
           "explanation": "Prawda. Duch Teraźniejszości mówi o pustym miejscu przy stole i osieroconej kuli, a Duch Przyszłości pokazuje Cratchitów w żałobie po Timie."
@@ -389,7 +389,7 @@
           "topic": "wig-spirits",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Duch Wigilijnej Teraźniejszości",
           "back": "olbrzym w zielonej szacie, który pokazuje Scrooge’owi, jak ludzie obchodzą bieżące święta",
           "explanation": "Ten duch jest radosny i pełen życia – pokazuje, ile ciepła jest w domach biednych ludzi, takich jak Cratchitowie."
@@ -411,7 +411,7 @@
           "topic": "wig-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Kim jest Bob Cratchit?",
           "options": [
             "źle opłacanym pracownikiem w kantorze Scrooge’a",
@@ -428,7 +428,7 @@
           "topic": "wig-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Kim jest Fred dla Scrooge’a?",
           "options": [
             "siostrzeńcem",
@@ -445,7 +445,7 @@
           "topic": "wig-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Mały Tim jest chorym synem Boba Cratchita i chodzi o kuli.",
           "answer": true,
           "explanation": "Prawda. Tim jest słaby i chory, ale pogodny – wzrusza Scrooge’a swoją dobrocią."
@@ -456,7 +456,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Zaznacz cechy Scrooge’a z początku utworu.",
           "options": [
             "skąpy",
@@ -478,7 +478,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz postać z opisem.",
           "pairs": [
             [
@@ -506,7 +506,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Czego Mały Tim życzy wszystkim przy świątecznym stole?",
           "options": [
             "żeby Bóg błogosławił każdemu z nich",
@@ -523,7 +523,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jak Fred reaguje na niechęć wuja do świąt?",
           "options": [
             "Nie obraża się i zamierza zapraszać go co roku.",
@@ -540,7 +540,7 @@
           "topic": "wig-characters",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Bob Cratchit przy świątecznym stole wznosi toast za zdrowie Scrooge’a, choć jego żona niechętnie się na to zgadza.",
           "answer": true,
           "explanation": "Prawda. Bob jest tak dobry, że nawet skąpemu szefowi życzy dobrze. Pani Cratchit pije toast tylko ze względu na męża i święta."
@@ -551,7 +551,7 @@
           "topic": "wig-characters",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jak ma na imię siostrzeniec Scrooge’a?",
           "answer": [
             "Fred"
@@ -564,7 +564,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Dlaczego Bob Cratchit marznie w kantorze?",
           "options": [
             "Scrooge oszczędza węgiel i pozwala mu palić tylko malutki ogień.",
@@ -581,7 +581,7 @@
           "topic": "wig-characters",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Fezziwig",
           "back": "dawny pracodawca młodego Scrooge’a – wesoły i hojny, urządzał świąteczne bale dla pracowników",
           "explanation": "Fezziwig jest przeciwieństwem Scrooge’a jako szefa. Wspomnienie o nim zawstydza Scrooge’a, który myśli wtedy o Bobie."
@@ -603,7 +603,7 @@
           "topic": "wig-change",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Scrooge to bohater dynamiczny, ponieważ:",
           "options": [
             "zmienia się pod wpływem przeżyć",
@@ -620,7 +620,7 @@
           "topic": "wig-change",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co najbardziej przyczynia się do przemiany Scrooge’a?",
           "options": [
             "wizje duchów, które budzą w nim współczucie i lęk",
@@ -637,7 +637,7 @@
           "topic": "wig-change",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz zachowanie Scrooge’a sprzed przemiany z zachowaniem po przemianie.",
           "pairs": [
             [
@@ -665,7 +665,7 @@
           "topic": "wig-change",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Przemiana Scrooge’a to przemiana wewnętrzna – zmienia się jego sposób myślenia i postępowania.",
           "answer": true,
           "explanation": "Prawda. Scrooge nie zmienia wyglądu, ale serce i postawę wobec ludzi."
@@ -676,7 +676,7 @@
           "topic": "literary-terms",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Do jakiego rodzaju literackiego należy „Opowieść wigilijna”?",
           "options": [
             "do epiki",
@@ -693,7 +693,7 @@
           "topic": "literary-terms",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co powinna zawierać charakterystyka postaci?",
           "options": [
             "przedstawienie postaci",
@@ -716,7 +716,7 @@
           "topic": "literary-terms",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "W charakterystyce każdą cechę bohatera trzeba ___ przykładem z utworu, a na końcu ___ postać.",
           "answer": [
             "poprzeć",
@@ -743,7 +743,7 @@
           "topic": "literary-terms",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Które zdanie jest oceną postaci w charakterystyce Scrooge’a?",
           "options": [
             "Uważam, że Scrooge zasługuje na szacunek, bo umiał przyznać się do błędów i je naprawić.",
@@ -760,7 +760,7 @@
           "topic": "wig-change",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "motyw przemiany",
           "back": "sytuacja, w której bohater pod wpływem przeżyć zmienia swój sposób myślenia i postępowania",
           "explanation": "Motyw przemiany występuje w wielu utworach – w „Opowieści wigilijnej” jest najważniejszy."
@@ -771,7 +771,7 @@
           "topic": "literary-terms",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "W „Opowieści wigilijnej” elementy realistyczne (np. życie biednych rodzin w Londynie) łączą się z fantastycznymi (np. duchy).",
           "answer": true,
           "explanation": "Prawda. Realistyczne tło pokazuje biedę i trudne życie, a fantastyka pozwala Scrooge’owi zobaczyć przeszłość i przyszłość."
@@ -782,7 +782,7 @@
           "topic": "literary-terms",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Narrator „Opowieści wigilijnej”:",
           "options": [
             "opowiada w trzeciej osobie i czasem zwraca się bezpośrednio do czytelnika",
@@ -799,7 +799,7 @@
           "topic": "wig-change",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jak nazywamy bohatera, który zmienia się w trakcie utworu? Wpisz brakujące słowo: bohater …",
           "answer": [
             "dynamiczny"
@@ -824,7 +824,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Przeczytaj tekst i odpowiedz na pytania.",
           "textTitle": "Kartka na drzwiach kiosku",
           "text": "Pan Waldemar prowadził kiosk na rogu ulicy od trzydziestu lat i od trzydziestu lat powtarzał, że święta to strata czasu. Kiedy dzieci z osiedla przychodziły kolędować, zasuwał okienko i udawał, że go nie ma. – Hałas i wyłudzanie cukierków – mruczał pod nosem.\n\nTamtej grudniowej soboty spadło tyle śniegu, że samochód z gazetami nie dojechał. Pan Waldemar siedział w zimnej budce i po raz pierwszy od lat nie miał nic do roboty. Wtedy usłyszał skrobanie łopaty. Ośmioletni Kuba spod siódemki odśnieżał ścieżkę prowadzącą do kiosku.\n\n– Po co to robisz? – zapytał podejrzliwie pan Waldemar.\n– Żeby pan mógł wyjść – odpowiedział chłopiec. – Mama mówi, że w święta nikt nie powinien siedzieć zamknięty sam.\n\nPan Waldemar długo patrzył na swoje zmarznięte dłonie. Następnego dnia na drzwiach kiosku wisiała kartka: „Kolędników zapraszam. Gorąca herbata za darmo”.",
@@ -835,7 +835,7 @@
               "topic": "reading",
               "difficulty": 1,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Jak pan Waldemar dawniej reagował na kolędników?",
               "options": [
                 "zasuwał okienko i udawał, że go nie ma",
@@ -852,7 +852,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Oceń, czy zdania są zgodne z tekstem.",
               "statements": [
                 {
@@ -872,7 +872,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Co skłoniło pana Waldemara do zmiany?",
               "options": [
                 "bezinteresowna życzliwość Kuby",
@@ -889,7 +889,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Pod jakim względem pan Waldemar przypomina Scrooge’a?",
               "options": [
                 "Na początku nie lubi świąt, a potem się zmienia.",
@@ -906,7 +906,7 @@
               "topic": "reading",
               "difficulty": 1,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Jaka narracja występuje w tekście?",
               "options": [
                 "trzecioosobowa",
@@ -927,7 +927,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Co najprawdopodobniej oznacza zdanie „Pan Waldemar długo patrzył na swoje zmarznięte dłonie”?",
           "options": [
             "Bohater zastanawia się nad sobą i swoim życiem.",
@@ -944,7 +944,7 @@
           "topic": "reading",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Na drzwiach kiosku zawisła kartka z zaproszeniem dla ___ i obietnicą darmowej ___.",
           "answer": [
             "kolędników",
@@ -959,7 +959,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "W tekście „Kartka na drzwiach kiosku”, tak jak w „Opowieści wigilijnej”, występują elementy fantastyczne.",
           "answer": false,
           "explanation": "Fałsz. Przemiana pana Waldemara następuje bez duchów i czarów – wszystkie wydarzenia są realistyczne."
@@ -970,7 +970,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Które zdanie najlepiej streszcza tekst?",
           "options": [
             "Niechętny świętom kioskarz zmienia się dzięki życzliwości małego chłopca.",
@@ -987,7 +987,7 @@
           "topic": "reading",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Jaka myśl płynie z tekstu?",
           "options": [
             "Nawet drobny, dobry gest może zmienić czyjeś nastawienie do ludzi.",
@@ -1016,7 +1016,7 @@
           "topic": "reading",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Przeczytaj tekst i wykonaj zadania.",
           "textTitle": "Skąd wziął się Scrooge?",
           "text": "Charles Dickens dobrze wiedział, czym jest bieda. Gdy miał dwanaście lat, jego ojciec trafił do więzienia za długi, a chłopiec musiał pracować w fabryce, naklejając etykiety na pojemniki z pastą do butów. Te wspomnienia zostały z nim na całe życie.\n\nNiespełna dwadzieścia lat później Dickens był już znanym pisarzem, ale wciąż widział, w jakich warunkach żyją ubogie dzieci w Londynie. Postanowił napisać opowieść, która poruszy serca czytelników mocniej niż niejeden artykuł. Tak w 1843 roku powstała „Opowieść wigilijna”. Książka ukazała się tuż przed świętami i szybko zdobyła ogromną popularność.\n\nPisarz wiele razy czytał ją na głos przed publicznością. Dla kolejnych pokoleń historia skąpca, który odnalazł w sobie dobroć, stała się częścią świątecznej tradycji – tak jak wspólny posiłek i życzenia składane bliskim.",
@@ -1027,7 +1027,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Główna myśl tekstu to:",
               "options": [
                 "Własne doświadczenia i bieda innych ludzi skłoniły Dickensa do napisania „Opowieści wigilijnej”.",
@@ -1044,7 +1044,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Oceń prawdziwość zdań.",
               "statements": [
                 {
@@ -1064,7 +1064,7 @@
               "topic": "reading",
               "difficulty": 2,
               "grade": 7,
-              "semester": 1,
+              "semester": 2,
               "prompt": "Dlaczego Dickens napisał opowieść, a nie artykuł?",
               "options": [
                 "Chciał mocniej poruszyć serca czytelników.",
@@ -1085,7 +1085,7 @@
           "topic": "wig-plot",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oceń prawdziwość podanych zdań dotyczących „Opowieści wigilijnej”.",
           "statements": [
             {
@@ -1106,7 +1106,7 @@
           "topic": "writing",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Napisz 4–5 zdań: jak zmienia się Ebenezer Scrooge i co powoduje jego przemianę? Podaj co najmniej jeden przykład z lektury.",
           "modelAnswer": "Ebenezer Scrooge jest bohaterem dynamicznym, bo w ciągu jednej nocy przechodzi przemianę wewnętrzną. Na początku jest skąpy i nieczuły: odmawia datków dla ubogich, odrzuca zaproszenie siostrzeńca Freda i każe Bobowi Cratchitowi marznąć w kantorze. Zmieniają go wizje trzech duchów – wspomnienia samotnej młodości, widok chorego Tima i własny zapomniany grób. Rano Scrooge wysyła Cratchitom indyka, przychodzi na obiad do Freda i podnosi Bobowi pensję. Dzięki temu staje się hojnym i życzliwym człowiekiem.",
           "points": 3,

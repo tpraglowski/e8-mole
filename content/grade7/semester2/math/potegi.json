@@ -1,7 +1,7 @@
 {
-  "id": "g7s1-mat-potegi",
+  "id": "g7s2-mat-potegi",
   "grade": 7,
-  "semester": 1,
+  "semester": 2,
   "subject": "math",
   "order": 2,
   "title": "Potęgi i pierwiastki",
@@ -16,7 +16,7 @@
     "roots": "Pierwiastki",
     "powers-word": "Zadania tekstowe z potęgami"
   },
-  "story": "Wieża Potęg pięła się w chmury: pierwsze piętro miało dwa stopnie, drugie cztery, trzecie osiem, a każde następne dwa razy więcej. Strażnik Wieży wpuszczał wyżej tylko tych, którzy umieli policzyć schody bez liczenia ich po kolei. Kiedy ostatnie piętro zostało zdobyte, z dachu dało się zobaczyć cały świat Atlasu.\n\nStrażnik zdjął z szyi klucz z wygrawerowanym napisem 2¹⁰ i otworzył nim skrzynię. Leżała w niej druga strona Wielkiego Atlasu: gwarny port, peron pełen pociągów i lotnisko, z którego startują samoloty do krajów, gdzie mówi się po angielsku. Pora pakować walizkę!",
+  "story": "Wieża Potęg pięła się w chmury: pierwsze piętro miało dwa stopnie, drugie cztery, trzecie osiem, a każde następne dwa razy więcej. Strażnik Wieży wpuszczał wyżej tylko tych, którzy umieli policzyć schody bez liczenia ich po kolei. Kiedy ostatnie piętro zostało zdobyte, z dachu dało się zobaczyć cały świat Atlasu.\n\nStrażnik zdjął z szyi klucz z wygrawerowanym napisem 2¹⁰ i otworzył nim skrzynię. Leżała w niej kolejna strona Atlasu: port, nad którym wznosi się wieża z ogromnym kalendarzem, a z jej szczytu startują małe rakiety. Mieszkańcy portu mówią tylko o tym, co wydarzy się jutro – i to w obcym języku. Czas wyruszyć!",
   "card": {
     "name": "Wieża Potęg",
     "fact": "Szachownica ma 8² = 2⁶ = 64 pola. Gdyby na pierwszym polu położyć 1 ziarno, a na każdym następnym dwa razy więcej, na ostatnim polu leżałoby aż 2⁶³ ziaren.",
@@ -38,7 +38,7 @@
           "topic": "powers-basics",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "2⁵ = ?",
           "options": [
             "32",
@@ -55,7 +55,7 @@
           "topic": "powers-basics",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "3⁴ = ?",
           "answer": [
             "81"
@@ -69,7 +69,7 @@
           "topic": "powers-basics",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "4³ = 12",
           "answer": false,
           "explanation": "Fałsz. 4³ = 4 · 4 · 4 = 64. Wynik 12 to 4 · 3 – typowy błąd."
@@ -80,7 +80,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(−2)³ = ?",
           "answer": [
             "-8"
@@ -94,7 +94,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Ile wynosi −3²?",
           "options": [
             "−9",
@@ -111,7 +111,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(−1)¹⁰⁰ = ?",
           "answer": [
             "1"
@@ -125,7 +125,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(2/3)² = ?",
           "answer": [
             "4/9"
@@ -139,7 +139,7 @@
           "topic": "powers-basics",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "0,1³ = ?",
           "answer": [
             "0,001"
@@ -153,7 +153,7 @@
           "topic": "powers-basics",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz potęgę z jej wartością.",
           "pairs": [
             [
@@ -181,7 +181,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "2 + 3 · 2³ = ?",
           "options": [
             "26",
@@ -198,7 +198,7 @@
           "topic": "powers-basics",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(−2)⁴ − 2⁴ + 3 · (−1)⁵ = ?",
           "answer": [
             "-3"
@@ -212,7 +212,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Zaznacz wszystkie liczby ujemne.",
           "options": [
             "(−5)³",
@@ -245,7 +245,7 @@
           "topic": "powers-rules",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "2³ · 2⁴ = ?",
           "options": [
             "2⁷",
@@ -262,7 +262,7 @@
           "topic": "powers-rules",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "7⁸ : 7⁵ = 7^□. Jaki wykładnik trzeba wpisać w miejsce □?",
           "answer": [
             "3"
@@ -276,7 +276,7 @@
           "topic": "powers-rules",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "5² · 5³ = 5⁶",
           "answer": false,
           "explanation": "Fałsz. Wykładniki dodajemy, a nie mnożymy: 5² · 5³ = 5⁵."
@@ -287,7 +287,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "a⁵ · a · a³ = ?",
           "options": [
             "a⁹",
@@ -304,7 +304,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: 2¹⁰ : 2⁷",
           "answer": [
             "8"
@@ -318,7 +318,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(−3)⁷ : (−3)⁵ = ?",
           "options": [
             "9",
@@ -335,7 +335,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "10⁴ · 10^___ = 10⁹",
           "answer": [
             "5"
@@ -349,7 +349,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: 3⁶ : 3⁴ + 2² · 2",
           "answer": [
             "17"
@@ -363,7 +363,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Które wyrażenia są równe 2⁸?",
           "options": [
             "2⁵ · 2³",
@@ -385,7 +385,7 @@
           "topic": "powers-rules",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: (5⁷ · 5³) : 5⁸",
           "answer": [
             "25"
@@ -399,7 +399,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz wyrażenie z jego wartością zapisaną jako potęga.",
           "pairs": [
             [
@@ -427,7 +427,7 @@
           "topic": "powers-rules",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Ile wynosi 2¹⁰⁰ : 2⁹⁹?",
           "options": [
             "2",
@@ -455,7 +455,7 @@
           "topic": "powers-power",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(2³)² = ?",
           "options": [
             "2⁶",
@@ -472,7 +472,7 @@
           "topic": "powers-power",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(3²)³ = 3^□. Jaki wykładnik trzeba wpisać w miejsce □?",
           "answer": [
             "6"
@@ -486,7 +486,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(a⁴)³ = a⁷",
           "answer": false,
           "explanation": "Fałsz. W potędze potęgi wykładniki mnożymy: (a⁴)³ = a¹²."
@@ -497,7 +497,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz sprytnie: 5³ · 2³",
           "answer": [
             "1000"
@@ -511,7 +511,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: 0,5⁴ · 2⁴",
           "answer": [
             "1"
@@ -525,7 +525,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(2x)³ = ?",
           "options": [
             "8x³",
@@ -542,7 +542,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "6⁵ : 2⁵ = 3⁵",
           "answer": true,
           "explanation": "Prawda. Potęga ilorazu: 6⁵ : 2⁵ = (6 : 2)⁵ = 3⁵."
@@ -553,7 +553,7 @@
           "topic": "powers-power",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Liczba 8⁴ zapisana jako potęga liczby 2 to:",
           "options": [
             "2¹²",
@@ -570,7 +570,7 @@
           "topic": "powers-power",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: (2⁵)² : 2⁸",
           "answer": [
             "4"
@@ -584,7 +584,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Które wyrażenia są równe 10⁶?",
           "options": [
             "(10²)³",
@@ -606,7 +606,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(−2)⁴ · 5⁴ = (___)⁴",
           "answer": [
             [
@@ -623,7 +623,7 @@
           "topic": "powers-power",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: 9³ : 3⁵",
           "answer": [
             "3"
@@ -648,7 +648,7 @@
           "topic": "sci-notation",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Która liczba jest poprawnie zapisana w notacji wykładniczej?",
           "options": [
             "3,2 · 10⁵",
@@ -665,7 +665,7 @@
           "topic": "sci-notation",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Zapisz bez potęgi: 7 · 10⁴",
           "answer": [
             "70000"
@@ -679,7 +679,7 @@
           "topic": "sci-notation",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "4 500 000 = 4,5 · 10^□. Jaki wykładnik trzeba wpisać w miejsce □?",
           "answer": [
             "6"
@@ -693,7 +693,7 @@
           "topic": "sci-notation",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Średnia odległość Ziemi od Słońca to około 150 000 000 km. W notacji wykładniczej to:",
           "options": [
             "1,5 · 10⁸ km",
@@ -710,7 +710,7 @@
           "topic": "sci-notation",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Zapisz bez potęgi: 2,4 · 10³",
           "answer": [
             "2400"
@@ -724,7 +724,7 @@
           "topic": "sci-notation",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "6,02 · 10⁵ > 9,9 · 10⁴",
           "answer": true,
           "explanation": "Prawda. 6,02 · 10⁵ = 602 000, a 9,9 · 10⁴ = 99 000. Przy porównywaniu najpierw patrz na wykładnik."
@@ -735,7 +735,7 @@
           "topic": "sci-notation",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "(3 · 10⁴) · (2 · 10⁵) = ?",
           "options": [
             "6 · 10⁹",
@@ -752,7 +752,7 @@
           "topic": "sci-notation",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Iloczyn (8 · 10⁷) · (5 · 10³) zapisany w notacji wykładniczej to:",
           "options": [
             "4 · 10¹¹",
@@ -769,7 +769,7 @@
           "topic": "sci-notation",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Połącz potęgę liczby 10 z jej wartością.",
           "pairs": [
             [
@@ -797,7 +797,7 @@
           "topic": "powers-word",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Serce człowieka w spoczynku uderza średnio około 70 razy na minutę.",
           "parts": [
             {
@@ -830,7 +830,7 @@
           "topic": "powers-word",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Światło pokonuje w ciągu sekundy około 300 000 km, czyli 3 · 10⁵ km. Światło ze Słońca leci do Ziemi około 500 sekund.",
           "parts": [
             {
@@ -869,7 +869,7 @@
           "topic": "roots",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "√49 = ?",
           "answer": [
             "7"
@@ -883,7 +883,7 @@
           "topic": "roots",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "∛27 = ?",
           "answer": [
             "3"
@@ -897,7 +897,7 @@
           "topic": "roots",
           "difficulty": 1,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "√0,25 = ?",
           "options": [
             "0,5",
@@ -914,7 +914,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "√(9 + 16) = √9 + √16",
           "answer": false,
           "explanation": "Fałsz. √(9 + 16) = √25 = 5, a √9 + √16 = 3 + 4 = 7. Pierwiastek z sumy to nie suma pierwiastków."
@@ -925,7 +925,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "∛(−8) = ?",
           "answer": [
             "-2"
@@ -939,7 +939,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Między którymi kolejnymi liczbami całkowitymi leży √50?",
           "options": [
             "7 i 8",
@@ -956,7 +956,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Które liczby są większe od 5?",
           "options": [
             "√26",
@@ -978,7 +978,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: √2 · √8",
           "answer": [
             "4"
@@ -992,7 +992,7 @@
           "topic": "roots",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oblicz: 2 · √81 − ∛64 + (√5)²",
           "answer": [
             "19"
@@ -1006,7 +1006,7 @@
           "topic": "roots",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "√___ = 12",
           "answer": [
             "144"
@@ -1020,7 +1020,7 @@
           "topic": "roots",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Wartość wyrażenia √(3² + 4²) to:",
           "options": [
             "5",
@@ -1037,7 +1037,7 @@
           "topic": "powers-word",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Ogródek ma kształt kwadratu o polu 64 m². Obok stoi akwarium w kształcie sześcianu o objętości 125 dm³.",
           "parts": [
             {
@@ -1084,7 +1084,7 @@
           "topic": "powers-rules",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Oceń prawdziwość podanych zdań.",
           "statements": [
             {
@@ -1105,7 +1105,7 @@
           "topic": "powers-power",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Dokończ zdanie. Wartość wyrażenia (3⁴)² : 3⁵ jest równa",
           "options": [
             "27",
@@ -1123,7 +1123,7 @@
           "topic": "powers-basics",
           "difficulty": 2,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "Która z liczb jest największa?",
           "options": [
             "3⁴",
@@ -1141,7 +1141,7 @@
           "topic": "powers-word",
           "difficulty": 3,
           "grade": 7,
-          "semester": 1,
+          "semester": 2,
           "prompt": "W pewnym doświadczeniu liczba bakterii w próbce podwaja się co 20 minut. O godzinie 8:00 w próbce była 1 bakteria.",
           "parts": [
             {
