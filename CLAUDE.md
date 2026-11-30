@@ -6,8 +6,8 @@ Duolingo-style PWA do nauki przed egzaminem ósmoklasisty (polski, matematyka, a
 TypeScript + Vite + zwykły DOM (bez frameworka) + zwykły CSS (zmienne CSS na wszystkie kolory). Vitest. vite-plugin-pwa (service worker, manifest). Firebase Auth + Firestore (ładowane leniwie, tylko gdy `src/cloud/config.ts` ma konfigurację). Hosting: GitHub Pages (`base: '/e8-mole/'`).
 
 ## Układ folderów
-- `content/grade<7|8>/semester<1|2>/<subject>/<section>.json` – sekcje (lekcje + pytania). `content/practice/*.json` – arkusze egzaminu próbnego.
-- `src/engine/` – sprawdzanie odpowiedzi (`check.ts`), Leitner (`leitner.ts`), przebieg lekcji z adaptacją trudności (`adaptive.ts`). Bez DOM.
+- `content/grade<7|8>/semester<1|2>/<subject>/<section>.json` – sekcje (lekcje + pytania). `content/practice/*.json` – arkusze egzaminu próbnego. `content/review/grade<4|5|6>/<subject>.json` – banki powtórek z klas 4–6 (zakres: `docs/zakres-klas-4-6.md`), tylko do lekcji „Powtórka”.
+- `src/engine/` – sprawdzanie odpowiedzi (`check.ts`), Leitner (`leitner.ts`), przebieg lekcji z adaptacją trudności (`adaptive.ts`), skład powtórki (`recap.ts`). Bez DOM.
 - `src/state/` – zapisany stan profilu + migracje (`state.ts`), localStorage/profile/eksport (`store.ts`), XP/serie/odznaki/liga (`progress.ts`), raporty (`reports.ts`).
 - `src/ui/` – szkielet i router (`app.ts`), ćwiczenia (`exercises.ts`), awatar, kret, ikonki; `src/ui/screens/*` – ekrany (każdy woła `register(...)`).
 - `src/games/` – mini-gry (szablon + catch + boss). `src/fx/` – konfetti, dźwięk (Web Audio), mowa. `src/cloud/` – konto i synchronizacja.

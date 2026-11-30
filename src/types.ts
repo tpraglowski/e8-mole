@@ -4,7 +4,8 @@
 // =============================================================
 
 export type Subject = 'polish' | 'math' | 'english';
-export type Grade = 7 | 8;
+/** Klasy 7–8 mają sekcje na mapie; 4–6 tylko banki pytań do powtórek. */
+export type Grade = 4 | 5 | 6 | 7 | 8;
 export type Semester = 1 | 2;
 export type Difficulty = 1 | 2 | 3;
 
@@ -91,6 +92,17 @@ export interface Section {
   card: { name: string; fact: string; art: string }; // karta kolekcjonerska
   topics?: Record<string, string>; // czytelne nazwy tematów, np. { "fractions-add": "Dodawanie ułamków" }
   lessons: Lesson[];
+}
+
+/** Bank pytań powtórkowych z wcześniejszej klasy (content/review/grade<4|5|6>/<subject>.json).
+ *  Nie ma go na mapie – pytania trafiają tylko do lekcji „Powtórka”. */
+export interface ReviewBank {
+  id: string;
+  grade: Grade;
+  subject: Subject;
+  title: string;
+  topics?: Record<string, string>;
+  questions: Question[];
 }
 
 export interface PracticeExam {

@@ -5,10 +5,11 @@
 // Vite sam znajdzie wszystkie pliki pasujące do wzorca poniżej.
 // =============================================================
 
-import type { Grade, PracticeExam, Question, Section, Semester, Subject } from './types';
+import type { Grade, PracticeExam, Question, ReviewBank, Section, Semester, Subject } from './types';
 
 // Leniwe ładowanie – pliki pobierane dopiero, gdy są potrzebne.
 const sectionFiles = import.meta.glob<Section>('/content/grade*/semester*/*/*.json', { import: 'default' });
+const reviewFiles = import.meta.glob<ReviewBank>('/content/review/grade*/*.json', { import: 'default' });
 const examFiles = import.meta.glob<PracticeExam>('/content/practice/*.json', { import: 'default' });
 
 /** Informacje o pytaniu potrzebne poza lekcją (powtórki, statystyki). */
@@ -19,6 +20,7 @@ export interface QuestionRef {
   subject: Subject;
   grade: Grade;
   semester: Semester;
+  review?: boolean; // pytanie z banku powtórek (klasy 4–6)
 }
 
 let allSections: Section[] | null = null;
@@ -28,7 +30,20 @@ const topicSubject = new Map<string, Subject>();
 /** Wczytuje wszystkie sekcje (wszystkie klasy) i buduje indeks pytań. */
 export async function loadAllSections(): Promise<Section[]> {
   if (allSections) return allSections;
-  const loaded = await Promise.all(Object.values(sectionFiles).map((load) => load()));
+  const [loaded, banks] = await Promise.all([
+    Promise.all(Object.values(sectionFiles).map((load) => load())),
+    Promise.all(Object.values(reviewFiles).map((load) => load())),
+  ]);
+  // Banki powtórek z klas 4–6: tylko do indeksu pytań (bez mapy).
+  for (const b of banks) {
+    Object.assign(TOPIC_NAMES, b.topics ?? {});
+    for (const q of b.questions) {
+      q.grade ??= b.grade;
+      q.semester ??= 1;
+      questionIndex.set(q.id, { q, sectionId: b.id, lessonId: '', subject: b.subject, grade: q.grade, semester: q.semester, review: true });
+      topicSubject.set(q.topic, b.subject);
+    }
+  }
   allSections = loaded.sort((a, b) => a.grade - b.grade || a.semester - b.semester || a.order - b.order);
   for (const s of allSections) {
     Object.assign(TOPIC_NAMES, s.topics ?? {});
@@ -85,7 +100,6 @@ export async function loadPracticeExams(): Promise<PracticeExam[]> {
   return loaded;
 }
 
-/** Czytelne nazwy tematów (do statystyk i podsumowań). */
 /** Czytelne nazwy tematów – zbierane z pól "topics" w plikach sekcji i arkuszy. */
 export const TOPIC_NAMES: Record<string, string> = {};
 

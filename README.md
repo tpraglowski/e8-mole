@@ -7,7 +7,7 @@ Gra do nauki przed **egzaminem ósmoklasisty** z języka polskiego, matematyki i
 - **Mapa sekcji** – przedmioty na zmianę: polski → matematyka → angielski. Kolejna sekcja otwiera się po ukończeniu poprzedniej.
 - **Lekcje** – krótka karta z wyjaśnieniem, potem ok. 8 ćwiczeń (5–7 minut). Zła odpowiedź: od razu wyjaśnienie, a pytanie wraca na koniec lekcji.
 - **12 rodzajów ćwiczeń** – jedna/kilka odpowiedzi, prawda/fałsz, luki, wpisywanie, układanie wyrazów, pary, słuchanie (max 2 odsłuchania), czytanie, fiszki, zadania tekstowe z częściami a/b/c, zadania otwarte z wzorcową odpowiedzią.
-- **Powtórki** (5 pudełek Leitnera: 1, 3, 7, 14, 30 dni), **tryb błędów**, **wyzwanie dnia** za podwójne XP.
+- **Powtórka na start każdej sesji** – zaległe pytania (5 pudełek Leitnera: 1, 3, 7, 14, 30 dni) plus mieszanka z bieżącego i wcześniejszego semestru oraz z klas 4–6. Do tego **tryb błędów** i **wyzwanie dnia** za podwójne XP.
 - **Mini-gry** (łap odpowiedź, walka z bossem), **egzamin próbny** z limitem czasu, **odznaki**, **liga tygodniowa**, **karty kolekcjonerskie**, **statystyki**, **raport tygodnia**, **pojedynek rodzic kontra dziecko**.
 - **Do 4 profili** na urządzeniu, awatar składany z części, wybór klasy (7/8) i semestru (1/2) z osobnym postępem.
 - **Autozapis** w przeglądarce, eksport/import pliku z postępem, opcjonalne konto rodzica z synchronizacją (Firebase).
@@ -31,7 +31,10 @@ Cała treść jest w plikach JSON w folderze `content/`:
 ```
 content/grade8/semester1/math/ulamki.json   ← jedna sekcja = jeden plik
 content/practice/math.json                  ← arkusz egzaminu próbnego
+content/review/grade5/math.json             ← bank powtórek z klasy 5 (tylko do powtórek, bez mapy)
 ```
+
+Zakres materiału z klas 4–6 dla banków powtórek jest w [docs/zakres-klas-4-6.md](docs/zakres-klas-4-6.md).
 
 Nowa sekcja = nowy plik w odpowiednim folderze (klasa, semestr, przedmiot). Kod się nie zmienia. Po dodaniu uruchom `npm test` – testy sprawdzą, czy plik ma poprawną budowę.
 

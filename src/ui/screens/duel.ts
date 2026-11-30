@@ -4,15 +4,14 @@
 // XP dostaje tylko profil dziecka (aktywny profil).
 // =============================================================
 
-import { allQuestionRefs } from '../../content';
+import { allQuestionRefs, questionById } from '../../content';
 import { sfx } from '../../fx/sound';
 import { addXp, markActiveDay } from '../../state/progress';
 import { save, state } from '../../state/store';
 import type { Difficulty, Subject } from '../../types';
 import { h, shuffle } from '../../util';
 import { go, register, screenTitle } from '../app';
-import { gameQuestions } from '../../games/template';
-import { sectionById } from '../../content';
+import { toGameQuestions } from '../../games/template';
 
 const ROUNDS = 10; // razem (po 5 na gracza)
 
@@ -38,9 +37,10 @@ register('duel', (root) => {
 
   const start = () => {
     // Pytania zamknięte z całej treści, osobno dla każdego poziomu.
-    const secIds = [...new Set(allQuestionRefs().filter((r) => subject === 'all' || r.subject === subject).map((r) => r.sectionId))];
-    const pool = secIds.flatMap((id) => gameQuestions(sectionById(id)!));
-    const diffOf = (id: string) => allQuestionRefs().find((r) => r.q.id === id)?.q.difficulty ?? 2;
+    // Pytania z sekcji i z banków klas 4–6 (zamknięte, krótkie).
+    const refs = allQuestionRefs().filter((r) => subject === 'all' || r.subject === subject);
+    const pool = toGameQuestions(refs.map((r) => r.q), 'pl').map((g) => ({ ...g, lang: questionById(g.id)?.subject === 'english' ? 'en' as const : g.lang }));
+    const diffOf = (id: string) => questionById(id)?.q.difficulty ?? 2;
     const pickFor = (lvl: Difficulty, n: number, used: Set<string>) => {
       const sorted = shuffle(pool.filter((q) => !used.has(q.id))).sort((a, b) => Math.abs(diffOf(a.id) - lvl) - Math.abs(diffOf(b.id) - lvl));
       const out = sorted.slice(0, n);

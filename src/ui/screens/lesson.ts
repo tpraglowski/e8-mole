@@ -8,9 +8,10 @@
 // Autozapis: przy starcie, po KAŻDEJ odpowiedzi, przy wyjściu i końcu.
 // =============================================================
 
-import { questionById, sectionById, sectionsFor } from '../../content';
+import { allQuestionRefs, questionById, sectionById, sectionsFor } from '../../content';
 import { answerCurrent, nextQuestion, progressOf, startRun } from '../../engine/adaptive';
 import { pickDue } from '../../engine/leitner';
+import { buildRecap, type RecapCandidate } from '../../engine/recap';
 import { sfx } from '../../fx/sound';
 import {
   addXp, checkBadges, isSectionDone, isSemesterDone, markActiveDay, markSubjectTried, recordAnswer, XP,
@@ -59,7 +60,8 @@ export function reviewFilter(s: SaveState): (id: string) => boolean {
     const ref = questionById(id);
     if (!ref) return false;
     if (!s.settings.crossReview) return ref.grade === g && ref.semester === sem;
-    // Wcześniejsze lub bieżące kombinacje (klasa 8 powtarza materiał z klasy 7).
+    // Wcześniejsze lub bieżące kombinacje: klasa 7, semestr 2 powtarza semestr 2,
+    // semestr 1 oraz klasy 4–6; klasa 8 dodatkowo całą klasę 7.
     return ref.grade < g || (ref.grade === g && ref.semester <= sem);
   };
 }
@@ -77,18 +79,45 @@ export function mistakeIds(s: SaveState, max = 10): string[] {
     .map(([id]) => id);
 }
 
-/** Pytanie dnia: najpierw zaległe, inaczej najsłabiej opanowane. */
+/** Krótkie typy pytań, które pasują do szybkiej powtórki (bez długich tekstów). */
+const QUICK_TYPES = new Set(['single_choice', 'multiple_choice', 'true_false', 'fill_gap', 'type_answer', 'order_words', 'match_pairs', 'flashcard']);
+
+/**
+ * Pytania do „dopełnienia” powtórki: banki z klas 4–6 oraz pytania z już
+ * ukończonych lekcji bieżącego i wcześniejszych semestrów (nie z lekcji,
+ * których uczeń jeszcze nie zrobił). Pomijamy pytania widziane dzisiaj.
+ */
+export function recapCandidates(s: SaveState): RecapCandidate[] {
+  const allowed = reviewFilter(s);
+  const d = today();
+  return allQuestionRefs()
+    .filter((r) => QUICK_TYPES.has(r.q.type) && allowed(r.q.id) && s.history[r.q.id]?.lastSeen !== d)
+    .filter((r) => r.review || comboOf(s, `${r.grade}-${r.semester}`).completedLessons.includes(r.lessonId))
+    .map((r) => ({ id: r.q.id, source: r.review ? String(r.grade) : `${r.grade}-${r.semester}` }));
+}
+
+/** Pytania powtórki: najpierw zaległe, potem mieszanka z wcześniejszych klas i semestrów. */
+export function recapIds(s: SaveState, max = 8): string[] {
+  return buildRecap(dueIds(s, max), recapCandidates(s), max);
+}
+
+/** Pytanie dnia: najpierw zaległe, potem najsłabiej opanowane, a na start – z powtórek. */
 export function dailyQuestionId(s: SaveState): string | null {
   const due = dueIds(s, 1);
   if (due.length) return due[0];
   const allowed = reviewFilter(s);
   const seen = Object.entries(s.history).filter(([id]) => allowed(id)).sort((a, b) => a[1].box - b[1].box);
   if (seen.length) return seen[0][0];
-  return null;
+  const pool = recapCandidates(s);
+  if (!pool.length) return null;
+  // Ten sam wybór przez cały dzień (ziarno = data).
+  const n = [...today()].reduce((a, ch) => a + ch.charCodeAt(0), 0);
+  return pool[n % pool.length].id;
 }
 
+/** Powtórka na start każdej sesji nauki (jeśli jest z czego ją ułożyć). */
 export function needsRecap(s: SaveState): boolean {
-  return !sessionStorage.getItem(SESSION_RECAP) && dueIds(s, 8).length >= 5;
+  return !sessionStorage.getItem(SESSION_RECAP) && recapIds(s).length >= 5;
 }
 
 function difficulties(ids: string[], local?: Map<string, Question>): Record<string, Difficulty> {
@@ -109,7 +138,7 @@ function buildLesson(s: SaveState, p: LessonParams): ActiveLesson | null {
     ids = lesson.questions.map((q) => q.id);
     target = lesson.length ?? (lesson.type === 'exam' ? ids.length : 8);
   } else if (p.kind === 'recap') {
-    ids = dueIds(s, 8); target = ids.length;
+    ids = recapIds(s, 8); target = ids.length;
   } else if (p.kind === 'mistakes') {
     ids = mistakeIds(s, 10); target = ids.length;
   } else if (p.kind === 'daily') {

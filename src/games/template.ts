@@ -30,7 +30,11 @@ export type GameFn = (box: HTMLElement, qs: GameQuestion[], done: (r: GameResult
 
 /** Zamienia pytania sekcji na pytania do gry (tylko krótkie, zamknięte). */
 export function gameQuestions(sec: Section): GameQuestion[] {
-  const lang: 'pl' | 'en' = sec.subject === 'english' ? 'en' : 'pl';
+  return toGameQuestions(sectionQuestions(sec), sec.subject === 'english' ? 'en' : 'pl');
+}
+
+/** To samo dla dowolnej listy pytań (np. pojedynek rodzic–dziecko, banki z klas 4–6). */
+export function toGameQuestions(questions: Question[], lang: 'pl' | 'en'): GameQuestion[] {
   const out: GameQuestion[] = [];
   const add = (q: Question) => {
     if (q.type === 'single_choice' && q.options && q.options.length <= 4 && q.options.every((o) => o.length <= 40)) {
@@ -41,7 +45,7 @@ export function gameQuestions(sec: Section): GameQuestion[] {
       out.push({ id: q.id, prompt: q.prompt, options: ['Prawda', 'Fałsz'], answer: q.answer ? 0 : 1, lang: q.lang ?? lang });
     }
   };
-  for (const q of sectionQuestions(sec)) {
+  for (const q of questions) {
     if (q.type === 'reading' || q.type === 'listening') q.questions?.forEach(add);
     else add(q);
   }

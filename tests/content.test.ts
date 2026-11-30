@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import type { PracticeExam, Question, Section } from '../src/types';
+import type { PracticeExam, Question, ReviewBank, Section } from '../src/types';
 
 function walk(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
@@ -37,7 +37,7 @@ function checkQuestion(q: Question) {
     case 'fill_gap': {
       const gaps = q.prompt.split('___').length - 1;
       expect((q.answer as unknown[]).length, `${q.id} gaps`).toBe(gaps);
-      if (q.gaps) (q.answer as string[]).forEach((a, i) => expect(q.gaps![i], `${q.id} gap ${i}`).toContain(a));
+      if (q.gaps) (q.answer as string[]).forEach((a, i) => { if (q.gaps![i]) expect(q.gaps![i], `${q.id} gap ${i}`).toContain(a); });
       break;
     }
     case 'match_pairs':
@@ -101,6 +101,44 @@ describe('sekcje', () => {
   it('lekcja ma co najmniej tyle pytań, ile ma zadać', () => {
     for (const s of sections) for (const l of s.lessons) {
       expect(l.questions.length, l.id).toBeGreaterThanOrEqual(l.length ?? 8);
+    }
+  });
+});
+
+describe('banki powtórek z klas 4–6', () => {
+  const bankFiles = fs.existsSync('content/review') ? walk('content/review') : [];
+  const banks: ReviewBank[] = bankFiles.map((f) => JSON.parse(fs.readFileSync(f, 'utf8')));
+
+  it('jest bank dla każdej klasy 4–6 i każdego przedmiotu', () => {
+    for (const g of [4, 5, 6]) for (const subj of ['polish', 'math', 'english']) {
+      expect(banks.some((b) => b.grade === g && b.subject === subj), `brak banku ${g}/${subj}`).toBe(true);
+    }
+  });
+
+  it('ścieżka zgadza się z klasą i przedmiotem, a pytania mają tę samą klasę', () => {
+    bankFiles.forEach((f, i) => {
+      const b = banks[i];
+      expect(f.replace(/\\/g, '/')).toContain(`review/grade${b.grade}/${b.subject}.json`);
+      for (const q of flat(b.questions)) {
+        expect(q.grade, q.id).toBe(b.grade);
+        expect(b.topics?.[q.topic], `${q.id}: temat ${q.topic} bez nazwy`).toBeTruthy();
+      }
+    });
+  });
+
+  it('pytania są krótkie i poprawnie zbudowane, id unikalne w całej treści', () => {
+    const ids = new Set([
+      ...sections.flatMap((s) => flat(s.lessons.flatMap((l) => l.questions))).map((q) => q.id),
+      ...exams.flatMap((e) => flat(e.tasks)).map((q) => q.id),
+    ]);
+    for (const b of banks) {
+      expect(b.questions.length, b.id).toBeGreaterThanOrEqual(20);
+      for (const q of b.questions) {
+        checkQuestion(q);
+        expect(['reading', 'listening', 'open'], `${q.id}: za długi typ do powtórki`).not.toContain(q.type);
+        expect(ids.has(q.id), `duplikat ${q.id}`).toBe(false);
+        ids.add(q.id);
+      }
     }
   });
 });

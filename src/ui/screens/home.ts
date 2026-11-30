@@ -16,7 +16,7 @@ import type { Section } from '../../types';
 import { daysBetween, h, isoWeek, plural, SUBJECT_NAMES, today } from '../../util';
 import { go, register } from '../app';
 import { icon } from '../icons';
-import { dailyQuestionId, dueCount, startLesson } from './lesson';
+import { dailyQuestionId, dueCount, recapIds, startLesson } from './lesson';
 import { installPromptAvailable, promptInstall } from '../../pwa';
 
 register('home', (root) => {
@@ -85,10 +85,16 @@ function dailyCard(s: SaveState): HTMLElement | null {
 }
 
 function recapCard(s: SaveState): HTMLElement | null {
+  if (!recapIds(s).length) return null;
   const n = dueCount(s);
-  if (!n) return null;
+  const from = s.settings.crossReview
+    ? (s.semester === 2 ? `oba semestry klasy ${s.grade}` : `semestr 1 klasy ${s.grade}`) + ` i klasy 4–${(s.grade ?? 8) - 1}`
+    : `tylko bieżący semestr`;
   return h('button', { type: 'button', class: 'home-card', onclick: () => go('lesson', { kind: 'recap' }) },
-    h('span', { html: icon('repeat') }), h('span', null, h('b', null, 'Powtórka: '), `${n} ${plural(n, 'pytanie czeka', 'pytania czekają', 'pytań czeka')}`));
+    h('span', { html: icon('repeat') }),
+    h('span', null, h('b', null, 'Powtórka: '),
+      n ? `${n} ${plural(n, 'pytanie czeka', 'pytania czekają', 'pytań czeka')} + ` : '',
+      `mieszanka – ${from}.`));
 }
 
 function examCard(): HTMLElement {
