@@ -1,0 +1,28 @@
+# Zależności i build
+node_modules/
+dist/
+dev-dist/
+coverage/
+
+# Sekrety – NIGDY nie commitować
+.env
+.env.*
+*.pem
+*.key
+serviceAccount*.json
+*service-account*.json
+*-firebase-adminsdk-*.json
+credentials.json
+
+# Firebase lokalnie
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*.log
+
+# System / edytor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json
