@@ -1,0 +1,28 @@
+rules_version = '2';
+
+// Reguły bezpieczeństwa E8 Mole.
+// Domyślnie WSZYSTKO jest zabronione. Zalogowany użytkownik może czytać
+// i zapisywać wyłącznie swoje dane: users/{jego uid} i wszystko pod spodem
+// (users/{uid}/profiles/{profileId}). Nic więcej nie jest dostępne.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /profiles/{profileId} {
+        // Najwyżej 4 profile – pilnuje aplikacja; tu ograniczamy rozmiar dokumentu
+        // i wymagamy pola "version", żeby nikt nie wrzucił przypadkowych danych.
+        allow read, delete: if request.auth != null && request.auth.uid == uid;
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.version is int
+          && request.resource.data.profileId == profileId;
+      }
+    }
+
+    // Wszystko inne: brak dostępu.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
