@@ -40,8 +40,9 @@ export function go(name: string, params?: unknown) {
   const res = screens[name]?.(main, params);
   if (typeof res === 'function') cleanup = res;
   // Ustaw fokus na nagłówek ekranu (czytniki ekranu, klawiatura).
+  // (chyba że ekran sam ustawił fokus, np. na przycisku "Graj!")
   const heading = main.querySelector('h1, h2') as HTMLElement | null;
-  if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+  if (heading && !main.contains(document.activeElement)) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
 }
 
 export function screenName() { return currentName; }

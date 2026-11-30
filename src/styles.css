@@ -497,3 +497,4 @@ body[data-subject="english"] .lesson { --c: var(--english); --c-soft: var(--engl
   .q-text { font-size: 1.12rem; }
   .node { width: 68px; height: 68px; }
 }
+[tabindex="-1"]:focus { outline: none; }
