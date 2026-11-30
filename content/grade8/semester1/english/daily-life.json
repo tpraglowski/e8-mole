@@ -16,7 +16,7 @@
     "reading-en": "Rozumienie tekstów pisanych",
     "grammar-en": "Środki językowe"
   },
-  "story": "Na Herbacianym Wzgórzu wszyscy żyją według rytmu dnia: o siódmej wstają, o piątej piją herbatę, a o dziesiątej gaszą światła. Kiedy zrozumiałeś ich zwyczaje i zacząłeś mówić ich językiem, mieszkańcy zaprosili Cię na podwieczorek.\n\nW cukiernicy, zamiast cukru, leżała zwinięta trzecia strona Atlasu. Mapa prowadzi dalej – za wzgórza, tam gdzie ścieżki rozwidlają się na trzy strony. Ciąg dalszy nastąpi…",
+  "story": "Na Herbacianym Wzgórzu wszyscy żyją według rytmu dnia: o siódmej wstają, o piątej piją herbatę, a o dziesiątej gaszą światła. Kiedy ich zwyczaje przestały być dla Ciebie tajemnicą, a ich język zabrzmiał znajomo, mieszkańcy zaprosili Cię na podwieczorek.\n\nW cukiernicy, zamiast cukru, leżała zwinięta trzecia strona Atlasu. Mapa prowadzi dalej – za wzgórza, tam gdzie ścieżki rozwidlają się na trzy strony. Ciąg dalszy nastąpi…",
   "card": {
     "name": "Filiżanka o piątej",
     "fact": "Szacuje się, że w Wielkiej Brytanii wypija się około 100 milionów filiżanek herbaty dziennie.",
@@ -734,7 +734,7 @@
           "prompt": "How often do you go swimming? – ___",
           "options": [
             "Twice a week.",
-            "5 o'clock.",
+            "At 5 o'clock.",
             "In the pool.",
             "Yes, I do."
           ],

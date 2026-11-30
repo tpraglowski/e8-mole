@@ -15,7 +15,7 @@
     "reading": "Czytanie ze zrozumieniem",
     "writing": "Wypowiedź pisemna"
   },
-  "story": "Szepczący Las przestał szeptać dopiero wtedy, gdy rozwiązałeś ostatnią zagadkę. Drzewa rozchyliły gałęzie i odsłoniły ścieżkę wysypaną drobnymi kamykami – każdy był podpisany innym słowem: „narrator”, „bohater”, „fabuła”.\n\nNa końcu ścieżki czekała pierwsza zagubiona strona Wielkiego Atlasu. Była na niej narysowana rzeka, a nad nią most z dziwnymi liczbami. Wygląda na to, że to Twój następny przystanek…",
+  "story": "Szepczący Las przestał szeptać dopiero wtedy, gdy ostatnia zagadka została rozwiązana. Drzewa rozchyliły gałęzie i odsłoniły ścieżkę wysypaną drobnymi kamykami – każdy był podpisany innym słowem: „narrator”, „bohater”, „fabuła”.\n\nNa końcu ścieżki czekała pierwsza zagubiona strona Wielkiego Atlasu. Była na niej narysowana rzeka, a nad nią most z dziwnymi liczbami. Wygląda na to, że to Twój następny przystanek…",
   "card": {
     "name": "Drzewo Opowieści",
     "fact": "C.S. Lewis napisał siedem tomów „Opowieści z Narnii”. Część o szafie ukazała się w 1950 roku.",
@@ -1001,7 +1001,7 @@
                 "Światy fantasy pomagają przygotować się do prawdziwego życia.",
                 "Fantastyka to ucieczka od problemów.",
                 "Psychologowie nie lubią książek fantasy.",
-                "krain fantasy prowadzą tylko szafy."
+                "Do krain fantasy prowadzą tylko szafy."
               ],
               "answer": 0,
               "explanation": "Kluczowe zdanie: „fantastyka nie jest ucieczką od życia, ale raczej treningiem przed nim”."
