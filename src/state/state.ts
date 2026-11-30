@@ -8,7 +8,7 @@ import type { Grade, Semester, Subject } from '../types';
 import type { QuestionHistory } from '../engine/leitner';
 import type { RunState } from '../engine/adaptive';
 
-export const STATE_VERSION = 2;
+export const STATE_VERSION = 3;
 
 export interface AvatarOptions {
   body: string;    // kształt
@@ -48,6 +48,7 @@ export interface ActiveLesson {
   hintsUsed: string[];
   wrongTopics: Record<string, number>;
   startedAt: number;
+  bestStreak?: number; // najdłuższa seria idealnych odpowiedzi w tej lekcji
 }
 
 export interface LessonLogEntry {
@@ -79,7 +80,8 @@ export interface SaveState {
   xpLog: Record<string, number>;                      // dzień → XP
   accLog: Record<string, { c: number; t: number }>;   // dzień → dobre/wszystkie
   streak: { count: number; best: number; lastDay: string | null };
-  answerStreakBest: number;                           // najdłuższa seria dobrych odpowiedzi
+  answerStreakBest: number;                           // najdłuższa seria idealnych odpowiedzi
+  perfectStreak: number;                              // bieżąca seria idealnych odpowiedzi (bez błędu i podpowiedzi)
   history: Record<string, QuestionHistory>;           // id pytania → historia
   minigameHigh: Record<string, number>;               // id sekcji → rekord
   badges: Record<string, string>;                     // id odznaki → data zdobycia
@@ -123,6 +125,7 @@ export function defaultState(profileId: string, nickname: string, avatar?: Avata
     accLog: {},
     streak: { count: 0, best: 0, lastDay: null },
     answerStreakBest: 0,
+    perfectStreak: 0,
     history: {},
     minigameHigh: {},
     badges: {},
@@ -170,6 +173,8 @@ export function migrate(raw: any): SaveState {
       delete s.completed;
     }
   }
+
+  // Wersja 3: doszło pole perfectStreak (seria idealnych odpowiedzi) – uzupełnia je krok poniżej (0).
 
   // Uzupełnij brakujące pola wartościami domyślnymi (bez nadpisywania istniejących).
   const d = defaultState(s.profileId ?? 'p1', s.nickname ?? 'Gracz');

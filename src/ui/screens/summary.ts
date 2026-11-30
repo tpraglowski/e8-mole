@@ -17,6 +17,7 @@ import { h, reducedMotion, SUBJECT_NAMES } from '../../util';
 import { go, register } from '../app';
 import { cardArt } from '../cardArt';
 import { icon } from '../icons';
+import { jumpingMole } from '../moleCheer';
 import { startLesson, type SummaryData } from './lesson';
 
 const SUBJECT_COLORS: Record<string, string[]> = {
@@ -96,26 +97,59 @@ register('summary', (root, d: SummaryData) => {
     }
   }
 
-  root.append(h('section', { class: 'card center summary' },
-    h('p', { class: 'eyebrow' }, 'Podsumowanie'),
-    h('h1', null, d.title),
+  // Krecik wyskakuje z norki, a wyniki pojawiają się po kolei (jak w Duolingo).
+  const reduced = reducedMotion();
+  const m = motivation(pct, d.total);
+  const card = h('section', { class: 'card center summary' + (reduced ? '' : ' animate') },
+    h('div', { class: 'summary-mole' + (reduced ? '' : ' animate'), html: jumpingMole(110, pct === 100 && d.total >= 3) }),
+    h('p', { class: 'eyebrow pop d1' }, d.title),
+    h('h1', { class: 'pop d1' }, m.title),
+    h('p', { class: 'motivation pop d2' }, m.text),
     h('div', { class: 'stat-tiles' },
-      h('div', { class: 'tile-stat' }, h('span', { class: 'tile-num' }, `${pct}%`), h('span', { class: 'muted small' }, `Wynik (${d.correct}/${d.total})`)),
-      h('div', { class: 'tile-stat' }, h('span', { class: 'tile-num' }, `+${d.xp}`), h('span', { class: 'muted small' }, 'Zdobyte XP')),
-      h('div', { class: 'tile-stat' }, h('span', { class: 'tile-num' }, String(s.streak.count)), h('span', { class: 'muted small' }, 'Seria dni'))),
+      h('div', { class: 'tile-stat green pop d2' }, h('span', { class: 'tile-num' }, `${pct}%`), h('span', { class: 'muted small' }, `Wynik (${d.correct}/${d.total})`)),
+      h('div', { class: 'tile-stat violet pop d3' }, h('span', { class: 'tile-num', html: `${icon('star', 22)} <span class="xp-slot"></span>` }), h('span', { class: 'muted small' }, 'Zdobyte XP')),
+      h('div', { class: 'tile-stat gold pop d4' }, h('span', { class: 'tile-num', html: `${icon('flame', 22)} ${s.streak.count}` }), h('span', { class: 'muted small' }, 'Seria dni')),
+      (d.bestStreak ?? 0) >= 3 ? h('div', { class: 'tile-stat pop d4' }, h('span', { class: 'tile-num' }, String(d.bestStreak)), h('span', { class: 'muted small' }, 'Najlepsza seria bez błędu')) : null),
     d.weakTopics.length
-      ? h('div', { class: 'weak' }, h('p', { class: 'steps-title' }, 'Do powtórki'),
+      ? h('div', { class: 'weak pop d5' }, h('p', { class: 'steps-title' }, 'Do powtórki'),
         h('ul', { class: 'chips' }, ...d.weakTopics.map((t) => h('li', { class: 'chip' }, topicName(t)))))
-      : h('p', { class: 'muted' }, 'Bez błędów w tej lekcji. Brawo!'),
+      : null,
     d.newBadges.length
-      ? h('div', { class: 'new-badges' }, h('p', { class: 'steps-title' }, 'Nowe odznaki'),
+      ? h('div', { class: 'new-badges pop d5' }, h('p', { class: 'steps-title' }, 'Nowe odznaki'),
         ...d.newBadges.map((b) => h('p', { class: 'badge-line', html: `${icon(BADGES.find((x) => x.id === b)?.icon ?? 'medal')}<span>${badgeName(b)}</span>` })))
       : null,
-    h('div', { class: 'row gap center' },
+    h('div', { class: 'row gap center pop d5' },
       h('button', { type: 'button', class: 'btn soft', onclick: () => go('home') }, 'Mapa'),
-      h('button', { type: 'button', class: 'btn primary', onclick: nextAction }, nextLabel))));
+      h('button', { type: 'button', class: 'btn primary', onclick: nextAction }, nextLabel)));
+  root.append(card);
+  // Licznik XP rośnie od zera, gdy kafelek się pojawi.
+  setTimeout(() => card.querySelector('.xp-slot')?.replaceWith(xpCounter(d.xp)), reduced ? 0 : 750);
   (root.querySelector('.btn.primary') as HTMLElement)?.focus();
 });
+
+/** Tekst motywacyjny zależny od wyniku – losowany, żeby się nie nudził. */
+function motivation(pct: number, total: number): { title: string; text: string } {
+  const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+  if (total === 0) return { title: 'Lekcja ukończona!', text: 'Każdy krok się liczy.' };
+  if (pct === 100) return pick([
+    { title: 'Perfekcyjnie!', text: 'Ani jednego błędu – krecik aż podskoczył z radości!' },
+    { title: 'Bezbłędnie!', text: 'Tak wygląda forma egzaminacyjna. Brawo!' },
+    { title: 'Mistrzostwo!', text: 'Sto procent. Tego nikt Ci nie odbierze!' },
+  ]);
+  if (pct >= 80) return pick([
+    { title: 'Świetna robota!', text: 'Jeszcze chwila, a będzie komplet punktów.' },
+    { title: 'Super!', text: 'Widać, że to już siedzi w głowie.' },
+    { title: 'Ekstra wynik!', text: 'Tak trzymaj – egzamin coraz bliżej, a Ty coraz mocniej!' },
+  ]);
+  if (pct >= 50) return pick([
+    { title: 'Dobra robota!', text: 'Błędy to też nauka – wrócą w powtórce, a wtedy pójdzie lepiej.' },
+    { title: 'Idzie coraz lepiej!', text: 'Każda lekcja dokłada cegiełkę. Następna będzie łatwiejsza.' },
+  ]);
+  return pick([
+    { title: 'Nie poddawaj się!', text: 'Trudne tematy są trudne dla wszystkich. Powtórka pomoże je oswoić.' },
+    { title: 'Dobrze, że ćwiczysz!', text: 'Najwięcej uczymy się właśnie na błędach. Spróbuj jeszcze raz!' },
+  ]);
+}
 
 // ---------- scenka fabularna + karta ----------
 

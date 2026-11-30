@@ -23,6 +23,7 @@ import { h, today } from '../../util';
 import { confirmDialog, dialog, go, register } from '../app';
 import { renderExercise, type ExerciseView } from '../exercises';
 import { icon } from '../icons';
+import { cheerStreak, isStreakMilestone } from '../moleCheer';
 
 export type LessonKind = ActiveLesson['kind'];
 
@@ -46,6 +47,7 @@ export interface SummaryData {
   lessonId: string | null;
   sectionJustDone: boolean;
   semesterJustDone: boolean;
+  bestStreak?: number;
   then?: LessonParams;
 }
 
@@ -296,9 +298,17 @@ register('lesson', (root, params: LessonParams & { resume?: boolean }) => {
     recordAnswer(s, id, res.correct); // historia + Leitner
     if (!res.correct) active.wrongTopics[q.topic] = (active.wrongTopics[q.topic] ?? 0) + 1;
     answerCurrent(active.run, res.correct);
+
+    // Seria idealnych odpowiedzi: dobrze za pierwszym razem i bez podpowiedzi.
+    // Liczy się także między lekcjami; zła odpowiedź lub podpowiedź ją zeruje.
+    const perfect = res.correct && first && !usedHint;
+    s.perfectStreak = perfect ? s.perfectStreak + 1 : 0;
+    s.answerStreakBest = Math.max(s.answerStreakBest, s.perfectStreak);
+    active.bestStreak = Math.max(active.bestStreak ?? 0, s.perfectStreak);
     save(); // zapis po każdej odpowiedzi
     sfx(res.correct ? 'correct' : 'wrong');
     updateBar();
+    if (perfect && isStreakMilestone(s.perfectStreak)) cheerStreak(s.perfectStreak);
 
     // Okienko z wynikiem i wyjaśnieniem.
     phase = 'feedback';
@@ -364,7 +374,7 @@ register('lesson', (root, params: LessonParams & { resume?: boolean }) => {
     const weak = Object.entries(active.wrongTopics).sort((x, y) => y[1] - x[1]).map(([t]) => t).slice(0, 3);
     const summary: SummaryData = {
       kind: active.kind, title: lessonTitle(active), correct, total, xp: active.xp, weakTopics: weak, newBadges,
-      sectionId: active.sectionId, lessonId: active.lessonId, sectionJustDone, semesterJustDone, then: params.then,
+      sectionId: active.sectionId, lessonId: active.lessonId, sectionJustDone, semesterJustDone, bestStreak: active.bestStreak ?? 0, then: params.then,
     };
     go(sectionJustDone ? 'sectionDone' : 'summary', summary);
   };

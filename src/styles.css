@@ -503,3 +503,46 @@ body[data-subject="english"] .lesson { --c: var(--english); --c-soft: var(--engl
 /* ekran powitalny */
 .welcome-actions { display: grid; gap: 12px; max-width: 360px; margin: 18px auto; }
 .welcome-actions .btn { width: 100%; }
+
+/* ---------- krecik kibicuje (serie i podsumowanie) ---------- */
+.mole-jump { position: relative; display: grid; justify-items: center; }
+.mole-jump-body { position: relative; z-index: 1; display: grid; justify-items: center; }
+.mole-crown { margin-bottom: -10px; position: relative; z-index: 2; }
+.mole-jump-hole { width: 110px; height: 18px; margin-top: -10px; border-radius: 50%; background: var(--hole); box-shadow: inset 0 4px 0 var(--hole-inner); }
+.animate .mole-jump-body { animation: moleJump 1.1s cubic-bezier(.3, 1.5, .5, 1) both; }
+.animate.level-10 .mole-jump-body, .animate.level-15 .mole-jump-body { animation: moleJump 1.1s cubic-bezier(.3, 1.5, .5, 1) both, moleWiggle .5s 1.1s ease-in-out 2; }
+@keyframes moleJump { 0% { transform: translateY(70px) scale(.8); opacity: 0; } 55% { transform: translateY(-18px) scale(1.05); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@keyframes moleWiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+
+.mole-cheer {
+  position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 70;
+  display: flex; align-items: center; gap: 14px; padding: 14px 22px 14px 14px;
+  background: var(--surface); border-radius: 24px; box-shadow: 0 10px 40px rgba(20, 16, 28, .25);
+  border: 3px solid var(--accent-soft); cursor: pointer; max-width: calc(100vw - 24px);
+}
+.mole-cheer.level-10 { border-color: #9cc3f0; }
+.mole-cheer.level-15 { border-color: #e9c46a; }
+.mole-cheer.animate { animation: cheerIn .35s ease-out both; }
+.mole-cheer.leaving { opacity: 0; transition: opacity .25s; }
+@keyframes cheerIn { from { transform: translate(-50%, 30px); opacity: 0; } to { transform: translateX(-50%); opacity: 1; } }
+.mole-cheer .mole-jump-hole { width: 90px; }
+.mole-cheer-title { font-size: 1.4rem; font-weight: 800; margin: 0; color: var(--accent); }
+.mole-cheer.level-15 .mole-cheer-title { color: #c9a240; }
+.mole-cheer-text .small { margin: 2px 0 0; }
+.sparkle { position: absolute; color: #e9c46a; font-size: 1.3rem; }
+.sparkle.s1 { top: -8px; left: 20px; } .sparkle.s2 { top: 10px; left: -6px; } .sparkle.s3 { top: -14px; left: 70px; }
+.animate .sparkle { animation: sparkle 1s ease-in-out infinite alternate; }
+.animate .sparkle.s2 { animation-delay: .3s; } .animate .sparkle.s3 { animation-delay: .6s; }
+@keyframes sparkle { from { transform: scale(.6); opacity: .4; } to { transform: scale(1.2); opacity: 1; } }
+
+/* podsumowanie lekcji w stylu „wyniki wyskakują” */
+.summary-mole { margin: -6px auto 4px; }
+.summary .motivation { font-size: 1.15rem; font-weight: 700; margin: 4px 0 2px; }
+.summary.animate .pop { animation: popIn .45s cubic-bezier(.3, 1.6, .5, 1) both; }
+.summary.animate .pop.d1 { animation-delay: .5s; } .summary.animate .pop.d2 { animation-delay: .75s; }
+.summary.animate .pop.d3 { animation-delay: 1s; } .summary.animate .pop.d4 { animation-delay: 1.3s; }
+.summary.animate .pop.d5 { animation-delay: 1.6s; }
+@keyframes popIn { from { transform: scale(.4) translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+.tile-stat.gold { background: var(--warn-soft); }
+.tile-stat.green { background: var(--ok-soft); }
+.tile-stat.violet { background: var(--accent-soft); }
