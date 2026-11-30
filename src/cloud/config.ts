@@ -14,4 +14,11 @@ export interface FirebaseWebConfig {
   appId: string;
 }
 
-export const firebaseConfig = null as FirebaseWebConfig | null;
+export const firebaseConfig = {
+  apiKey: 'AIzaSyBT5evJu9Qgm2Df8tr_XRsvnfIYx66eA80',
+  authDomain: 'e8-mole-app.firebaseapp.com',
+  projectId: 'e8-mole-app',
+  storageBucket: 'e8-mole-app.firebasestorage.app',
+  messagingSenderId: '568417690254',
+  appId: '1:568417690254:web:75561bac6e1c5e80be1fdf'
+} as FirebaseWebConfig | null;
