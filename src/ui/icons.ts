@@ -44,6 +44,11 @@ const P: Record<string, string> = {
   shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
 };
 
+/** Litera „G” Google – jednokolorowa (wypełniona currentColor), do przycisków logowania. */
+export function googleIcon(size = 20): string {
+  return `<svg class="ico" width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.35 11.1H12v2.98h5.38c-.24 1.38-1.62 4.05-5.38 4.05-3.24 0-5.88-2.68-5.88-5.99s2.64-5.99 5.88-5.99c1.84 0 3.08.79 3.78 1.46l2.58-2.48C16.7 3.6 14.56 2.6 12 2.6 6.82 2.6 2.62 6.8 2.62 12s4.2 9.4 9.38 9.4c5.42 0 9-3.8 9-9.16 0-.62-.07-1.09-.15-1.56z"/></svg>`;
+}
+
 /** Zwraca kod SVG ikonki. */
 export function icon(name: string, size = 22): string {
   const body = P[name] ?? P.info;

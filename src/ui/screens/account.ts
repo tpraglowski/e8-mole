@@ -12,7 +12,7 @@ import {
 import { hasState, listProfiles } from '../../state/store';
 import { h } from '../../util';
 import { confirmDialog, go, register, screenTitle, toast } from '../app';
-import { icon } from '../icons';
+import { googleIcon, icon } from '../icons';
 
 export interface AccountParams { mode?: 'login' | 'register' }
 
@@ -76,7 +76,7 @@ register('account', (root, params?: AccountParams) => {
     const pass2 = h('input', { class: 'answer-input', type: 'password', autocomplete: 'new-password', placeholder: 'Powtórz hasło', 'aria-label': 'Powtórz hasło' });
     root.append(h('section', { class: 'card' },
       h('p', null, 'Konto zakłada rodzic. Dzięki niemu postęp dzieci jest dostępny na kilku urządzeniach (do 4 profili).'),
-      h('button', { type: 'button', class: 'btn primary wide', onclick: guard(() => signInGoogle()) }, 'Utwórz konto przez Google'),
+      h('button', { type: 'button', class: 'btn primary wide', onclick: guard(() => signInGoogle()) }, h('span', { html: googleIcon() }), 'Utwórz konto przez Google'),
       h('p', { class: 'muted small center' }, 'albo e-mail i hasło'),
       field('E-mail', email), field('Hasło', pass), field('Powtórz hasło', pass2), err,
       h('button', { type: 'button', class: 'btn primary wide', onclick: guard(async () => {
@@ -93,7 +93,7 @@ register('account', (root, params?: AccountParams) => {
 
   // ---------- logowanie ----------
   root.append(h('section', { class: 'card' },
-    h('button', { type: 'button', class: 'btn primary wide', onclick: guard(() => signInGoogle()) }, 'Zaloguj przez Google'),
+    h('button', { type: 'button', class: 'btn primary wide', onclick: guard(() => signInGoogle()) }, h('span', { html: googleIcon() }), 'Zaloguj przez Google'),
     h('p', { class: 'muted small center' }, 'albo e-mail i hasło'),
     field('E-mail', email), field('Hasło', pass), err,
     h('div', { class: 'row gap wrap' },
