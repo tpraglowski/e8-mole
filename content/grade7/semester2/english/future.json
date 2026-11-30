@@ -1,0 +1,1376 @@
+{
+  "id": "g7s2-ang-future",
+  "grade": 7,
+  "semester": 2,
+  "subject": "english",
+  "order": 3,
+  "title": "Future plans: going to, will & Present Continuous",
+  "theme": "Przystań Jutra",
+  "minigame": "catch",
+  "topics": {
+    "future-vocab": "Słownictwo: czas wolny, plany, pogoda",
+    "going-to": "Konstrukcja be going to",
+    "will": "Czas przyszły z will",
+    "present-cont-future": "Present Continuous – ustalone plany",
+    "functions": "Znajomość funkcji językowych",
+    "listening": "Rozumienie ze słuchu",
+    "reading-en": "Rozumienie tekstów pisanych",
+    "grammar-en": "Środki językowe"
+  },
+  "story": "W Przystani Jutra nikt nie pytał, co było wczoraj. Wszyscy mówili tylko o tym, co się wydarzy: kto jutro wypłynie, kto kogo odwiedzi, czy będzie padać. Gdy ich zaproszenia, obietnice i plany przestały brzmieć obco, kapitan portu wpisał nową datę do wielkiego kalendarza na wieży – i z jej szczytu wystrzeliła mała, srebrna rakieta.\n\nRakieta zatoczyła łuk nad zatoką i wylądowała na nabrzeżu, a w jej wnętrzu tkwiła zwinięta kolejna strona Atlasu. Widać na niej ośnieżone szczyty i ścieżkę, która znika w chmurach. Co czeka na górze? Tego nie wie nawet kapitan…",
+  "card": {
+    "name": "Rakieta Jutra",
+    "fact": "W angielskim nie ma osobnej końcówki czasu przyszłego – o przyszłości mówi się m.in. za pomocą „will”, „be going to” i czasu Present Continuous.",
+    "art": "calendar-rocket"
+  },
+  "lessons": [
+    {
+      "id": "eng-fut-l1",
+      "type": "regular",
+      "title": "Weekend plans",
+      "intro": {
+        "title": "Słownictwo: czas wolny, plany, pogoda",
+        "text": "W tej lekcji poznasz słowa przydatne przy planowaniu wolnego czasu:\n• hang out with friends, go camping, have a picnic, ride a bike\n• sunny, cloudy, rainy, windy, foggy, stormy\n• weather forecast, invitation\nFiszki: najpierw pomyśl, co znaczy słowo, potem odwróć kartę i uczciwie oceń, czy znasz."
+      },
+      "questions": [
+        {
+          "id": "eng-fut-001",
+          "type": "flashcard",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "hang out with friends",
+          "back": "spędzać czas ze znajomymi",
+          "explanation": "„Hang out” to luźne spędzanie czasu, np. I often hang out with friends at the weekend.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-002",
+          "type": "flashcard",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "go camping",
+          "back": "jechać pod namiot / na biwak",
+          "explanation": "Wiele aktywności łączy się z „go” + -ing: go camping, go swimming, go skiing.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-003",
+          "type": "flashcard",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "weather forecast",
+          "back": "prognoza pogody",
+          "explanation": "„Forecast” to prognoza. The weather forecast says it will rain – prognoza mówi, że będzie padać.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-004",
+          "type": "flashcard",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "invitation",
+          "back": "zaproszenie",
+          "explanation": "Czasownik to „invite” (zapraszać), a rzeczownik – „invitation” (zaproszenie).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-005",
+          "type": "match_pairs",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Połącz słowa z tłumaczeniem.",
+          "pairs": [
+            [
+              "sunny",
+              "słonecznie"
+            ],
+            [
+              "cloudy",
+              "pochmurno"
+            ],
+            [
+              "windy",
+              "wietrznie"
+            ],
+            [
+              "foggy",
+              "mglisto"
+            ]
+          ],
+          "explanation": "Przymiotniki pogodowe często tworzymy od rzeczowników: sun → sunny, cloud → cloudy, wind → windy, fog → foggy.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-006",
+          "type": "single_choice",
+          "topic": "future-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz słowo, które pasuje do zdania.",
+          "prompt": "Take an umbrella. It's going to be ___ this afternoon.",
+          "options": [
+            "rainy",
+            "sunny",
+            "dry",
+            "hot"
+          ],
+          "answer": 0,
+          "explanation": "Parasol bierzemy, gdy ma padać: rainy – deszczowo.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-007",
+          "type": "type_answer",
+          "topic": "future-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Przetłumacz na angielski (jedno słowo).",
+          "prompt": "burza",
+          "answer": [
+            "storm",
+            "thunderstorm"
+          ],
+          "explanation": "Burza to „storm”, a burza z piorunami – „thunderstorm”. Przymiotnik: stormy.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-fut-008",
+          "type": "single_choice",
+          "topic": "future-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz słowo, które pasuje do zdania.",
+          "prompt": "Let's ___ a picnic in the park on Sunday!",
+          "options": [
+            "have",
+            "make",
+            "do",
+            "take"
+          ],
+          "answer": 0,
+          "explanation": "Mówimy „have a picnic” (urządzić piknik), podobnie jak „have a party”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-009",
+          "type": "order_words",
+          "topic": "future-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Ułóż zdanie po angielsku.",
+          "prompt": "Zamierzamy pojechać pod namiot w lipcu.",
+          "answer": [
+            "We",
+            "are",
+            "going",
+            "to",
+            "go",
+            "camping",
+            "in",
+            "July"
+          ],
+          "explanation": "Plan na przyszłość: We are going to + czasownik (go camping). Nazwy miesięcy piszemy wielką literą i używamy z „in”.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-fut-010",
+          "type": "fill_gap",
+          "topic": "future-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe słowa.",
+          "prompt": "I'm free this weekend, so I'm going to ___ a film with my cousin and ___ my bike in the forest.",
+          "answer": [
+            "watch",
+            "ride"
+          ],
+          "gaps": [
+            [
+              "watch",
+              "look",
+              "see at"
+            ],
+            [
+              "ride",
+              "drive",
+              "go"
+            ]
+          ],
+          "explanation": "Mówimy „watch a film” (oglądać film) i „ride a bike” (jeździć na rowerze). „Drive” używamy przy samochodzie.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-011",
+          "type": "multiple_choice",
+          "topic": "future-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Zaznacz wszystkie słowa opisujące pogodę.",
+          "prompt": "Which words describe the weather?",
+          "options": [
+            "chilly",
+            "boring",
+            "freezing",
+            "crowded",
+            "humid"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Chilly – chłodno, freezing – mroźno, humid – wilgotno, parno. Boring (nudny) i crowded (zatłoczony) nie opisują pogody.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-fut-l2",
+      "type": "regular",
+      "title": "I'm going to…",
+      "intro": {
+        "title": "be going to",
+        "text": "be going to + czasownik:\n• plany i zamiary: I’m going to learn Spanish.\n• przewidywania na podstawie tego, co widać: Look at those clouds! It’s going to rain.\nPrzeczenie: She isn’t going to come.\nPytanie: Are you going to play?"
+      },
+      "questions": [
+        {
+          "id": "eng-fut-012",
+          "type": "fill_gap",
+          "topic": "going-to",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwą formę.",
+          "prompt": "I ___ going to visit my grandparents on Saturday.",
+          "answer": [
+            "am"
+          ],
+          "gaps": [
+            [
+              "am",
+              "is",
+              "are"
+            ]
+          ],
+          "explanation": "Z „I” używamy „am”: I am going to… (I’m going to…).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-013",
+          "type": "single_choice",
+          "topic": "going-to",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę.",
+          "prompt": "Look at those black clouds! It ___ rain.",
+          "options": [
+            "is going to",
+            "going to",
+            "are going to",
+            "goes to"
+          ],
+          "answer": 0,
+          "explanation": "Przewidujemy na podstawie tego, co widać (czarne chmury) – używamy „be going to”. It → is going to.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-014",
+          "type": "fill_gap",
+          "topic": "going-to",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwą formę przeczenia.",
+          "prompt": "They ___ going to sell their house.",
+          "answer": [
+            "aren't"
+          ],
+          "gaps": [
+            [
+              "aren't",
+              "isn't",
+              "don't"
+            ]
+          ],
+          "explanation": "They → are, więc przeczenie to „aren’t” (are not) going to.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-015",
+          "type": "order_words",
+          "topic": "going-to",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Ułóż pytanie po angielsku.",
+          "prompt": "Czy zamierzasz jutro grać w tenisa?",
+          "answer": [
+            "Are",
+            "you",
+            "going",
+            "to",
+            "play",
+            "tennis",
+            "tomorrow"
+          ],
+          "words": [
+            "Do",
+            "will"
+          ],
+          "explanation": "W pytaniu „are” stoi przed podmiotem: Are you going to + czasownik? Określenie czasu (tomorrow) zwykle na końcu.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-fut-016",
+          "type": "true_false",
+          "topic": "going-to",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?",
+          "prompt": "She are going to buy a new bike.",
+          "answer": false,
+          "explanation": "Niepoprawne. She → is: She is going to buy a new bike.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-017",
+          "type": "single_choice",
+          "topic": "going-to",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę.",
+          "prompt": "Tom has bought paint and brushes. He ___ his room.",
+          "options": [
+            "is going to paint",
+            "going to paint",
+            "is going paint",
+            "are going to paint"
+          ],
+          "answer": 0,
+          "explanation": "Tom ma już farby – to jego zamiar, plan. Pełna forma: is + going to + czasownik.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-018",
+          "type": "multiple_choice",
+          "topic": "going-to",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Zaznacz wszystkie poprawne zdania.",
+          "prompt": "Which sentences are correct?",
+          "options": [
+            "We're going to have a party.",
+            "Is it going to snow?",
+            "I going to call you.",
+            "They isn't going to come.",
+            "He's going to be late – look at the time!"
+          ],
+          "answer": [
+            0,
+            1,
+            4
+          ],
+          "explanation": "Błędy: „I going to” – brakuje „am”; „They isn’t” – powinno być „They aren’t”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-019",
+          "type": "fill_gap",
+          "topic": "going-to",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe słowa.",
+          "prompt": "A: ___ you going to watch the match? B: No, I'm ___. I'm too tired.",
+          "answer": [
+            "Are",
+            "not"
+          ],
+          "gaps": [
+            [
+              "Are",
+              "Do",
+              "Is"
+            ],
+            [
+              "not",
+              "no",
+              "don't"
+            ]
+          ],
+          "explanation": "Pytanie: Are you going to…? Krótka odpowiedź przecząca: No, I’m not.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-020",
+          "type": "type_answer",
+          "topic": "going-to",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Zamień zdanie na przeczenie. Napisz całe zdanie.",
+          "prompt": "We are going to stay at home.",
+          "answer": [
+            "We aren't going to stay at home",
+            "We are not going to stay at home",
+            "We're not going to stay at home"
+          ],
+          "explanation": "Przeczenie tworzymy, dodając „not” po „are”: We are not (aren’t) going to stay at home.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-021",
+          "type": "single_choice",
+          "topic": "going-to",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Które zdanie to przewidywanie oparte na tym, co widać teraz?",
+          "prompt": "Which sentence is a prediction based on present evidence?",
+          "options": [
+            "Watch out! You're going to fall!",
+            "I think people will live on Mars one day.",
+            "I'm meeting Ann at six.",
+            "I'll open the window."
+          ],
+          "answer": 0,
+          "explanation": "Widzimy, że ktoś się chwieje – „be going to” to przewidywanie na podstawie dowodów. Zdanie z „I think… will” to opinia, z Present Continuous – ustalony plan, a „I’ll open” – decyzja.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-fut-l3",
+      "type": "regular",
+      "title": "I'll help you!",
+      "intro": {
+        "title": "will",
+        "text": "will + czasownik (bez „to”):\n• decyzje podjęte w chwili mówienia: It’s cold. I’ll close the window.\n• obietnice i propozycje: I’ll help you. I won’t tell anyone.\n• przewidywania i opinie (często z I think, probably): I think it will be sunny.\nPrzeczenie: won’t = will not."
+      },
+      "questions": [
+        {
+          "id": "eng-fut-022",
+          "type": "single_choice",
+          "topic": "will",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę – to decyzja podjęta w chwili mówienia.",
+          "prompt": "The phone is ringing. – I ___ answer it!",
+          "options": [
+            "will",
+            "am going",
+            "going to",
+            "answering"
+          ],
+          "answer": 0,
+          "explanation": "Decyzja podjęta spontanicznie, w chwili mówienia: I will (I’ll) answer it.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-023",
+          "type": "fill_gap",
+          "topic": "will",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwą formę.",
+          "prompt": "I promise I ___ be late again.",
+          "answer": [
+            "won't"
+          ],
+          "gaps": [
+            [
+              "won't",
+              "don't",
+              "am not"
+            ]
+          ],
+          "explanation": "Obietnice wyrażamy za pomocą „will”. Przeczenie: won’t (= will not).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-024",
+          "type": "flashcard",
+          "topic": "will",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "won't",
+          "back": "skrót od „will not”, np. I won’t tell anyone – nikomu nie powiem",
+          "explanation": "Uwaga na wymowę: won’t brzmi inaczej niż want.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-025",
+          "type": "single_choice",
+          "topic": "will",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę.",
+          "prompt": "I think our team ___ the match tomorrow.",
+          "options": [
+            "will win",
+            "wins",
+            "is win",
+            "win"
+          ],
+          "answer": 0,
+          "explanation": "Opinia o przyszłości po „I think” – używamy will + czasownik bez „to”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-026",
+          "type": "true_false",
+          "topic": "will",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?",
+          "prompt": "I will to call you tomorrow.",
+          "answer": false,
+          "explanation": "Niepoprawne. Po „will” nie ma „to”: I will call you tomorrow.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-027",
+          "type": "match_pairs",
+          "topic": "will",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Połącz sytuację z reakcją.",
+          "prompt": "Match the sentences with the offers.",
+          "pairs": [
+            [
+              "I'm thirsty.",
+              "I'll get you some water."
+            ],
+            [
+              "This bag is so heavy!",
+              "I'll carry it for you."
+            ],
+            [
+              "I can't do my homework.",
+              "I'll help you with it."
+            ],
+            [
+              "It's dark in here.",
+              "I'll turn on the light."
+            ]
+          ],
+          "explanation": "Propozycje pomocy i decyzje podjęte od razu wyrażamy za pomocą „I’ll…”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-028",
+          "type": "single_choice",
+          "topic": "will",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Które zdanie wyraża decyzję podjętą w chwili mówienia?",
+          "prompt": "Which sentence is an instant decision?",
+          "options": [
+            "Oh, we've got no milk. I'll buy some.",
+            "I'm going to buy a car next year – I've saved the money.",
+            "We're flying to Rome on Monday.",
+            "It's going to rain – look at the sky."
+          ],
+          "answer": 0,
+          "explanation": "Ktoś właśnie zauważył, że nie ma mleka, i od razu decyduje: I’ll buy some. Pozostałe to plan (going to), ustalenie (Present Continuous) i przewidywanie na podstawie dowodów.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-029",
+          "type": "order_words",
+          "topic": "will",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Ułóż zdanie po angielsku.",
+          "prompt": "Myślę, że jutro będzie padać.",
+          "answer": [
+            "I",
+            "think",
+            "it",
+            "will",
+            "rain",
+            "tomorrow"
+          ],
+          "words": [
+            "going",
+            "does"
+          ],
+          "explanation": "Przewidywanie-opinia: I think + it will + czasownik. Po angielsku zdanie musi mieć podmiot „it”.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-fut-030",
+          "type": "fill_gap",
+          "topic": "will",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwą krótką odpowiedź.",
+          "prompt": "A: Will you come to my party? B: Yes, I ___.",
+          "answer": [
+            "will"
+          ],
+          "gaps": [
+            [
+              "will",
+              "do",
+              "am"
+            ]
+          ],
+          "explanation": "Na pytanie z „Will you…?” odpowiadamy: Yes, I will. / No, I won’t.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-031",
+          "type": "multiple_choice",
+          "topic": "will",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Zaznacz wszystkie poprawne zdania.",
+          "prompt": "Choose the sentences where „will” is used correctly.",
+          "options": [
+            "Will you help me, please?",
+            "I'll probably stay at home tonight.",
+            "Will you to go there?",
+            "She won't believe it!",
+            "They wills come."
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Po „will” stoi czasownik bez „to”, a samo „will” nie zmienia formy (nie ma „wills”).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-032",
+          "type": "type_answer",
+          "topic": "will",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Przetłumacz na angielski.",
+          "prompt": "Zadzwonię do ciebie później.",
+          "answer": [
+            "I'll call you later",
+            "I will call you later",
+            "I'll phone you later",
+            "I will phone you later",
+            "I'll ring you later",
+            "I will ring you later"
+          ],
+          "explanation": "To obietnica lub decyzja – używamy „will”: I’ll call you later.",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "id": "eng-fut-l4",
+      "type": "regular",
+      "title": "Are you free on Saturday?",
+      "intro": {
+        "title": "Ustalenia i zaproszenia",
+        "text": "Present Continuous o przyszłości – ustalone plany z terminem: I’m meeting Kate at 5. We’re flying to Spain on Friday.\n• Zapraszanie: Would you like to…? / Do you fancy…?\n• Proponowanie: Let’s… / Why don’t we…? / How about …-ing?\n• Przyjęcie: I’d love to! / Sounds great!\n• Odmowa: Sorry, I can’t. / I’m afraid I’m busy."
+      },
+      "questions": [
+        {
+          "id": "eng-fut-033",
+          "type": "single_choice",
+          "topic": "present-cont-future",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę – to ustalony termin.",
+          "prompt": "I ___ my dentist at 4 p.m. tomorrow. I've got an appointment.",
+          "options": [
+            "am seeing",
+            "see",
+            "will to see",
+            "seeing"
+          ],
+          "answer": 0,
+          "explanation": "Wizyta jest umówiona na konkretną godzinę – to ustalenie, więc używamy Present Continuous: I am seeing.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-034",
+          "type": "fill_gap",
+          "topic": "present-cont-future",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe słowa.",
+          "prompt": "What ___ you ___ on Saturday evening?",
+          "answer": [
+            "are",
+            "doing"
+          ],
+          "gaps": [
+            [
+              "are",
+              "do",
+              "will"
+            ],
+            [
+              "doing",
+              "do",
+              "to do"
+            ]
+          ],
+          "explanation": "Pytając o czyjeś plany i ustalenia, używamy Present Continuous: What are you doing on Saturday?",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-035",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Ktoś zaprasza Cię do kina. Chcesz przyjąć zaproszenie. Wybierz właściwą odpowiedź.",
+          "prompt": "Would you like to come to the cinema with me on Friday?",
+          "options": [
+            "I'd love to! What time?",
+            "No, I wouldn't like.",
+            "Yes, I would like to cinema.",
+            "I'm afraid I can't."
+          ],
+          "answer": 0,
+          "explanation": "„I’d love to!” to typowy sposób przyjęcia zaproszenia. „I’m afraid I can’t” to odmowa, a pozostałe odpowiedzi są niepoprawne.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-036",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Chcesz grzecznie odmówić. Wybierz właściwą odpowiedź.",
+          "prompt": "Do you fancy going swimming tomorrow?",
+          "options": [
+            "Sorry, I can't. I'm visiting my aunt.",
+            "Yes, sure, why not?",
+            "No. Bye.",
+            "I'd love to!"
+          ],
+          "answer": 0,
+          "explanation": "Grzeczna odmowa: przeproś (Sorry), powiedz, że nie możesz, i podaj powód.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-037",
+          "type": "match_pairs",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Połącz funkcję językową z wypowiedzią.",
+          "pairs": [
+            [
+              "zaproszenie",
+              "Would you like to join us?"
+            ],
+            [
+              "propozycja",
+              "Why don't we go to the beach?"
+            ],
+            [
+              "przyjęcie zaproszenia",
+              "That sounds great!"
+            ],
+            [
+              "odmowa",
+              "I'm afraid I'm busy then."
+            ]
+          ],
+          "explanation": "Would you like to…? – zapraszamy; Why don’t we…? – proponujemy; That sounds great! – przyjmujemy; I’m afraid… – grzecznie odmawiamy.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-038",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę.",
+          "prompt": "How about ___ a pizza tonight?",
+          "options": [
+            "ordering",
+            "to order",
+            "order",
+            "we order"
+          ],
+          "answer": 0,
+          "explanation": "Po „How about” używamy czasownika z końcówką -ing: How about ordering a pizza?",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-039",
+          "type": "true_false",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?",
+          "prompt": "Let's to go to the park!",
+          "answer": false,
+          "explanation": "Niepoprawne. Po „Let’s” stoi czasownik bez „to”: Let’s go to the park!",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-040",
+          "type": "single_choice",
+          "topic": "present-cont-future",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz poprawną formę.",
+          "prompt": "A: Can you come on Friday? B: No, sorry. I ___ my cousin at the airport – her plane lands at six.",
+          "options": [
+            "am meeting",
+            "meet",
+            "meeting",
+            "am meet"
+          ],
+          "answer": 0,
+          "explanation": "Spotkanie jest ustalone (znana godzina przylotu) – używamy Present Continuous: am + meeting.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-041",
+          "type": "order_words",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Ułóż propozycję po angielsku.",
+          "prompt": "Może pójdziemy do parku? (Dlaczego by nie pójść do parku?)",
+          "answer": [
+            "Why",
+            "don't",
+            "we",
+            "go",
+            "to",
+            "the",
+            "park"
+          ],
+          "words": [
+            "doesn't"
+          ],
+          "explanation": "„Why don’t we + czasownik?” to częsty sposób proponowania wspólnych planów.",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-fut-042",
+          "type": "fill_gap",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe słowo.",
+          "prompt": "A: Shall we meet at the bus stop? B: Good ___! See you at seven.",
+          "answer": [
+            "idea"
+          ],
+          "gaps": [
+            [
+              "idea",
+              "ideas",
+              "think"
+            ]
+          ],
+          "explanation": "„Good idea!” – dobry pomysł. Tak reagujemy, gdy zgadzamy się na propozycję.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-043",
+          "type": "multiple_choice",
+          "topic": "present-cont-future",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Zaznacz zdania, które mówią o ustalonych planach (umówionych terminach).",
+          "prompt": "Which sentences talk about fixed arrangements?",
+          "options": [
+            "I'm playing tennis with Joe at 5 tomorrow.",
+            "We're leaving for London on Monday morning.",
+            "I think it will snow.",
+            "I'll carry that for you.",
+            "Look! The bus is going to leave!"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation": "Ustalone plany z konkretnym terminem wyrażamy w Present Continuous. Pozostałe zdania to opinia (will), propozycja pomocy (will) i przewidywanie na podstawie dowodów (going to).",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-fut-l5",
+      "type": "regular",
+      "title": "Messages & invitations",
+      "length": 5,
+      "intro": {
+        "title": "Wiadomości i rozmowy",
+        "text": "Teraz wszystko razem: przeczytasz e-mail z zaproszeniem, wysłuchasz rozmowy telefonicznej i napiszesz własną wiadomość. Zwracaj uwagę, która forma czasu przyszłego pasuje do sytuacji."
+      },
+      "questions": [
+        {
+          "id": "eng-fut-044",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Przeczytaj e-mail i odpowiedz na pytania.",
+          "textTitle": "From: Olivia",
+          "text": "Hi Jake,\n\nGuess what? My cousin Sam is coming to stay with us next weekend, and we're planning a few fun things. On Saturday morning we're going to climb Green Hill – Sam loves hiking. The weather forecast says it will be sunny, but it's always windy at the top, so bring a warm jacket! In the evening Mum is taking us to the new pizza place in town – she has already booked a table for seven o'clock.\n\nWould you like to join us? You can come for the whole day or just for dinner. Sunday is a bit difficult because Sam is leaving at noon.\n\nLet me know by Thursday, OK?\n\nOlivia",
+          "explanation": "Szukaj w tekście słów o tym samym znaczeniu co w pytaniach (booked = reserved, noon = midday).",
+          "questions": [
+            {
+              "id": "eng-fut-044a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Why is Olivia writing to Jake?",
+              "options": [
+                "to invite him to spend Saturday with her and her cousin",
+                "to ask him about the weather",
+                "to tell him that she is moving house",
+                "to cancel a party"
+              ],
+              "answer": 0,
+              "explanation": "„Would you like to join us?” – Olivia zaprasza Jake’a na sobotę.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-044b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Olivia's mum has already reserved a table at the restaurant.",
+              "answer": true,
+              "explanation": "„She has already booked a table for seven o’clock” – book = reserve, zarezerwować.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-044c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What should Jake take for the hike?",
+              "options": [
+                "a warm jacket",
+                "an umbrella",
+                "a tent",
+                "a map"
+              ],
+              "answer": 0,
+              "explanation": "„It’s always windy at the top, so bring a warm jacket!”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-044d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Why is Sunday a bit difficult?",
+              "options": [
+                "Sam is leaving at midday.",
+                "It's going to rain.",
+                "Olivia has a lesson.",
+                "The restaurant is closed."
+              ],
+              "answer": 0,
+              "explanation": "„Sam is leaving at noon” – noon = midday, południe.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-fut-045",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Posłuchaj rozmowy telefonicznej i odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi Lily, it's Ben. Are you doing anything on Friday evening? ... Hmm, Friday? I'm having a piano lesson until six, but after that I'm free. Why? ... There's a concert in the park at half past seven. My brother is playing the drums in the band! Would you like to come? ... I'd love to! Should I bring anything? ... Maybe a blanket – we're going to sit on the grass. Oh, and the forecast says it'll be cold in the evening. ... OK, I'll take my warm hoodie too. Where shall we meet? ... Let's meet at the park gate at quarter past seven. ... Great, see you then!",
+            "lang": "en"
+          },
+          "explanation": "Uważaj na godziny: half past seven (7:30) i quarter past seven (7:15) łatwo pomylić.",
+          "questions": [
+            {
+              "id": "eng-fut-045a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What is Lily doing on Friday until six?",
+              "options": [
+                "She's having a piano lesson.",
+                "She's playing the drums.",
+                "She's going to the park.",
+                "She's meeting Ben."
+              ],
+              "answer": 0,
+              "explanation": "„I’m having a piano lesson until six.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-045b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What time does the concert start?",
+              "options": [
+                "7:30",
+                "7:15",
+                "6:00",
+                "7:00"
+              ],
+              "answer": 0,
+              "explanation": "„Half past seven” = 7:30. O 7:15 (quarter past seven) Lily i Ben spotykają się przy bramie.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-045c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Ben's brother is going to play in the concert.",
+              "answer": true,
+              "explanation": "„My brother is playing the drums in the band!”",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-fut-046",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Chcesz zaproponować wspólne obejrzenie filmu. Co powiesz?",
+          "prompt": "Choose the best sentence.",
+          "options": [
+            "Why don't we watch a film?",
+            "Do you watch a film?",
+            "I watched a film.",
+            "You don't watch a film."
+          ],
+          "answer": 0,
+          "explanation": "„Why don’t we…?” to propozycja zrobienia czegoś razem. Pozostałe zdania to pytanie o zwyczaj, informacja o przeszłości i przeczenie.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-047",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe formy.",
+          "prompt": "Next summer we ___ to Italy – Dad has already bought the plane tickets! I think it ___ be really hot there.",
+          "answer": [
+            "are flying",
+            "will"
+          ],
+          "gaps": [
+            [
+              "are flying",
+              "fly",
+              "flying"
+            ],
+            [
+              "will",
+              "is",
+              "does"
+            ]
+          ],
+          "explanation": "Bilety są kupione – to ustalenie, więc Present Continuous: we are flying. „I think it will…” – opinia o przyszłości z will.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-048",
+          "type": "fill_gap",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Uzupełnij odpowiedź jednym słowem.",
+          "prompt": "A: Would you like to come to my birthday party? B: I'd ___ to!",
+          "answer": [
+            "love"
+          ],
+          "explanation": "„I’d love to!” – bardzo chętnie! To najczęstszy sposób przyjęcia zaproszenia.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-fut-049",
+          "type": "open",
+          "topic": "functions",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Napisz wiadomość po angielsku (3–4 zdania) do znajomej osoby z Anglii. Zaproś ją na wycieczkę rowerową w sobotę, podaj godzinę i miejsce spotkania oraz napisz, co trzeba zabrać.",
+          "prompt": "Write a short message.",
+          "modelAnswer": "Hi Alex! Would you like to go on a bike trip with me on Saturday? We're meeting at 10 a.m. in front of the library. Bring some water and a sandwich – it's going to be hot! Let me know if you can come.",
+          "points": 3,
+          "explanation": "Punktacja: po 1 pkt za każdy element – zaproszenie (np. Would you like to…?), godzina i miejsce spotkania, informacja, co zabrać. Ważne, żeby wiadomość była zrozumiała – drobne błędy nie odbierają punktu.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-fut-l6",
+      "type": "exam",
+      "title": "Exam tasks",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w formacie egzaminu ósmoklasisty z angielskiego: rozumienie ze słuchu (nagranie najwyżej 2 razy), rozumienie tekstu pisanego i środki językowe."
+      },
+      "questions": [
+        {
+          "id": "eng-fut-050",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Usłyszysz fragment audycji radiowej. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Good morning and welcome to Weekend Radio. It's Friday, so let's look at the weekend. On Saturday it's going to be cloudy in the morning, but the sun will come out in the afternoon. On Sunday, take your umbrella – there will be heavy rain all day. If you're looking for something to do, the town museum is opening a new dinosaur exhibition on Saturday at ten. Tickets for students cost five pounds. And on Sunday, because of the rain, the sports centre is holding an indoor climbing competition instead of the usual outdoor race. You can sign up on their website until Saturday evening.",
+            "lang": "en"
+          },
+          "explanation": "Przed słuchaniem przeczytaj pytania i zastanów się, jakich informacji szukasz (dzień, pora dnia, powód).",
+          "points": 3,
+          "questions": [
+            {
+              "id": "eng-fut-050a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What will the weather be like on Saturday afternoon?",
+              "options": [
+                "sunny",
+                "rainy",
+                "foggy",
+                "snowy"
+              ],
+              "answer": 0,
+              "explanation": "„The sun will come out in the afternoon.” Deszcz będzie w niedzielę.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-050b",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "The dinosaur exhibition opens on Sunday.",
+              "answer": false,
+              "explanation": "Wystawa otwiera się w sobotę o dziesiątej: „on Saturday at ten”.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-050c",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Why is the climbing competition taking place indoors?",
+              "options": [
+                "because of the bad weather",
+                "because the museum is closed",
+                "because it's cheaper",
+                "because there are too many people"
+              ],
+              "answer": 0,
+              "explanation": "„Because of the rain, the sports centre is holding an indoor climbing competition.”",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-fut-051",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Przeczytaj ogłoszenie i wykonaj zadania.",
+          "textTitle": "Lake Blue Summer Camp",
+          "text": "Are you between 12 and 15 years old? Are you looking for adventure this summer? Join us at Lake Blue!\n\nThis year the camp is starting on 5th July and finishing on 18th July. Every morning you'll have lessons in sailing or canoeing – you choose. In the afternoons there are team games, and in the evenings we're going to have campfires, film nights and a talent show.\n\nYou don't need any special equipment – we provide life jackets and boats. Just bring comfortable clothes, a swimsuit and a good sleeping bag. Phones are allowed, but only in the evening.\n\nPlaces are limited! Book before 31st May and you'll get a 10% discount.",
+          "explanation": "Przy pytaniu o cel tekstu zastanów się, kto go napisał i czego oczekuje od czytelnika.",
+          "points": 4,
+          "questions": [
+            {
+              "id": "eng-fut-051a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Who is the camp for?",
+              "options": [
+                "teenagers aged 12–15",
+                "small children",
+                "adults",
+                "families with babies"
+              ],
+              "answer": 0,
+              "explanation": "„Are you between 12 and 15 years old?”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-051b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Campers have to bring their own boats.",
+                  "answer": false
+                },
+                {
+                  "text": "Campers can use their phones all day.",
+                  "answer": false
+                }
+              ],
+              "explanation": "Organizatorzy zapewniają łodzie („we provide life jackets and boats”), a telefony są dozwolone tylko wieczorem („only in the evening”)."
+            },
+            {
+              "id": "eng-fut-051c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What can campers do in the mornings?",
+              "options": [
+                "learn sailing or canoeing",
+                "play team games",
+                "watch films",
+                "take part in a talent show"
+              ],
+              "answer": 0,
+              "explanation": "„Every morning you’ll have lessons in sailing or canoeing.” Gry są po południu, a filmy i pokaz talentów – wieczorem.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-fut-051d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 3,
+              "grade": 7,
+              "semester": 2,
+              "prompt": "What is the main purpose of the text?",
+              "options": [
+                "to encourage young people to sign up for a camp",
+                "to describe a past holiday",
+                "to complain about a camp",
+                "to give a weather forecast"
+              ],
+              "answer": 0,
+              "explanation": "To ogłoszenie reklamowe: zachęca („Join us!”) i informuje o zniżce za wczesną rezerwację.",
+              "lang": "en"
+            }
+          ]
+        },
+        {
+          "id": "eng-fut-052",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Wybierz właściwe słowa, aby uzupełnić rozmowę.",
+          "prompt": "A: What ___ you doing tomorrow? B: Nothing special. Why? A: We ___ going to have a barbecue. Would you like to come? B: I'd love to! I ___ bring some salad.",
+          "answer": [
+            "are",
+            "are",
+            "will"
+          ],
+          "gaps": [
+            [
+              "are",
+              "do",
+              "will"
+            ],
+            [
+              "are",
+              "will",
+              "have"
+            ],
+            [
+              "will",
+              "am",
+              "going"
+            ]
+          ],
+          "explanation": "What are you doing… – pytanie o plany (Present Continuous); We are going to have – zamiar; I will bring – spontaniczna propozycja podjęta w chwili mówienia.",
+          "lang": "en",
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

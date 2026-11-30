@@ -1,0 +1,1075 @@
+{
+  "id": "g7s2-mat-rownania",
+  "grade": 7,
+  "semester": 2,
+  "subject": "math",
+  "order": 2,
+  "title": "Wyrażenia algebraiczne i równania",
+  "theme": "Dolina Złotych Szal",
+  "minigame": "boss",
+  "boss": "Strażnik Wagi",
+  "topics": {
+    "expressions": "Zapisywanie wyrażeń algebraicznych",
+    "expr-value": "Wartość wyrażenia",
+    "like-terms": "Wyrazy podobne i nawiasy",
+    "equations": "Rozwiązywanie równań",
+    "equations-word": "Zadania tekstowe z równaniami"
+  },
+  "story": "W Dolinie Złotych Szal każda waga przechylała się w inną stronę, a mieszkańcy nie umieli nic zważyć ani sprawiedliwie podzielić. Gdy jednak po obu stronach każdej szali znalazło się dokładnie tyle samo, cała dolina zadźwięczała jak dzwon i wszystkie wagi stanęły równo.\n\nStrażnik Wagi zdjął z największej szali kolejną stronę Atlasu. Narysowano na niej port, nad którym wznosiła się wieża z ogromnym kalendarzem, a z jej szczytu startowały małe rakiety. Mieszkańcy portu mówią tylko o tym, co wydarzy się jutro – i to w obcym języku. Czas wyruszyć!",
+  "card": {
+    "name": "Złota Szala",
+    "fact": "Znak równości „=” wprowadził w 1557 roku walijski matematyk Robert Recorde, bo – jak pisał – nic nie może być bardziej równe niż dwie równoległe kreski.",
+    "art": "scales"
+  },
+  "lessons": [
+    {
+      "id": "mat-eq-l1",
+      "type": "regular",
+      "title": "Zapisz to literami",
+      "intro": {
+        "title": "Wyrażenia algebraiczne",
+        "text": "Wyrażenie algebraiczne to zapis z liczbami, literami i znakami działań, np. 2x + 5.\n• „liczba o 3 większa od x” → x + 3\n• „liczba 4 razy większa od a” → 4a\n• „połowa liczby y” → y : 2\nWartość wyrażenia obliczasz, wstawiając liczbę w miejsce litery: dla x = 3 mamy 2x + 5 = 2 · 3 + 5 = 11."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-001",
+          "type": "single_choice",
+          "topic": "expressions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Liczbę o 5 większą od x zapisujemy jako:",
+          "options": [
+            "x + 5",
+            "5x",
+            "x − 5",
+            "x : 5"
+          ],
+          "answer": 0,
+          "explanation": "„O 5 większa” oznacza dodawanie: x + 5. Zapis 5x to liczba 5 razy większa."
+        },
+        {
+          "id": "mat-eq-002",
+          "type": "single_choice",
+          "topic": "expressions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Liczbę 3 razy większą od a zapisujemy jako:",
+          "options": [
+            "3a",
+            "a + 3",
+            "a : 3",
+            "a − 3"
+          ],
+          "answer": 0,
+          "explanation": "„3 razy większa” oznacza mnożenie: 3 · a = 3a. Zapis a + 3 to liczba o 3 większa."
+        },
+        {
+          "id": "mat-eq-003",
+          "type": "match_pairs",
+          "topic": "expressions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Połącz opis z wyrażeniem algebraicznym.",
+          "pairs": [
+            [
+              "suma liczb a i b",
+              "a + b"
+            ],
+            [
+              "różnica liczb a i b",
+              "a − b"
+            ],
+            [
+              "iloczyn liczb a i b",
+              "a · b"
+            ],
+            [
+              "iloraz liczb a i b",
+              "a : b"
+            ]
+          ],
+          "explanation": "Suma – wynik dodawania, różnica – odejmowania, iloczyn – mnożenia, iloraz – dzielenia."
+        },
+        {
+          "id": "mat-eq-004",
+          "type": "type_answer",
+          "topic": "expr-value",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Oblicz wartość wyrażenia 2x + 5 dla x = 3.",
+          "answer": [
+            "11"
+          ],
+          "explanation": "Wstaw 3 w miejsce x: 2 · 3 + 5 = 6 + 5 = 11."
+        },
+        {
+          "id": "mat-eq-005",
+          "type": "type_answer",
+          "topic": "expr-value",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Oblicz wartość wyrażenia 3a − 7 dla a = −2.",
+          "answer": [
+            "-13"
+          ],
+          "explanation": "3 · (−2) − 7 = −6 − 7 = −13. Liczbę ujemną wstawiaj w nawiasie, żeby nie zgubić znaku.",
+          "hint": "Najpierw pomnóż 3 · (−2)."
+        },
+        {
+          "id": "mat-eq-006",
+          "type": "single_choice",
+          "topic": "expressions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Ania ma x lat, a jej brat jest o 4 lata starszy. Które wyrażenie opisuje, ile lat będą mieli razem za 2 lata?",
+          "options": [
+            "2x + 8",
+            "2x + 6",
+            "2x + 4",
+            "x + 8"
+          ],
+          "answer": 0,
+          "explanation": "Za 2 lata Ania będzie mieć x + 2 lata, a brat x + 4 + 2 = x + 6. Razem: (x + 2) + (x + 6) = 2x + 8. Częsty błąd: dodanie 2 lat tylko jednej osobie."
+        },
+        {
+          "id": "mat-eq-007",
+          "type": "true_false",
+          "topic": "expr-value",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Wartość wyrażenia 2(x + 1) dla x = 4 jest równa 10.",
+          "answer": true,
+          "explanation": "Prawda: 2 · (4 + 1) = 2 · 5 = 10."
+        },
+        {
+          "id": "mat-eq-008",
+          "type": "single_choice",
+          "topic": "expressions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Kwadrat liczby y powiększony o 1 to:",
+          "options": [
+            "y² + 1",
+            "(y + 1)²",
+            "2y + 1",
+            "y + 2"
+          ],
+          "answer": 0,
+          "explanation": "Najpierw kwadrat liczby y, czyli y², a potem „powiększony o 1”: y² + 1. Zapis (y + 1)² to kwadrat liczby o 1 większej od y."
+        },
+        {
+          "id": "mat-eq-009",
+          "type": "type_answer",
+          "topic": "expr-value",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Oblicz wartość wyrażenia a² − 2a dla a = 5.",
+          "answer": [
+            "15"
+          ],
+          "explanation": "5² − 2 · 5 = 25 − 10 = 15."
+        },
+        {
+          "id": "mat-eq-010",
+          "type": "fill_gap",
+          "topic": "expressions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Uzupełnij luki.",
+          "prompt": "Obwód prostokąta o bokach a i b to ___ · (a + b), a jego pole to a · ___.",
+          "answer": [
+            "2",
+            "b"
+          ],
+          "explanation": "Obwód to suma wszystkich boków: a + b + a + b = 2(a + b). Pole prostokąta to iloczyn długości boków: a · b."
+        },
+        {
+          "id": "mat-eq-011",
+          "type": "single_choice",
+          "topic": "expressions",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Bilet do kina kosztuje b zł, a popcorn p zł. Ile zapłaci czteroosobowa rodzina, jeśli każdy kupi bilet, a popcorn kupią tylko dwie osoby?",
+          "options": [
+            "4b + 2p",
+            "4(b + p)",
+            "6bp",
+            "2b + 4p"
+          ],
+          "answer": 0,
+          "explanation": "Cztery bilety to 4 · b = 4b, dwa popcorny to 2 · p = 2p. Razem: 4b + 2p. Wyrażenie 4(b + p) oznaczałoby popcorn dla każdego."
+        }
+      ]
+    },
+    {
+      "id": "mat-eq-l2",
+      "type": "regular",
+      "title": "Wyrazy podobne",
+      "intro": {
+        "title": "Porządki w wyrażeniach",
+        "text": "Wyrazy podobne mają tę samą część literową, np. 3x i −5x. Dodajemy je, dodając współczynniki: 3x − 5x = −2x.\n• 2a + 3b nie da się już uprościć – to różne litery.\n• Mnożenie sumy przez liczbę: 3(x + 4) = 3x + 12.\n• Minus przed nawiasem zmienia znaki: −(x − 2) = −x + 2.\nWyrażenia wpisuj bez spacji, np. 8a."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-012",
+          "type": "single_choice",
+          "topic": "like-terms",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Który wyraz jest podobny do 4x?",
+          "options": [
+            "−7x",
+            "4y",
+            "4x²",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Wyrazy podobne mają tę samą część literową. 4x i −7x mają literę x w tej samej potędze. 4y ma inną literę, a 4x² – inną potęgę."
+        },
+        {
+          "id": "mat-eq-013",
+          "type": "type_answer",
+          "topic": "like-terms",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Zredukuj wyrazy podobne: 5a + 3a.",
+          "answer": [
+            "8a",
+            "8 a",
+            "8·a",
+            "8*a"
+          ],
+          "numeric": false,
+          "explanation": "Dodajemy współczynniki: 5 + 3 = 8, więc 5a + 3a = 8a."
+        },
+        {
+          "id": "mat-eq-014",
+          "type": "single_choice",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Po redukcji wyrazów podobnych wyrażenie 3x + 2 − x + 5 ma postać:",
+          "options": [
+            "2x + 7",
+            "4x + 7",
+            "2x + 3",
+            "9x"
+          ],
+          "answer": 0,
+          "explanation": "3x − x = 2x oraz 2 + 5 = 7, więc wynik to 2x + 7. Uwaga: „−x” to −1x, a liczb nie dodajemy do wyrazów z x."
+        },
+        {
+          "id": "mat-eq-015",
+          "type": "single_choice",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Wyrażenie 4(2x − 3) jest równe:",
+          "options": [
+            "8x − 12",
+            "8x − 3",
+            "6x − 12",
+            "8x + 12"
+          ],
+          "answer": 0,
+          "explanation": "Mnożymy każdy wyraz w nawiasie przez 4: 4 · 2x = 8x, 4 · (−3) = −12. Częsty błąd to pomnożenie tylko pierwszego wyrazu (8x − 3)."
+        },
+        {
+          "id": "mat-eq-016",
+          "type": "true_false",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "−(a − 5) = −a − 5",
+          "answer": false,
+          "explanation": "Fałsz. Minus przed nawiasem zmienia znaki wszystkich wyrazów: −(a − 5) = −a + 5."
+        },
+        {
+          "id": "mat-eq-017",
+          "type": "multiple_choice",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Zaznacz wszystkie wyrażenia równe 6x + 9.",
+          "options": [
+            "3(2x + 3)",
+            "6(x + 9)",
+            "2x + 4x + 9",
+            "9 + 6x",
+            "15x"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "3(2x + 3) = 6x + 9; 2x + 4x + 9 = 6x + 9; 9 + 6x to ta sama suma w innej kolejności. 6(x + 9) = 6x + 54, a 6x i 9 nie da się dodać do 15x."
+        },
+        {
+          "id": "mat-eq-018",
+          "type": "match_pairs",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Połącz wyrażenie z jego postacią bez nawiasu.",
+          "pairs": [
+            [
+              "2(x + 3)",
+              "2x + 6"
+            ],
+            [
+              "−2(x − 3)",
+              "−2x + 6"
+            ],
+            [
+              "2(x − 3)",
+              "2x − 6"
+            ],
+            [
+              "−2(x + 3)",
+              "−2x − 6"
+            ]
+          ],
+          "explanation": "Mnożąc przez liczbę ujemną, zmieniamy znaki wszystkich wyrazów w nawiasie, np. −2 · (−3) = +6."
+        },
+        {
+          "id": "mat-eq-019",
+          "type": "fill_gap",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Uprość wyrażenie i uzupełnij luki liczbami.",
+          "prompt": "5(x − 2) + 3x = ___x − ___",
+          "answer": [
+            "8",
+            "10"
+          ],
+          "numeric": true,
+          "explanation": "5(x − 2) = 5x − 10. Potem 5x + 3x = 8x, więc wynik to 8x − 10."
+        },
+        {
+          "id": "mat-eq-020",
+          "type": "single_choice",
+          "topic": "like-terms",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Po uproszczeniu wyrażenie 2(3a − b) − 3(a − 2b) ma postać:",
+          "options": [
+            "3a + 4b",
+            "3a − 8b",
+            "3a − 4b",
+            "9a − 4b"
+          ],
+          "answer": 0,
+          "explanation": "2(3a − b) = 6a − 2b, a −3(a − 2b) = −3a + 6b. Razem: 6a − 3a − 2b + 6b = 3a + 4b. Wynik 3a − 8b powstaje, gdy pomyli się znak przy 6b."
+        },
+        {
+          "id": "mat-eq-021",
+          "type": "type_answer",
+          "topic": "expr-value",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Uprość wyrażenie 7 − 2(x + 1), a potem oblicz jego wartość dla x = 4.",
+          "answer": [
+            "-3"
+          ],
+          "explanation": "7 − 2(x + 1) = 7 − 2x − 2 = 5 − 2x. Dla x = 4: 5 − 8 = −3.",
+          "hint": "Minus przed 2 zmienia znaki w nawiasie: −2x − 2."
+        },
+        {
+          "id": "mat-eq-022",
+          "type": "flashcard",
+          "topic": "like-terms",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "wyrazy podobne",
+          "back": "wyrazy, które różnią się tylko współczynnikiem liczbowym, np. 2x i −5x albo 3ab i ab",
+          "explanation": "Tylko wyrazy podobne można do siebie dodawać i od siebie odejmować."
+        }
+      ]
+    },
+    {
+      "id": "mat-eq-l3",
+      "type": "regular",
+      "title": "Waga w równowadze",
+      "intro": {
+        "title": "Równania jak waga",
+        "text": "Równanie to dwa wyrażenia połączone znakiem =. Rozwiązać równanie to znaleźć liczbę, która je spełnia.\n• Do obu stron możesz dodać lub od obu stron odjąć tę samą liczbę.\n• Obie strony możesz pomnożyć lub podzielić przez tę samą liczbę różną od zera.\nPrzykład: 3x + 4 = 19 → 3x = 15 → x = 5.\nSprawdzenie: 3 · 5 + 4 = 19, więc lewa strona = prawa strona."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-023",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: x + 7 = 12. Wpisz x.",
+          "answer": [
+            "5"
+          ],
+          "explanation": "Odejmij 7 od obu stron: x = 12 − 7 = 5. Sprawdzenie: 5 + 7 = 12."
+        },
+        {
+          "id": "mat-eq-024",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: 4x = 28. Wpisz x.",
+          "answer": [
+            "7"
+          ],
+          "explanation": "Podziel obie strony przez 4: x = 28 : 4 = 7."
+        },
+        {
+          "id": "mat-eq-025",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Która liczba jest rozwiązaniem równania 2x − 1 = 9?",
+          "options": [
+            "5",
+            "4",
+            "10",
+            "−5"
+          ],
+          "answer": 0,
+          "explanation": "2x − 1 = 9 → 2x = 10 → x = 5. Sprawdzenie: 2 · 5 − 1 = 9."
+        },
+        {
+          "id": "mat-eq-026",
+          "type": "true_false",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Liczba 3 jest rozwiązaniem równania 5x − 6 = 9.",
+          "answer": true,
+          "explanation": "Prawda. Wstaw 3: 5 · 3 − 6 = 15 − 6 = 9, czyli lewa strona równa się prawej."
+        },
+        {
+          "id": "mat-eq-027",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: 5x − 3 = 22. Wpisz x.",
+          "answer": [
+            "5"
+          ],
+          "explanation": "Dodaj 3 do obu stron: 5x = 25. Podziel przez 5: x = 5."
+        },
+        {
+          "id": "mat-eq-028",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: x : 3 = 6. Wpisz x.",
+          "answer": [
+            "18"
+          ],
+          "explanation": "Pomnóż obie strony przez 3: x = 6 · 3 = 18. Sprawdzenie: 18 : 3 = 6."
+        },
+        {
+          "id": "mat-eq-029",
+          "type": "order_words",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Ułóż kroki rozwiązania równania 2x + 6 = 14 we właściwej kolejności.",
+          "answer": [
+            "2x + 6 = 14",
+            "2x = 8",
+            "x = 4",
+            "sprawdzenie: 2 · 4 + 6 = 14"
+          ],
+          "explanation": "Najpierw odejmij 6 od obu stron (2x = 8), potem podziel przez 2 (x = 4), na końcu sprawdź wynik."
+        },
+        {
+          "id": "mat-eq-030",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Które równanie ma rozwiązanie x = −2?",
+          "options": [
+            "3x + 10 = 4",
+            "3x − 10 = 4",
+            "x + 2 = 4",
+            "2x = 4"
+          ],
+          "answer": 0,
+          "explanation": "Wstaw −2: 3 · (−2) + 10 = −6 + 10 = 4. Zgadza się. W pozostałych równaniach rozwiązania to 14/3, 2 i 2."
+        },
+        {
+          "id": "mat-eq-031",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: 7x − 4 = 3x + 12. Wpisz x.",
+          "answer": [
+            "4"
+          ],
+          "explanation": "Przenieś wyrazy z x na lewą stronę, a liczby na prawą: 7x − 3x = 12 + 4, czyli 4x = 16, więc x = 4."
+        },
+        {
+          "id": "mat-eq-032",
+          "type": "fill_gap",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Uzupełnij luki liczbami.",
+          "prompt": "Aby rozwiązać równanie 6x − 5 = 13, najpierw dodajemy ___ do obu stron, a potem dzielimy obie strony przez ___.",
+          "answer": [
+            "5",
+            "6"
+          ],
+          "numeric": true,
+          "explanation": "6x − 5 + 5 = 13 + 5 → 6x = 18 → x = 18 : 6 = 3."
+        },
+        {
+          "id": "mat-eq-033",
+          "type": "multiple_choice",
+          "topic": "equations",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Zaznacz wszystkie równania, których rozwiązaniem jest liczba 3.",
+          "options": [
+            "2x + 1 = 7",
+            "x² = 9",
+            "4x − 2 = 2x + 4",
+            "x − 3 = 3",
+            "3x = 1"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Sprawdź, wstawiając 3: 2 · 3 + 1 = 7 ✔; 3² = 9 ✔; 4 · 3 − 2 = 10 i 2 · 3 + 4 = 10 ✔; 3 − 3 = 0 ≠ 3; 3 · 3 = 9 ≠ 1."
+        }
+      ]
+    },
+    {
+      "id": "mat-eq-l4",
+      "type": "regular",
+      "title": "Równania z nawiasami",
+      "intro": {
+        "title": "Trudniejsze równania",
+        "text": "Gdy w równaniu są nawiasy, najpierw je opuść, potem przenieś wyrazy z niewiadomą na jedną stronę, a liczby na drugą.\nPrzykład: 2(x − 3) = x + 4 → 2x − 6 = x + 4 → x = 10.\n• Przenosząc wyraz na drugą stronę, zmieniasz jego znak.\n• Gdy w równaniu są ułamki, pomnóż obie strony przez wspólny mianownik.\n• Niektóre równania nie mają rozwiązań (sprzeczne), a inne mają ich nieskończenie wiele (tożsamościowe)."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-034",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: 3(x + 2) = 21. Wpisz x.",
+          "answer": [
+            "5"
+          ],
+          "explanation": "Podziel obie strony przez 3: x + 2 = 7, więc x = 5. Można też opuścić nawias: 3x + 6 = 21 → 3x = 15 → x = 5."
+        },
+        {
+          "id": "mat-eq-035",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: 5(x − 2) = 3x + 4. Wpisz x.",
+          "answer": [
+            "7"
+          ],
+          "explanation": "5x − 10 = 3x + 4 → 5x − 3x = 4 + 10 → 2x = 14 → x = 7. Sprawdzenie: 5 · 5 = 25 i 21 + 4 = 25."
+        },
+        {
+          "id": "mat-eq-036",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiązaniem równania 3 − 2(x + 1) = 7 jest liczba:",
+          "options": [
+            "−3",
+            "3",
+            "−4",
+            "−1"
+          ],
+          "answer": 0,
+          "explanation": "3 − 2x − 2 = 7 → 1 − 2x = 7 → −2x = 6 → x = −3. Wynik −1 powstaje, gdy zapomni się zmienić znak przy 2 (3 − 2x + 2)."
+        },
+        {
+          "id": "mat-eq-037",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: x/2 + 3 = 7. Wpisz x.",
+          "answer": [
+            "8"
+          ],
+          "explanation": "Odejmij 3: x/2 = 4. Pomnóż przez 2: x = 8."
+        },
+        {
+          "id": "mat-eq-038",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: (x + 1)/3 = (x − 1)/2. Wpisz x.",
+          "answer": [
+            "5"
+          ],
+          "explanation": "Pomnóż obie strony przez 6: 2(x + 1) = 3(x − 1) → 2x + 2 = 3x − 3 → 5 = x. Sprawdzenie: 6/3 = 2 i 4/2 = 2.",
+          "hint": "Pomnóż obie strony przez wspólny mianownik 6."
+        },
+        {
+          "id": "mat-eq-039",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Ile rozwiązań ma równanie 2(x + 3) = 2x + 6?",
+          "options": [
+            "nieskończenie wiele",
+            "żadnego",
+            "jedno",
+            "dwa"
+          ],
+          "answer": 0,
+          "explanation": "Po opuszczeniu nawiasu: 2x + 6 = 2x + 6. Obie strony są zawsze równe, więc każda liczba jest rozwiązaniem – to równanie tożsamościowe."
+        },
+        {
+          "id": "mat-eq-040",
+          "type": "true_false",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Równanie x + 5 = x − 1 nie ma rozwiązania.",
+          "answer": true,
+          "explanation": "Prawda. Po odjęciu x od obu stron zostaje 5 = −1, co jest fałszem dla każdej liczby. To równanie sprzeczne."
+        },
+        {
+          "id": "mat-eq-041",
+          "type": "fill_gap",
+          "topic": "equations",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "instruction": "Uzupełnij luki liczbami.",
+          "prompt": "0,5x − 2 = 0,2x + 1 → 0,3x = ___ → x = ___",
+          "answer": [
+            "3",
+            "10"
+          ],
+          "numeric": true,
+          "explanation": "0,5x − 0,2x = 1 + 2, czyli 0,3x = 3. Dzielimy: x = 3 : 0,3 = 10."
+        },
+        {
+          "id": "mat-eq-042",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Oto rozwiązanie równania: 4x − (x − 2) = 11 → 4x − x − 2 = 11 → 3x = 13 → x = 13/3. W którym miejscu jest błąd?",
+          "options": [
+            "przy opuszczaniu nawiasu – powinno być +2",
+            "przy odejmowaniu 4x − x",
+            "przy dzieleniu przez 3",
+            "nie ma błędu"
+          ],
+          "answer": 0,
+          "explanation": "Minus przed nawiasem zmienia znaki: −(x − 2) = −x + 2. Poprawnie: 3x + 2 = 11 → 3x = 9 → x = 3."
+        },
+        {
+          "id": "mat-eq-043",
+          "type": "type_answer",
+          "topic": "equations",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Rozwiąż równanie: x + 9 = 4. Wpisz x.",
+          "answer": [
+            "-5"
+          ],
+          "explanation": "Odejmij 9 od obu stron: x = 4 − 9 = −5."
+        },
+        {
+          "id": "mat-eq-044",
+          "type": "match_pairs",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Połącz równanie z jego rozwiązaniem.",
+          "pairs": [
+            [
+              "x + 4 = 10",
+              "6"
+            ],
+            [
+              "2x = −8",
+              "−4"
+            ],
+            [
+              "x : 5 = 2",
+              "10"
+            ],
+            [
+              "3x − 1 = 2",
+              "1"
+            ]
+          ],
+          "explanation": "x = 10 − 4 = 6; x = −8 : 2 = −4; x = 2 · 5 = 10; 3x = 3, więc x = 1."
+        }
+      ]
+    },
+    {
+      "id": "mat-eq-l5",
+      "type": "regular",
+      "title": "Zadania z treścią",
+      "length": 6,
+      "intro": {
+        "title": "Równanie krok po kroku",
+        "text": "Jak rozwiązać zadanie tekstowe za pomocą równania:\n1. Oznacz niewiadomą literą (np. x – liczba chłopców).\n2. Zapisz zależności z treści za pomocą x.\n3. Ułóż i rozwiąż równanie.\n4. Sprawdź wynik z treścią zadania i zapisz odpowiedź.\nWpisuj same liczby – jednostka jest podana obok pola."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-045",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Suma trzech kolejnych liczb naturalnych jest równa 72.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaka jest najmniejsza z tych liczb?",
+              "answer": "23"
+            },
+            {
+              "label": "b",
+              "prompt": "Jaka jest największa z tych liczb?",
+              "answer": "25"
+            }
+          ],
+          "steps": [
+            "Oznacz najmniejszą liczbę jako x. Kolejne to x + 1 i x + 2.",
+            "Równanie: x + (x + 1) + (x + 2) = 72, czyli 3x + 3 = 72.",
+            "3x = 69, więc x = 23.",
+            "Liczby to 23, 24 i 25. Sprawdzenie: 23 + 24 + 25 = 72."
+          ],
+          "explanation": "Kolejne liczby naturalne różnią się o 1, dlatego zapisujemy je jako x, x + 1, x + 2."
+        },
+        {
+          "id": "mat-eq-046",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Kasia i Tomek mają razem 84 naklejki. Tomek ma 2 razy więcej naklejek niż Kasia.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile naklejek ma Kasia?",
+              "answer": "28",
+              "unit": "naklejek"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile naklejek ma Tomek?",
+              "answer": "56",
+              "unit": "naklejek"
+            }
+          ],
+          "steps": [
+            "Kasia ma x naklejek, Tomek 2x.",
+            "Równanie: x + 2x = 84, czyli 3x = 84.",
+            "x = 28 – tyle ma Kasia.",
+            "Tomek: 2 · 28 = 56. Sprawdzenie: 28 + 56 = 84."
+          ],
+          "explanation": "Za x warto przyjąć mniejszą wielkość (liczbę naklejek Kasi) – wtedy nie trzeba dzielić."
+        },
+        {
+          "id": "mat-eq-047",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Za 3 jednakowe zeszyty i długopis zapłacono 19 zł. Długopis kosztował 4 zł.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile kosztował jeden zeszyt?",
+              "answer": "5",
+              "unit": "zł"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile kosztuje 7 takich zeszytów?",
+              "answer": "35",
+              "unit": "zł"
+            }
+          ],
+          "steps": [
+            "Cena zeszytu to x zł.",
+            "Równanie: 3x + 4 = 19.",
+            "3x = 15, więc x = 5 zł.",
+            "7 zeszytów: 7 · 5 = 35 zł."
+          ],
+          "explanation": "Najpierw ułóż równanie z całej kwoty, a potem użyj wyniku w części b."
+        },
+        {
+          "id": "mat-eq-048",
+          "type": "single_choice",
+          "topic": "equations-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Mama jest 3 razy starsza od syna. Razem mają 48 lat. Które równanie opisuje tę sytuację, jeśli x oznacza wiek syna?",
+          "options": [
+            "x + 3x = 48",
+            "3x = 48",
+            "x + 3 = 48",
+            "x + x + 3 = 48"
+          ],
+          "answer": 0,
+          "explanation": "Syn ma x lat, mama 3x lat, razem x + 3x = 48. Stąd x = 12 i mama ma 36 lat. „3 razy starsza” to mnożenie, a nie dodawanie 3."
+        },
+        {
+          "id": "mat-eq-049",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Obwód prostokąta wynosi 46 cm. Jeden bok jest o 5 cm dłuższy od drugiego.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaką długość ma krótszy bok?",
+              "answer": "9",
+              "unit": "cm"
+            },
+            {
+              "label": "b",
+              "prompt": "Jaką długość ma dłuższy bok?",
+              "answer": "14",
+              "unit": "cm"
+            },
+            {
+              "label": "c",
+              "prompt": "Oblicz pole tego prostokąta.",
+              "answer": "126",
+              "unit": "cm²"
+            }
+          ],
+          "steps": [
+            "Krótszy bok to x, dłuższy x + 5.",
+            "Obwód: 2 · (x + x + 5) = 46, czyli 2x + 5 = 23.",
+            "2x = 18, więc x = 9 cm, a dłuższy bok to 14 cm.",
+            "Pole: 9 · 14 = 126 cm²."
+          ],
+          "explanation": "Pamiętaj, że prostokąt ma po dwa boki każdej długości – stąd 2 · (a + b)."
+        },
+        {
+          "id": "mat-eq-050",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Po obniżce o 20% kurtka kosztuje 240 zł.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile kosztowała kurtka przed obniżką?",
+              "answer": "300",
+              "unit": "zł"
+            },
+            {
+              "label": "b",
+              "prompt": "O ile złotych obniżono cenę?",
+              "answer": "60",
+              "unit": "zł"
+            }
+          ],
+          "steps": [
+            "Cena przed obniżką to x zł.",
+            "Po obniżce o 20% zostaje 80% ceny: 0,8x = 240.",
+            "x = 240 : 0,8 = 300 zł.",
+            "Obniżka: 300 − 240 = 60 zł (to 20% z 300)."
+          ],
+          "explanation": "Częsty błąd to doliczenie 20% do 240 zł (wyszłoby 288 zł). Obniżkę liczy się od ceny początkowej, dlatego trzeba ułożyć równanie."
+        },
+        {
+          "id": "mat-eq-051",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "W klasie jest 27 uczniów. Dziewcząt jest o 5 więcej niż chłopców.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ilu chłopców jest w klasie?",
+              "answer": "11"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile dziewcząt jest w klasie?",
+              "answer": "16"
+            }
+          ],
+          "steps": [
+            "Chłopców jest x, dziewcząt x + 5.",
+            "Równanie: x + x + 5 = 27, czyli 2x = 22.",
+            "x = 11 chłopców, dziewcząt 11 + 5 = 16.",
+            "Sprawdzenie: 11 + 16 = 27."
+          ],
+          "explanation": "„O 5 więcej” oznacza dodanie 5, a nie mnożenie przez 5."
+        },
+        {
+          "id": "mat-eq-052",
+          "type": "true_false",
+          "topic": "expressions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Jeśli Ola ma teraz x lat, to jej wiek za 5 lat zapisujemy jako 5x.",
+          "answer": false,
+          "explanation": "Fałsz. Za 5 lat Ola będzie o 5 lat starsza: x + 5. Zapis 5x oznaczałby wiek 5 razy większy."
+        }
+      ]
+    },
+    {
+      "id": "mat-eq-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w stylu egzaminu ósmoklasisty: zadanie „prawda/fałsz”, zadanie zamknięte i zadanie otwarte z równaniem. Po odpowiedzi zobaczysz rozwiązanie krok po kroku."
+      },
+      "questions": [
+        {
+          "id": "mat-eq-053",
+          "type": "true_false",
+          "topic": "like-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Oceń prawdziwość podanych zdań.",
+          "statements": [
+            {
+              "text": "Wyrażenie 3(x − 2) − x jest równe 2x − 6.",
+              "answer": true
+            },
+            {
+              "text": "Wartość wyrażenia x² − 3x dla x = −2 jest równa −2.",
+              "answer": false
+            }
+          ],
+          "explanation": "3(x − 2) − x = 3x − 6 − x = 2x − 6 – prawda. Dla x = −2: (−2)² − 3 · (−2) = 4 + 6 = 10, a nie −2 – fałsz.",
+          "points": 1
+        },
+        {
+          "id": "mat-eq-054",
+          "type": "single_choice",
+          "topic": "equations",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Dokończ zdanie. Rozwiązaniem równania 2(x − 4) = 3x + 1 jest liczba",
+          "options": [
+            "−9",
+            "9",
+            "−7",
+            "−5"
+          ],
+          "answer": 0,
+          "explanation": "2x − 8 = 3x + 1 → 2x − 3x = 1 + 8 → −x = 9 → x = −9. Sprawdzenie: 2 · (−13) = −26 i 3 · (−9) + 1 = −26.",
+          "points": 1
+        },
+        {
+          "id": "mat-eq-055",
+          "type": "word_problem",
+          "topic": "equations-word",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 2,
+          "prompt": "Na wycieczkę do muzeum pojechało 45 osób. Bilet ulgowy kosztował 18 zł, a normalny 30 zł. Za wszystkie bilety zapłacono 954 zł.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile kupiono biletów ulgowych?",
+              "answer": "33"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile kupiono biletów normalnych?",
+              "answer": "12"
+            }
+          ],
+          "steps": [
+            "Biletów ulgowych jest x, normalnych 45 − x.",
+            "Równanie: 18x + 30(45 − x) = 954.",
+            "18x + 1350 − 30x = 954 → −12x = −396 → x = 33.",
+            "Biletów normalnych: 45 − 33 = 12.",
+            "Sprawdzenie: 33 · 18 + 12 · 30 = 594 + 360 = 954 zł."
+          ],
+          "explanation": "Punktacja: 1 pkt – poprawne równanie, 1 pkt – poprawne rozwiązanie równania, 1 pkt – obie liczby biletów. Zapisując drugą niewiadomą jako 45 − x, wystarczy jedna litera.",
+          "points": 3
+        }
+      ]
+    }
+  ]
+}
