@@ -1,0 +1,1174 @@
+{
+  "id": "g7s1-mat-potegi",
+  "grade": 7,
+  "semester": 1,
+  "subject": "math",
+  "order": 2,
+  "title": "Potęgi i pierwiastki",
+  "theme": "Wieża Potęg",
+  "minigame": "boss",
+  "boss": "Strażnik Wieży Potęg",
+  "topics": {
+    "powers-basics": "Potęgi – podstawy",
+    "powers-rules": "Mnożenie i dzielenie potęg",
+    "powers-power": "Potęga potęgi i potęga iloczynu",
+    "sci-notation": "Notacja wykładnicza",
+    "roots": "Pierwiastki",
+    "powers-word": "Zadania tekstowe z potęgami"
+  },
+  "story": "Wieża Potęg pięła się w chmury: pierwsze piętro miało dwa stopnie, drugie cztery, trzecie osiem, a każde następne dwa razy więcej. Strażnik Wieży wpuszczał wyżej tylko tych, którzy umieli policzyć schody bez liczenia ich po kolei. Kiedy ostatnie piętro zostało zdobyte, z dachu dało się zobaczyć cały świat Atlasu.\n\nStrażnik zdjął z szyi klucz z wygrawerowanym napisem 2¹⁰ i otworzył nim skrzynię. Leżała w niej druga strona Wielkiego Atlasu: gwarny port, peron pełen pociągów i lotnisko, z którego startują samoloty do krajów, gdzie mówi się po angielsku. Pora pakować walizkę!",
+  "card": {
+    "name": "Wieża Potęg",
+    "fact": "Szachownica ma 8² = 2⁶ = 64 pola. Gdyby na pierwszym polu położyć 1 ziarno, a na każdym następnym dwa razy więcej, na ostatnim polu leżałoby aż 2⁶³ ziaren.",
+    "art": "power-tower"
+  },
+  "lessons": [
+    {
+      "id": "mat-pow-l1",
+      "type": "regular",
+      "title": "Potęgi od podstaw",
+      "intro": {
+        "title": "Co to jest potęga?",
+        "text": "Potęga to skrócony zapis mnożenia tej samej liczby: 2⁵ = 2 · 2 · 2 · 2 · 2 = 32.\nLiczba 2 to podstawa, a 5 to wykładnik.\n• Ujemna podstawa: parzysty wykładnik daje wynik dodatni, nieparzysty – ujemny: (−2)³ = −8, (−2)⁴ = 16.\n• Uwaga: −3² = −9, ale (−3)² = 9.\n• Kolejność działań: najpierw potęgowanie, potem mnożenie i dzielenie, na końcu dodawanie i odejmowanie."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-001",
+          "type": "single_choice",
+          "topic": "powers-basics",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "2⁵ = ?",
+          "options": [
+            "32",
+            "10",
+            "25",
+            "16"
+          ],
+          "answer": 0,
+          "explanation": "2⁵ = 2 · 2 · 2 · 2 · 2 = 32. Wynik 10 to błąd 2 · 5, a 25 to 5²."
+        },
+        {
+          "id": "mat-pow-002",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "3⁴ = ?",
+          "answer": [
+            "81"
+          ],
+          "explanation": "3⁴ = 3 · 3 · 3 · 3 = 9 · 9 = 81.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-003",
+          "type": "true_false",
+          "topic": "powers-basics",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "4³ = 12",
+          "answer": false,
+          "explanation": "Fałsz. 4³ = 4 · 4 · 4 = 64. Wynik 12 to 4 · 3 – typowy błąd."
+        },
+        {
+          "id": "mat-pow-004",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(−2)³ = ?",
+          "answer": [
+            "-8"
+          ],
+          "explanation": "(−2) · (−2) · (−2) = 4 · (−2) = −8. Nieparzysty wykładnik – wynik ujemny.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-005",
+          "type": "single_choice",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Ile wynosi −3²?",
+          "options": [
+            "−9",
+            "9",
+            "−6",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "Potęgujemy tylko 3, a minus zostaje przed wynikiem: −3² = −(3 · 3) = −9. Gdyby był nawias, (−3)² = 9."
+        },
+        {
+          "id": "mat-pow-006",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(−1)¹⁰⁰ = ?",
+          "answer": [
+            "1"
+          ],
+          "explanation": "Wykładnik 100 jest parzysty, więc minusy „łączą się w pary” i wynik jest dodatni: 1.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-007",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(2/3)² = ?",
+          "answer": [
+            "4/9"
+          ],
+          "explanation": "(2/3)² = 2/3 · 2/3 = 4/9. Potęgujemy licznik i mianownik.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-008",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "0,1³ = ?",
+          "answer": [
+            "0,001"
+          ],
+          "explanation": "0,1 · 0,1 · 0,1 = 0,001 – trzy miejsca po przecinku.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-009",
+          "type": "match_pairs",
+          "topic": "powers-basics",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz potęgę z jej wartością.",
+          "pairs": [
+            [
+              "2³",
+              "8"
+            ],
+            [
+              "3²",
+              "9"
+            ],
+            [
+              "10⁴",
+              "10 000"
+            ],
+            [
+              "5³",
+              "125"
+            ]
+          ],
+          "explanation": "2³ = 8, 3² = 9, 10⁴ = 10 000 (jedynka i cztery zera), 5³ = 125."
+        },
+        {
+          "id": "mat-pow-010",
+          "type": "single_choice",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "2 + 3 · 2³ = ?",
+          "options": [
+            "26",
+            "40",
+            "218",
+            "20"
+          ],
+          "answer": 0,
+          "explanation": "Najpierw potęga: 2³ = 8. Potem mnożenie: 3 · 8 = 24. Na końcu dodawanie: 2 + 24 = 26."
+        },
+        {
+          "id": "mat-pow-011",
+          "type": "type_answer",
+          "topic": "powers-basics",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(−2)⁴ − 2⁴ + 3 · (−1)⁵ = ?",
+          "answer": [
+            "-3"
+          ],
+          "explanation": "(−2)⁴ = 16, 2⁴ = 16, (−1)⁵ = −1. Zatem 16 − 16 + 3 · (−1) = −3.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-012",
+          "type": "multiple_choice",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Zaznacz wszystkie liczby ujemne.",
+          "options": [
+            "(−5)³",
+            "(−5)²",
+            "−5²",
+            "(−1)⁷",
+            "(−2)⁶"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "(−5)³ = −125, −5² = −25, (−1)⁷ = −1 – ujemne. (−5)² = 25 i (−2)⁶ = 64 są dodatnie (parzysty wykładnik)."
+        }
+      ]
+    },
+    {
+      "id": "mat-pow-l2",
+      "type": "regular",
+      "title": "Mnożenie i dzielenie potęg",
+      "intro": {
+        "title": "Ta sama podstawa",
+        "text": "Gdy podstawy są takie same:\n• mnożenie – wykładniki dodajemy: aᵐ · aⁿ = aᵐ⁺ⁿ, np. 2³ · 2⁴ = 2⁷,\n• dzielenie – wykładniki odejmujemy: aᵐ : aⁿ = aᵐ⁻ⁿ, np. 7⁸ : 7⁵ = 7³.\nPamiętaj: a = a¹.\nW zadaniach z □ wpisz brakujący wykładnik jako liczbę."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-013",
+          "type": "single_choice",
+          "topic": "powers-rules",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "2³ · 2⁴ = ?",
+          "options": [
+            "2⁷",
+            "2¹²",
+            "4⁷",
+            "4¹²"
+          ],
+          "answer": 0,
+          "explanation": "Podstawy są równe, więc dodajemy wykładniki: 3 + 4 = 7. Podstawy się nie zmienia, a wykładników nie mnożymy."
+        },
+        {
+          "id": "mat-pow-014",
+          "type": "type_answer",
+          "topic": "powers-rules",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "7⁸ : 7⁵ = 7^□. Jaki wykładnik trzeba wpisać w miejsce □?",
+          "answer": [
+            "3"
+          ],
+          "explanation": "Przy dzieleniu odejmujemy wykładniki: 8 − 5 = 3.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-015",
+          "type": "true_false",
+          "topic": "powers-rules",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "5² · 5³ = 5⁶",
+          "answer": false,
+          "explanation": "Fałsz. Wykładniki dodajemy, a nie mnożymy: 5² · 5³ = 5⁵."
+        },
+        {
+          "id": "mat-pow-016",
+          "type": "single_choice",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "a⁵ · a · a³ = ?",
+          "options": [
+            "a⁹",
+            "a⁸",
+            "a¹⁵",
+            "3a⁹"
+          ],
+          "answer": 0,
+          "explanation": "a = a¹, więc 5 + 1 + 3 = 9. Łatwo zapomnieć o „ukrytej” jedynce i dostać a⁸."
+        },
+        {
+          "id": "mat-pow-017",
+          "type": "type_answer",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: 2¹⁰ : 2⁷",
+          "answer": [
+            "8"
+          ],
+          "explanation": "2¹⁰ : 2⁷ = 2³ = 8.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-018",
+          "type": "single_choice",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(−3)⁷ : (−3)⁵ = ?",
+          "options": [
+            "9",
+            "−9",
+            "6",
+            "−6"
+          ],
+          "answer": 0,
+          "explanation": "(−3)⁷ : (−3)⁵ = (−3)² = 9. Parzysty wykładnik daje wynik dodatni."
+        },
+        {
+          "id": "mat-pow-019",
+          "type": "fill_gap",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "10⁴ · 10^___ = 10⁹",
+          "answer": [
+            "5"
+          ],
+          "explanation": "Wykładniki się dodają: 4 + 5 = 9.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-020",
+          "type": "type_answer",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: 3⁶ : 3⁴ + 2² · 2",
+          "answer": [
+            "17"
+          ],
+          "explanation": "3⁶ : 3⁴ = 3² = 9, a 2² · 2 = 2³ = 8. Razem 9 + 8 = 17.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-021",
+          "type": "multiple_choice",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Które wyrażenia są równe 2⁸?",
+          "options": [
+            "2⁵ · 2³",
+            "2¹⁰ : 2²",
+            "2⁴ · 2²",
+            "2¹⁶ : 2²",
+            "2 · 2⁷"
+          ],
+          "answer": [
+            0,
+            1,
+            4
+          ],
+          "explanation": "2⁵ · 2³ = 2⁸, 2¹⁰ : 2² = 2⁸, 2 · 2⁷ = 2⁸. Natomiast 2⁴ · 2² = 2⁶, a 2¹⁶ : 2² = 2¹⁴."
+        },
+        {
+          "id": "mat-pow-022",
+          "type": "type_answer",
+          "topic": "powers-rules",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: (5⁷ · 5³) : 5⁸",
+          "answer": [
+            "25"
+          ],
+          "explanation": "5⁷ · 5³ = 5¹⁰, a 5¹⁰ : 5⁸ = 5² = 25.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-023",
+          "type": "match_pairs",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz wyrażenie z jego wartością zapisaną jako potęga.",
+          "pairs": [
+            [
+              "3² · 3³",
+              "3⁵"
+            ],
+            [
+              "3⁹ : 3³",
+              "3⁶"
+            ],
+            [
+              "3 · 3³",
+              "3⁴"
+            ],
+            [
+              "3⁷ : 3⁴",
+              "3³"
+            ]
+          ],
+          "explanation": "Mnożenie – dodajemy wykładniki, dzielenie – odejmujemy: 2 + 3 = 5, 9 − 3 = 6, 1 + 3 = 4, 7 − 4 = 3."
+        },
+        {
+          "id": "mat-pow-024",
+          "type": "single_choice",
+          "topic": "powers-rules",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Ile wynosi 2¹⁰⁰ : 2⁹⁹?",
+          "options": [
+            "2",
+            "1",
+            "4",
+            "2¹⁹⁹"
+          ],
+          "answer": 0,
+          "explanation": "2¹⁰⁰ : 2⁹⁹ = 2¹⁰⁰⁻⁹⁹ = 2¹ = 2. Nie trzeba liczyć ogromnych potęg!"
+        }
+      ]
+    },
+    {
+      "id": "mat-pow-l3",
+      "type": "regular",
+      "title": "Potęga potęgi i iloczynu",
+      "intro": {
+        "title": "Kolejne wzory",
+        "text": "• Potęga potęgi – wykładniki mnożymy: (aᵐ)ⁿ = aᵐ·ⁿ, np. (2³)² = 2⁶ = 64.\n• Potęga iloczynu: (a · b)ⁿ = aⁿ · bⁿ, np. (2x)³ = 8x³.\n• Potęga ilorazu: (a : b)ⁿ = aⁿ : bⁿ.\nTe wzory działają też „od tyłu”: 5³ · 2³ = (5 · 2)³ = 10³ = 1000."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-025",
+          "type": "single_choice",
+          "topic": "powers-power",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(2³)² = ?",
+          "options": [
+            "2⁶",
+            "2⁵",
+            "2⁹",
+            "4⁶"
+          ],
+          "answer": 0,
+          "explanation": "Potęga potęgi: wykładniki mnożymy, 3 · 2 = 6. Wynik 2⁵ to błędne dodanie wykładników."
+        },
+        {
+          "id": "mat-pow-026",
+          "type": "type_answer",
+          "topic": "powers-power",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(3²)³ = 3^□. Jaki wykładnik trzeba wpisać w miejsce □?",
+          "answer": [
+            "6"
+          ],
+          "explanation": "(3²)³ = 3²·³ = 3⁶.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-027",
+          "type": "true_false",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(a⁴)³ = a⁷",
+          "answer": false,
+          "explanation": "Fałsz. W potędze potęgi wykładniki mnożymy: (a⁴)³ = a¹²."
+        },
+        {
+          "id": "mat-pow-028",
+          "type": "type_answer",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz sprytnie: 5³ · 2³",
+          "answer": [
+            "1000"
+          ],
+          "explanation": "5³ · 2³ = (5 · 2)³ = 10³ = 1000.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-029",
+          "type": "type_answer",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: 0,5⁴ · 2⁴",
+          "answer": [
+            "1"
+          ],
+          "explanation": "0,5⁴ · 2⁴ = (0,5 · 2)⁴ = 1⁴ = 1.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-030",
+          "type": "single_choice",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(2x)³ = ?",
+          "options": [
+            "8x³",
+            "2x³",
+            "6x³",
+            "8x"
+          ],
+          "answer": 0,
+          "explanation": "Potęgujemy oba czynniki: (2x)³ = 2³ · x³ = 8x³."
+        },
+        {
+          "id": "mat-pow-031",
+          "type": "true_false",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "6⁵ : 2⁵ = 3⁵",
+          "answer": true,
+          "explanation": "Prawda. Potęga ilorazu: 6⁵ : 2⁵ = (6 : 2)⁵ = 3⁵."
+        },
+        {
+          "id": "mat-pow-032",
+          "type": "single_choice",
+          "topic": "powers-power",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Liczba 8⁴ zapisana jako potęga liczby 2 to:",
+          "options": [
+            "2¹²",
+            "2⁷",
+            "2⁸",
+            "2⁶"
+          ],
+          "answer": 0,
+          "explanation": "8 = 2³, więc 8⁴ = (2³)⁴ = 2¹²."
+        },
+        {
+          "id": "mat-pow-033",
+          "type": "type_answer",
+          "topic": "powers-power",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: (2⁵)² : 2⁸",
+          "answer": [
+            "4"
+          ],
+          "explanation": "(2⁵)² = 2¹⁰, a 2¹⁰ : 2⁸ = 2² = 4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-034",
+          "type": "multiple_choice",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Które wyrażenia są równe 10⁶?",
+          "options": [
+            "(10²)³",
+            "(10³)³",
+            "2⁶ · 5⁶",
+            "10² · 10³",
+            "100³"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "(10²)³ = 10⁶, 2⁶ · 5⁶ = (2 · 5)⁶ = 10⁶, 100³ = (10²)³ = 10⁶. Natomiast (10³)³ = 10⁹, a 10² · 10³ = 10⁵."
+        },
+        {
+          "id": "mat-pow-035",
+          "type": "fill_gap",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(−2)⁴ · 5⁴ = (___)⁴",
+          "answer": [
+            [
+              "-10",
+              "10"
+            ]
+          ],
+          "explanation": "Potęga iloczynu „od tyłu”: (−2)⁴ · 5⁴ = (−2 · 5)⁴ = (−10)⁴. Uwaga: 10⁴ też daje tę samą wartość, bo potęga jest parzysta – obie odpowiedzi są poprawne.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-036",
+          "type": "type_answer",
+          "topic": "powers-power",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: 9³ : 3⁵",
+          "answer": [
+            "3"
+          ],
+          "explanation": "9 = 3², więc 9³ = (3²)³ = 3⁶. Potem 3⁶ : 3⁵ = 3.",
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "id": "mat-pow-l4",
+      "type": "regular",
+      "title": "Notacja wykładnicza",
+      "intro": {
+        "title": "Bardzo duże liczby",
+        "text": "Duże liczby zapisujemy w notacji wykładniczej: a · 10ⁿ, gdzie 1 ≤ a < 10.\nPrzykład: 3 400 000 = 3,4 · 10⁶ (przecinek przesuwamy o 6 miejsc w lewo).\nMnożenie: (3 · 10⁴) · (2 · 10⁵) = 6 · 10⁹.\nWyniki bez potęgi wpisuj jako zwykłą liczbę, np. 70000 albo 70 000."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-037",
+          "type": "single_choice",
+          "topic": "sci-notation",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Która liczba jest poprawnie zapisana w notacji wykładniczej?",
+          "options": [
+            "3,2 · 10⁵",
+            "32 · 10⁴",
+            "0,32 · 10⁶",
+            "320 · 10³"
+          ],
+          "answer": 0,
+          "explanation": "Wszystkie liczby są równe 320 000, ale tylko w 3,2 · 10⁵ pierwszy czynnik spełnia warunek 1 ≤ a < 10."
+        },
+        {
+          "id": "mat-pow-038",
+          "type": "type_answer",
+          "topic": "sci-notation",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Zapisz bez potęgi: 7 · 10⁴",
+          "answer": [
+            "70000"
+          ],
+          "explanation": "10⁴ = 10 000, więc 7 · 10⁴ = 70 000.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-039",
+          "type": "type_answer",
+          "topic": "sci-notation",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "4 500 000 = 4,5 · 10^□. Jaki wykładnik trzeba wpisać w miejsce □?",
+          "answer": [
+            "6"
+          ],
+          "explanation": "Przecinek w 4 500 000 przesuwamy o 6 miejsc w lewo, żeby otrzymać 4,5. Zatem 4,5 · 10⁶.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-040",
+          "type": "single_choice",
+          "topic": "sci-notation",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Średnia odległość Ziemi od Słońca to około 150 000 000 km. W notacji wykładniczej to:",
+          "options": [
+            "1,5 · 10⁸ km",
+            "1,5 · 10⁷ km",
+            "15 · 10⁷ km",
+            "1,5 · 10⁹ km"
+          ],
+          "answer": 0,
+          "explanation": "150 000 000 ma 9 cyfr; przecinek przesuwamy o 8 miejsc: 1,5 · 10⁸. Zapis 15 · 10⁷ ma tę samą wartość, ale 15 nie jest mniejsze od 10."
+        },
+        {
+          "id": "mat-pow-041",
+          "type": "type_answer",
+          "topic": "sci-notation",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Zapisz bez potęgi: 2,4 · 10³",
+          "answer": [
+            "2400"
+          ],
+          "explanation": "Mnożenie przez 10³ przesuwa przecinek o 3 miejsca w prawo: 2,4 → 2400.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-042",
+          "type": "true_false",
+          "topic": "sci-notation",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "6,02 · 10⁵ > 9,9 · 10⁴",
+          "answer": true,
+          "explanation": "Prawda. 6,02 · 10⁵ = 602 000, a 9,9 · 10⁴ = 99 000. Przy porównywaniu najpierw patrz na wykładnik."
+        },
+        {
+          "id": "mat-pow-043",
+          "type": "single_choice",
+          "topic": "sci-notation",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "(3 · 10⁴) · (2 · 10⁵) = ?",
+          "options": [
+            "6 · 10⁹",
+            "6 · 10²⁰",
+            "5 · 10⁹",
+            "6 · 10¹"
+          ],
+          "answer": 0,
+          "explanation": "Mnożymy osobno: 3 · 2 = 6 oraz 10⁴ · 10⁵ = 10⁹. Wykładniki dodajemy, nie mnożymy."
+        },
+        {
+          "id": "mat-pow-044",
+          "type": "single_choice",
+          "topic": "sci-notation",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Iloczyn (8 · 10⁷) · (5 · 10³) zapisany w notacji wykładniczej to:",
+          "options": [
+            "4 · 10¹¹",
+            "40 · 10¹⁰",
+            "4 · 10¹⁰",
+            "13 · 10¹⁰"
+          ],
+          "answer": 0,
+          "explanation": "8 · 5 = 40 i 10⁷ · 10³ = 10¹⁰, czyli 40 · 10¹⁰ = 4 · 10 · 10¹⁰ = 4 · 10¹¹. Zapis 40 · 10¹⁰ nie spełnia warunku a < 10."
+        },
+        {
+          "id": "mat-pow-045",
+          "type": "match_pairs",
+          "topic": "sci-notation",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz potęgę liczby 10 z jej wartością.",
+          "pairs": [
+            [
+              "10²",
+              "sto"
+            ],
+            [
+              "10³",
+              "tysiąc"
+            ],
+            [
+              "10⁶",
+              "milion"
+            ],
+            [
+              "10⁹",
+              "miliard"
+            ]
+          ],
+          "explanation": "Wykładnik mówi, ile zer stoi po jedynce: 10² = 100, 10³ = 1000, 10⁶ = 1 000 000, 10⁹ = 1 000 000 000."
+        },
+        {
+          "id": "mat-pow-046",
+          "type": "word_problem",
+          "topic": "powers-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Serce człowieka w spoczynku uderza średnio około 70 razy na minutę.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile razy uderzy w ciągu jednej doby?",
+              "answer": "100800"
+            },
+            {
+              "label": "b",
+              "prompt": "Wynik z części a) w przybliżeniu to 1 · 10ⁿ. Podaj n.",
+              "answer": "5"
+            },
+            {
+              "label": "c",
+              "prompt": "Ile razy uderzy w ciągu 10 dób?",
+              "answer": "1008000"
+            }
+          ],
+          "steps": [
+            "Doba ma 24 · 60 = 1440 minut.",
+            "70 · 1440 = 100 800 uderzeń.",
+            "100 800 ≈ 100 000 = 1 · 10⁵, więc n = 5.",
+            "10 dób: 100 800 · 10 = 1 008 000 uderzeń."
+          ],
+          "explanation": "Najpierw zamień dobę na minuty, potem pomnóż przez liczbę uderzeń na minutę."
+        },
+        {
+          "id": "mat-pow-047",
+          "type": "word_problem",
+          "topic": "powers-word",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Światło pokonuje w ciągu sekundy około 300 000 km, czyli 3 · 10⁵ km. Światło ze Słońca leci do Ziemi około 500 sekund.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile kilometrów pokonuje światło w ciągu 500 s? Podaj wynik bez potęgi.",
+              "answer": "150000000",
+              "unit": "km"
+            },
+            {
+              "label": "b",
+              "prompt": "Zapisz wynik z części a) jako 1,5 · 10ⁿ. Podaj n.",
+              "answer": "8"
+            }
+          ],
+          "steps": [
+            "500 = 5 · 10².",
+            "(3 · 10⁵) · (5 · 10²) = 15 · 10⁷ km.",
+            "15 · 10⁷ = 150 000 000 km = 1,5 · 10⁸ km, więc n = 8."
+          ],
+          "explanation": "Droga = prędkość · czas. Wynik zgadza się z odległością Ziemi od Słońca – około 150 mln km."
+        }
+      ]
+    },
+    {
+      "id": "mat-pow-l5",
+      "type": "regular",
+      "title": "Pierwiastki",
+      "intro": {
+        "title": "Pierwiastek kwadratowy i sześcienny",
+        "text": "√a = b, gdy b² = a i b ≥ 0, np. √49 = 7.\n∛a = b, gdy b³ = a, np. ∛27 = 3, ∛(−8) = −2.\n• √(a · b) = √a · √b, ale √(a + b) to NIE to samo co √a + √b!\n• Szacowanie: 49 < 50 < 64, więc 7 < √50 < 8."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-048",
+          "type": "type_answer",
+          "topic": "roots",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "√49 = ?",
+          "answer": [
+            "7"
+          ],
+          "explanation": "7² = 49, więc √49 = 7.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-049",
+          "type": "type_answer",
+          "topic": "roots",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "∛27 = ?",
+          "answer": [
+            "3"
+          ],
+          "explanation": "3³ = 27, więc ∛27 = 3.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-050",
+          "type": "single_choice",
+          "topic": "roots",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "√0,25 = ?",
+          "options": [
+            "0,5",
+            "0,05",
+            "0,125",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "0,5 · 0,5 = 0,25. Wynik 0,05 to częsty błąd: 0,05² = 0,0025."
+        },
+        {
+          "id": "mat-pow-051",
+          "type": "true_false",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "√(9 + 16) = √9 + √16",
+          "answer": false,
+          "explanation": "Fałsz. √(9 + 16) = √25 = 5, a √9 + √16 = 3 + 4 = 7. Pierwiastek z sumy to nie suma pierwiastków."
+        },
+        {
+          "id": "mat-pow-052",
+          "type": "type_answer",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "∛(−8) = ?",
+          "answer": [
+            "-2"
+          ],
+          "explanation": "(−2)³ = −8, więc ∛(−8) = −2. Pierwiastek sześcienny z liczby ujemnej istnieje.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-053",
+          "type": "single_choice",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Między którymi kolejnymi liczbami całkowitymi leży √50?",
+          "options": [
+            "7 i 8",
+            "6 i 7",
+            "8 i 9",
+            "24 i 26"
+          ],
+          "answer": 0,
+          "explanation": "7² = 49 < 50 < 64 = 8², więc 7 < √50 < 8."
+        },
+        {
+          "id": "mat-pow-054",
+          "type": "multiple_choice",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Które liczby są większe od 5?",
+          "options": [
+            "√26",
+            "√24",
+            "∛125",
+            "∛130",
+            "√36"
+          ],
+          "answer": [
+            0,
+            3,
+            4
+          ],
+          "explanation": "5 = √25 = ∛125. √26 > √25, ∛130 > ∛125, √36 = 6. Natomiast √24 < 5, a ∛125 jest równy 5, a nie większy."
+        },
+        {
+          "id": "mat-pow-055",
+          "type": "type_answer",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: √2 · √8",
+          "answer": [
+            "4"
+          ],
+          "explanation": "√2 · √8 = √(2 · 8) = √16 = 4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-056",
+          "type": "type_answer",
+          "topic": "roots",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oblicz: 2 · √81 − ∛64 + (√5)²",
+          "answer": [
+            "19"
+          ],
+          "explanation": "2 · 9 = 18, ∛64 = 4, (√5)² = 5. Zatem 18 − 4 + 5 = 19.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-057",
+          "type": "fill_gap",
+          "topic": "roots",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "√___ = 12",
+          "answer": [
+            "144"
+          ],
+          "explanation": "12² = 144, więc √144 = 12.",
+          "numeric": true
+        },
+        {
+          "id": "mat-pow-058",
+          "type": "single_choice",
+          "topic": "roots",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Wartość wyrażenia √(3² + 4²) to:",
+          "options": [
+            "5",
+            "7",
+            "25",
+            "√7"
+          ],
+          "answer": 0,
+          "explanation": "Najpierw działanie pod pierwiastkiem: 9 + 16 = 25, potem √25 = 5. Wynik 7 to błąd „pierwiastkowania po kawałku”."
+        },
+        {
+          "id": "mat-pow-059",
+          "type": "word_problem",
+          "topic": "powers-word",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Ogródek ma kształt kwadratu o polu 64 m². Obok stoi akwarium w kształcie sześcianu o objętości 125 dm³.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaką długość ma bok ogródka?",
+              "answer": "8",
+              "unit": "m"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile metrów siatki potrzeba na ogrodzenie całego ogródka?",
+              "answer": "32",
+              "unit": "m"
+            },
+            {
+              "label": "c",
+              "prompt": "Jaką długość ma krawędź akwarium?",
+              "answer": "5",
+              "unit": "dm"
+            }
+          ],
+          "steps": [
+            "Bok kwadratu: √64 = 8 m.",
+            "Obwód: 4 · 8 = 32 m.",
+            "Krawędź sześcianu: ∛125 = 5 dm, bo 5³ = 125."
+          ],
+          "explanation": "Pole kwadratu to a², więc bok = √pola. Objętość sześcianu to a³, więc krawędź = ∛objętości."
+        }
+      ]
+    },
+    {
+      "id": "mat-pow-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Zadania w stylu egzaminu ósmoklasisty: zadanie „prawda/fałsz”, zadania zamknięte i zadanie otwarte z kilkoma częściami. Po odpowiedzi zobaczysz rozwiązanie krok po kroku."
+      },
+      "questions": [
+        {
+          "id": "mat-pow-060",
+          "type": "true_false",
+          "topic": "powers-rules",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oceń prawdziwość podanych zdań.",
+          "statements": [
+            {
+              "text": "Liczba 2⁵ · 2³ jest równa 2⁸.",
+              "answer": true
+            },
+            {
+              "text": "Wartość wyrażenia √16 + √9 jest równa √25.",
+              "answer": false
+            }
+          ],
+          "explanation": "2⁵ · 2³ = 2⁵⁺³ = 2⁸ – prawda. √16 + √9 = 4 + 3 = 7, a √25 = 5 – fałsz.",
+          "points": 1
+        },
+        {
+          "id": "mat-pow-061",
+          "type": "single_choice",
+          "topic": "powers-power",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Dokończ zdanie. Wartość wyrażenia (3⁴)² : 3⁵ jest równa",
+          "options": [
+            "27",
+            "3",
+            "9",
+            "81"
+          ],
+          "answer": 0,
+          "explanation": "(3⁴)² = 3⁸, a 3⁸ : 3⁵ = 3³ = 27.",
+          "points": 1
+        },
+        {
+          "id": "mat-pow-062",
+          "type": "single_choice",
+          "topic": "powers-basics",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Która z liczb jest największa?",
+          "options": [
+            "3⁴",
+            "2⁶",
+            "4³",
+            "8²"
+          ],
+          "answer": 0,
+          "explanation": "3⁴ = 81, a 2⁶ = 4³ = 8² = 64. Te trzy są równe, bo każda to 2⁶.",
+          "points": 1
+        },
+        {
+          "id": "mat-pow-063",
+          "type": "word_problem",
+          "topic": "powers-word",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "W pewnym doświadczeniu liczba bakterii w próbce podwaja się co 20 minut. O godzinie 8:00 w próbce była 1 bakteria.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile bakterii będzie w próbce o 9:00?",
+              "answer": "8"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile bakterii będzie w próbce o 12:00?",
+              "answer": "4096"
+            },
+            {
+              "label": "c",
+              "prompt": "Po ilu podwojeniach liczba bakterii po raz pierwszy przekroczy 1000?",
+              "answer": "10"
+            }
+          ],
+          "steps": [
+            "W ciągu godziny są 3 podwojenia (60 : 20 = 3), więc o 9:00 jest 2³ = 8 bakterii.",
+            "Od 8:00 do 12:00 mijają 4 godziny, czyli 4 · 3 = 12 podwojeń: 2¹² = 4096.",
+            "2⁹ = 512 < 1000, a 2¹⁰ = 1024 > 1000, więc potrzeba 10 podwojeń."
+          ],
+          "explanation": "Po n podwojeniach z 1 bakterii powstaje 2ⁿ bakterii.",
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

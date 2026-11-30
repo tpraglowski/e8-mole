@@ -1,0 +1,1325 @@
+{
+  "id": "g7s1-ang-travel",
+  "grade": 7,
+  "semester": 1,
+  "subject": "english",
+  "order": 3,
+  "title": "Travel & Past Simple",
+  "theme": "Przystań Wędrowców",
+  "minigame": "catch",
+  "topics": {
+    "travel-vocab": "Słownictwo: podróże",
+    "past-simple-regular": "Past Simple – czasowniki regularne",
+    "past-simple-irregular": "Past Simple – czasowniki nieregularne",
+    "past-simple-questions": "Past Simple – pytania i przeczenia",
+    "listening": "Rozumienie ze słuchu",
+    "functions": "Znajomość funkcji językowych",
+    "reading-en": "Rozumienie tekstów pisanych",
+    "grammar-en": "Środki językowe"
+  },
+  "story": "Przystań Wędrowców tętniła życiem: statki cumowały przy nabrzeżu, pociągi gwizdały na peronie, a podróżni z walizkami pełnymi naklejek opowiadali sobie nawzajem, gdzie byli i co widzieli. Problem w tym, że wszyscy mówili tylko w czasie teraźniejszym i nikt nie potrafił opowiedzieć o wczorajszej podróży. Gdy znów usłyszeli „we went”, „we saw” i „we travelled”, na przystani wybuchła radosna wrzawa.\n\nKapitan najstarszego promu podarował Ci w podziękowaniu zniszczoną kopertę. W środku była kolejna strona Wielkiego Atlasu – mapa krainy, gdzie rzeki płyną pod górę, a drogowskazy wskazują cztery strony naraz. Kurs na nową przygodę!",
+  "card": {
+    "name": "Zagubiona Walizka",
+    "fact": "Tunel pod kanałem La Manche, którym jeżdżą pociągi z Wielkiej Brytanii do Francji, ma około 50 km długości, z czego większa część biegnie pod dnem morza.",
+    "art": "suitcase"
+  },
+  "lessons": [
+    {
+      "id": "eng-trv-l1",
+      "type": "regular",
+      "title": "Holiday words",
+      "intro": {
+        "title": "Słownictwo: podróże",
+        "text": "W tej lekcji poznasz słowa związane z podróżowaniem: suitcase, passport, flight, luggage, ferry, coach…\nZapamiętaj: travel BY plane / BY train / BY car, ale ON foot.\nFiszki: najpierw pomyśl, co znaczy słowo, potem odwróć kartę i uczciwie oceń, czy znasz."
+      },
+      "questions": [
+        {
+          "id": "eng-trv-001",
+          "type": "flashcard",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "suitcase",
+          "back": "walizka",
+          "explanation": "„Suitcase” to walizka. Mała torba na ramię to „bag”, a plecak to „backpack”.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-002",
+          "type": "flashcard",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "luggage",
+          "back": "bagaż",
+          "explanation": "„Luggage” jest niepoliczalne: some luggage, nie „a luggage”. W amerykańskim angielskim częściej: baggage.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-003",
+          "type": "flashcard",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "boarding pass",
+          "back": "karta pokładowa",
+          "explanation": "Kartę pokładową dostajesz przy odprawie (check-in). Pokazujesz ją przy wejściu do samolotu.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-004",
+          "type": "flashcard",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "sightseeing",
+          "back": "zwiedzanie",
+          "explanation": "Mówimy „go sightseeing” – iść zwiedzać.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-005",
+          "type": "match_pairs",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz środki transportu z tłumaczeniem.",
+          "pairs": [
+            [
+              "plane",
+              "samolot"
+            ],
+            [
+              "ferry",
+              "prom"
+            ],
+            [
+              "coach",
+              "autokar"
+            ],
+            [
+              "underground",
+              "metro"
+            ]
+          ],
+          "explanation": "Uwaga: „coach” to autokar dalekobieżny, a „bus” – autobus miejski. „Underground” to metro w Londynie (w USA: subway).",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-006",
+          "type": "single_choice",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "You need a ___ to travel to many countries. It has your photo and your name in it.",
+          "options": [
+            "passport",
+            "ticket",
+            "map",
+            "suitcase"
+          ],
+          "answer": 0,
+          "explanation": "Paszport (passport) to dokument ze zdjęciem i danymi osobowymi.",
+          "lang": "en",
+          "instruction": "Wybierz słowo, które pasuje do zdania."
+        },
+        {
+          "id": "eng-trv-007",
+          "type": "single_choice",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We stayed in a ___ by the sea. Our room had a balcony.",
+          "options": [
+            "hotel",
+            "station",
+            "ticket",
+            "platform"
+          ],
+          "answer": 0,
+          "explanation": "W hotelu (hotel) wynajmujemy pokój. Station i platform to dworzec i peron.",
+          "lang": "en",
+          "instruction": "Wybierz słowo, które pasuje do zdania."
+        },
+        {
+          "id": "eng-trv-008",
+          "type": "type_answer",
+          "topic": "travel-vocab",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "dworzec kolejowy",
+          "answer": [
+            "railway station",
+            "train station"
+          ],
+          "explanation": "Dworzec kolejowy to „railway station” lub „train station”.",
+          "lang": "pl",
+          "instruction": "Przetłumacz na angielski."
+        },
+        {
+          "id": "eng-trv-009",
+          "type": "single_choice",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Every summer my family goes ___ holiday to the mountains.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "for"
+          ],
+          "answer": 0,
+          "explanation": "Stałe wyrażenie: go on holiday – jechać na wakacje.",
+          "lang": "en",
+          "instruction": "Wybierz poprawny przyimek."
+        },
+        {
+          "id": "eng-trv-010",
+          "type": "single_choice",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "My dad doesn't like flying, so we usually travel ___ car.",
+          "options": [
+            "by",
+            "with",
+            "on",
+            "in"
+          ],
+          "answer": 0,
+          "explanation": "Środek transportu: by car, by train, by plane (bez „the”). Wyjątek: on foot – pieszo.",
+          "lang": "en",
+          "instruction": "Wybierz poprawny przyimek."
+        },
+        {
+          "id": "eng-trv-011",
+          "type": "order_words",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Lubię podróżować pociągiem.",
+          "answer": [
+            "I",
+            "like",
+            "travelling",
+            "by",
+            "train"
+          ],
+          "explanation": "Po „like” używamy formy z -ing. W brytyjskiej pisowni: travelling (podwójne l).",
+          "lang": "pl",
+          "instruction": "Ułóż zdanie po angielsku."
+        }
+      ]
+    },
+    {
+      "id": "eng-trv-l2",
+      "type": "regular",
+      "title": "We travelled",
+      "intro": {
+        "title": "Past Simple – czasowniki regularne",
+        "text": "Past Simple opisuje zakończone wydarzenia z przeszłości: yesterday, last week, two days ago.\nCzasowniki regularne dostają końcówkę -ed – taką samą dla wszystkich osób:\n• visit → visited, play → played\n• -e → + d: arrive → arrived\n• spółgłoska + y → -ied: study → studied\n• krótka sylaba spółgłoska–samogłoska–spółgłoska → podwajamy: stop → stopped, plan → planned\n• w brytyjskiej pisowni: travel → travelled"
+      },
+      "questions": [
+        {
+          "id": "eng-trv-012",
+          "type": "single_choice",
+          "topic": "past-simple-regular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Last summer we ___ our cousins in Scotland.",
+          "options": [
+            "visited",
+            "visit",
+            "visits",
+            "visiting"
+          ],
+          "answer": 0,
+          "explanation": "„Last summer” to przeszłość, więc Past Simple: visited.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        },
+        {
+          "id": "eng-trv-013",
+          "type": "type_answer",
+          "topic": "past-simple-regular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "I (watch) ___ a film about Iceland yesterday.",
+          "answer": [
+            "watched"
+          ],
+          "explanation": "Watch + -ed = watched. „Yesterday” wskazuje na Past Simple.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-014",
+          "type": "type_answer",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "The bus (stop) ___ in front of our hotel.",
+          "answer": [
+            "stopped"
+          ],
+          "explanation": "Stop kończy się układem spółgłoska–samogłoska–spółgłoska, więc podwajamy „p”: stopped.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-015",
+          "type": "type_answer",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "They (study) ___ the map before the trip.",
+          "answer": [
+            "studied"
+          ],
+          "explanation": "Spółgłoska + y → -ied: study → studied.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-016",
+          "type": "type_answer",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "He (enjoy) ___ the boat trip very much.",
+          "answer": [
+            "enjoyed"
+          ],
+          "explanation": "Samogłoska + y → dodajemy tylko -ed: enjoy → enjoyed (nie „enjoied”).",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-017",
+          "type": "match_pairs",
+          "topic": "past-simple-regular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz czasownik z jego formą w Past Simple.",
+          "pairs": [
+            [
+              "arrive",
+              "arrived"
+            ],
+            [
+              "travel",
+              "travelled"
+            ],
+            [
+              "carry",
+              "carried"
+            ],
+            [
+              "plan",
+              "planned"
+            ]
+          ],
+          "explanation": "arrive + d, travel – podwójne l (pisownia brytyjska), carry – y → ied, plan – podwójne n.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-018",
+          "type": "true_false",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "My parents booked the tickets online two days ago.",
+          "answer": true,
+          "explanation": "Poprawne. „Two days ago” – Past Simple, book → booked.",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-trv-019",
+          "type": "true_false",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "She danceed at the beach party.",
+          "answer": false,
+          "explanation": "Niepoprawne. Czasownik kończy się na -e, więc dodajemy tylko -d: danced.",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-trv-020",
+          "type": "multiple_choice",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Which past forms are spelled correctly?",
+          "options": [
+            "tried",
+            "stoped",
+            "enjoyed",
+            "carryed",
+            "hoped"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Poprawne: tried, enjoyed, hoped. Błędy: stoped → stopped, carryed → carried.",
+          "lang": "en",
+          "instruction": "Zaznacz wszystkie poprawnie zapisane formy."
+        },
+        {
+          "id": "eng-trv-021",
+          "type": "fill_gap",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Yesterday we ___ (arrive) at the airport at six and ___ (wait) for our flight for two hours.",
+          "answer": [
+            "arrived",
+            "waited"
+          ],
+          "explanation": "arrive + d = arrived, wait + ed = waited.",
+          "lang": "en",
+          "instruction": "Uzupełnij luki czasownikami z nawiasów w Past Simple."
+        },
+        {
+          "id": "eng-trv-022",
+          "type": "order_words",
+          "topic": "past-simple-regular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Moja siostra zadzwoniła do naszej babci.",
+          "answer": [
+            "My",
+            "sister",
+            "called",
+            "our",
+            "grandma"
+          ],
+          "explanation": "Past Simple: call → called. Forma „calls” to czas teraźniejszy – pułapka.",
+          "lang": "pl",
+          "instruction": "Ułóż zdanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+          "words": [
+            "calls"
+          ]
+        },
+        {
+          "id": "eng-trv-023",
+          "type": "single_choice",
+          "topic": "past-simple-regular",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Which verb forms its past tense like stop → stopped?",
+          "options": [
+            "plan",
+            "rain",
+            "cook",
+            "open"
+          ],
+          "answer": 0,
+          "explanation": "Plan → planned (podwojenie). Rain, cook i open dostają zwykłe -ed: rained, cooked, opened.",
+          "lang": "en",
+          "instruction": "Wybierz właściwy czasownik."
+        }
+      ]
+    },
+    {
+      "id": "eng-trv-l3",
+      "type": "regular",
+      "title": "We went, we saw",
+      "intro": {
+        "title": "Czasowniki nieregularne",
+        "text": "Czasowniki nieregularne mają własną formę przeszłą – trzeba ją zapamiętać:\ngo → went, have → had, see → saw, take → took, buy → bought, fly → flew, eat → ate, leave → left, swim → swam, send → sent, come → came, make → made.\nTa forma też jest taka sama dla wszystkich osób: I went, she went, they went."
+      },
+      "questions": [
+        {
+          "id": "eng-trv-024",
+          "type": "flashcard",
+          "topic": "past-simple-irregular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "flew",
+          "back": "forma przeszła od „fly” – latać, lecieć",
+          "explanation": "Fly – flew – flown. We flew to Rome = Polecieliśmy do Rzymu.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-025",
+          "type": "flashcard",
+          "topic": "past-simple-irregular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "bought",
+          "back": "forma przeszła od „buy” – kupować",
+          "explanation": "Buy – bought – bought. We bought a map = Kupiliśmy mapę.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-026",
+          "type": "match_pairs",
+          "topic": "past-simple-irregular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz czasownik z jego formą w Past Simple.",
+          "pairs": [
+            [
+              "see",
+              "saw"
+            ],
+            [
+              "eat",
+              "ate"
+            ],
+            [
+              "take",
+              "took"
+            ],
+            [
+              "leave",
+              "left"
+            ]
+          ],
+          "explanation": "To czasowniki nieregularne – ich form nie tworzymy przez -ed.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-027",
+          "type": "type_answer",
+          "topic": "past-simple-irregular",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We (go) ___ to Spain last year.",
+          "answer": [
+            "went"
+          ],
+          "explanation": "Go → went (czasownik nieregularny).",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-028",
+          "type": "type_answer",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "I (buy) ___ a new swimsuit before the trip.",
+          "answer": [
+            "bought"
+          ],
+          "explanation": "Buy → bought.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-029",
+          "type": "type_answer",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Our train (leave) ___ at 9:15.",
+          "answer": [
+            "left"
+          ],
+          "explanation": "Leave → left.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w czasie Past Simple."
+        },
+        {
+          "id": "eng-trv-030",
+          "type": "single_choice",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We ___ a lot of photos in Rome.",
+          "options": [
+            "took",
+            "taked",
+            "take",
+            "tooked"
+          ],
+          "answer": 0,
+          "explanation": "Take → took. Formy „taked” i „tooked” nie istnieją.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        },
+        {
+          "id": "eng-trv-031",
+          "type": "single_choice",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "I ___ my passport at home and had to go back for it!",
+          "options": [
+            "left",
+            "leaved",
+            "leaves",
+            "leaving"
+          ],
+          "answer": 0,
+          "explanation": "Leave → left. „Leave something at home” – zostawić coś w domu.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        },
+        {
+          "id": "eng-trv-032",
+          "type": "true_false",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We swimmed in the sea every day.",
+          "answer": false,
+          "explanation": "Niepoprawne. Swim to czasownik nieregularny: swim → swam. Poprawnie: We swam in the sea every day.",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-trv-033",
+          "type": "fill_gap",
+          "topic": "past-simple-irregular",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "On holiday we ___ (eat) pizza every day and ___ (see) the Colosseum.",
+          "answer": [
+            "ate",
+            "saw"
+          ],
+          "explanation": "Eat → ate, see → saw.",
+          "lang": "en",
+          "instruction": "Uzupełnij luki czasownikami z nawiasów w Past Simple."
+        },
+        {
+          "id": "eng-trv-034",
+          "type": "multiple_choice",
+          "topic": "past-simple-irregular",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Which verbs are irregular?",
+          "options": [
+            "fly",
+            "travel",
+            "come",
+            "book",
+            "make",
+            "visit"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Nieregularne: fly → flew, come → came, make → made. Regularne: travelled, booked, visited.",
+          "lang": "en",
+          "instruction": "Zaznacz wszystkie czasowniki nieregularne."
+        },
+        {
+          "id": "eng-trv-035",
+          "type": "type_answer",
+          "topic": "past-simple-irregular",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Polecieliśmy do Londynu.",
+          "answer": [
+            "We flew to London"
+          ],
+          "explanation": "Lecieć samolotem – fly, forma przeszła: flew. We flew to London.",
+          "lang": "pl",
+          "instruction": "Przetłumacz zdanie na angielski."
+        }
+      ]
+    },
+    {
+      "id": "eng-trv-l4",
+      "type": "regular",
+      "title": "Did you have a good trip?",
+      "intro": {
+        "title": "Pytania i przeczenia",
+        "text": "Pytania: Did + osoba + forma podstawowa: Did you enjoy the trip?\nPrzeczenia: didn't + forma podstawowa: We didn't fly. (nie: didn't flew)\nKrótkie odpowiedzi: Yes, I did. / No, we didn't.\nOkreślenia czasu: yesterday, last week / month / summer, two days ago, in 2020.\nW zadaniu ze słuchania nagranie odtworzysz najwyżej dwa razy – jak na egzaminie."
+      },
+      "questions": [
+        {
+          "id": "eng-trv-036",
+          "type": "single_choice",
+          "topic": "past-simple-questions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "___ you enjoy your holiday?",
+          "options": [
+            "Did",
+            "Do",
+            "Were",
+            "Was"
+          ],
+          "answer": 0,
+          "explanation": "Pytanie o zakończone wakacje w Past Simple: Did you enjoy…?",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-trv-037",
+          "type": "single_choice",
+          "topic": "past-simple-questions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We ___ go abroad last summer.",
+          "options": [
+            "didn't",
+            "don't",
+            "wasn't",
+            "not"
+          ],
+          "answer": 0,
+          "explanation": "„Last summer” – przeszłość. Przeczenie: didn't + forma podstawowa.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-trv-038",
+          "type": "type_answer",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "She didn't (buy) ___ any souvenirs.",
+          "answer": [
+            "buy"
+          ],
+          "explanation": "Po „didn't” czasownik ma formę podstawową: buy, nie „bought”.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie."
+        },
+        {
+          "id": "eng-trv-039",
+          "type": "true_false",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Did they went to the beach?",
+          "answer": false,
+          "explanation": "Niepoprawne. Po „did” używamy formy podstawowej: Did they go to the beach?",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-trv-040",
+          "type": "order_words",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Gdzie spędziliście wakacje?",
+          "answer": [
+            "Where",
+            "did",
+            "you",
+            "spend",
+            "your",
+            "holidays?"
+          ],
+          "explanation": "Szyk pytania: Where + did + you + forma podstawowa (spend). „Spent” to pułapka.",
+          "lang": "pl",
+          "instruction": "Ułóż pytanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+          "words": [
+            "spent"
+          ]
+        },
+        {
+          "id": "eng-trv-041",
+          "type": "single_choice",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Did you travel by train? – No, we ___.",
+          "options": [
+            "didn't",
+            "don't",
+            "weren't",
+            "haven't"
+          ],
+          "answer": 0,
+          "explanation": "Krótka odpowiedź powtarza operator: Did…? – No, we didn't.",
+          "lang": "en",
+          "instruction": "Wybierz krótką odpowiedź."
+        },
+        {
+          "id": "eng-trv-042",
+          "type": "single_choice",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We came back from Greece three days ___.",
+          "options": [
+            "ago",
+            "last",
+            "yesterday",
+            "next"
+          ],
+          "answer": 0,
+          "explanation": "„Ago” stawiamy PO określeniu czasu: three days ago – trzy dni temu.",
+          "lang": "en",
+          "instruction": "Wybierz właściwe słowo."
+        },
+        {
+          "id": "eng-trv-043",
+          "type": "fill_gap",
+          "topic": "past-simple-questions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "I visited Paris ___ year, and my brother went there ___ 2019.",
+          "answer": [
+            "last",
+            "in"
+          ],
+          "explanation": "„Last year” – w zeszłym roku (bez przyimka). Przed rokiem używamy „in”: in 2019.",
+          "lang": "en",
+          "instruction": "Wybierz właściwe słowa.",
+          "gaps": [
+            [
+              "last",
+              "ago",
+              "in"
+            ],
+            [
+              "in",
+              "on",
+              "ago"
+            ]
+          ]
+        },
+        {
+          "id": "eng-trv-044",
+          "type": "type_answer",
+          "topic": "past-simple-questions",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "We booked a hotel.",
+          "answer": [
+            "We didn't book a hotel",
+            "We did not book a hotel"
+          ],
+          "explanation": "Przeczenie: didn't + forma podstawowa. „Booked” traci -ed, bo przeszłość pokazuje już „didn't”.",
+          "lang": "en",
+          "instruction": "Zamień zdanie na przeczenie. Wpisz całe zdanie."
+        },
+        {
+          "id": "eng-trv-045",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Posłuchaj, jak Ola opowiada o swojej podróży, i odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi, I'm Ola. Last August I went to London with my parents. We didn't fly – we took a coach, because the tickets were cheaper. The journey was very long! We stayed in a small hotel near the river. On the first day we visited a big museum, and on the second day we went on the London Eye. I bought a toy red bus for my little brother. The only problem was the weather – it rained almost every day.",
+            "lang": "en"
+          },
+          "questions": [
+            {
+              "id": "eng-trv-045a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "How did Ola travel to London?",
+              "options": [
+                "by coach",
+                "by plane",
+                "by train",
+                "by car"
+              ],
+              "answer": 0,
+              "explanation": "„We didn't fly – we took a coach.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-045b",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Ola's family stayed in a hotel near the river.",
+              "answer": true,
+              "explanation": "„We stayed in a small hotel near the river.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-045c",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "What was the problem during the trip?",
+              "options": [
+                "the weather",
+                "the hotel",
+                "the food",
+                "the coach"
+              ],
+              "answer": 0,
+              "explanation": "„The only problem was the weather – it rained almost every day.”",
+              "lang": "en"
+            }
+          ],
+          "explanation": "Słuchaj uważnie przeczeń: „We didn't fly” wyklucza samolot.",
+          "points": 3
+        },
+        {
+          "id": "eng-trv-046",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "A: How was your flight?\nB: ___",
+          "options": [
+            "It was fine, thanks.",
+            "By plane.",
+            "Last Monday.",
+            "Yes, I did."
+          ],
+          "answer": 0,
+          "explanation": "Pytanie „How was…?” dotyczy wrażeń: It was fine / great / terrible.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        }
+      ]
+    },
+    {
+      "id": "eng-trv-l5",
+      "type": "regular",
+      "title": "At the airport",
+      "length": 5,
+      "intro": {
+        "title": "Lotnisko, hotel i czytanie",
+        "text": "Przydatne słowa: check-in desk (stanowisko odprawy), security (kontrola bezpieczeństwa), gate (wyjście do samolotu), departures (odloty), arrivals (przyloty), reception (recepcja).\nCzytaj uważnie – tekst cały czas jest widoczny obok pytań."
+      },
+      "questions": [
+        {
+          "id": "eng-trv-047",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Przeczytaj wpis z bloga i odpowiedz na pytania.",
+          "textTitle": "Tom's travel blog: A long day",
+          "text": "Last Saturday my family and I flew to Lisbon. Our flight was at 7 a.m., so we got up at four! At the airport we checked in our suitcases and went through security. Then we waited at the gate for almost an hour, because the plane was late.\n\nThe flight was short and I had a window seat, so I watched the clouds and the sea. When we landed, it was sunny and warm. We took a taxi to our hotel. Unfortunately, our room wasn't ready, so we left our bags at reception and walked to the old town. We ate delicious cakes and listened to street musicians. In the evening I was so tired that I fell asleep at eight o'clock!",
+          "questions": [
+            {
+              "id": "eng-trv-047a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Why did the family get up at four?",
+              "options": [
+                "Their flight was very early.",
+                "They wanted to see the sunrise.",
+                "Their taxi was late.",
+                "They had to pack their suitcases."
+              ],
+              "answer": 0,
+              "explanation": "„Our flight was at 7 a.m., so we got up at four!”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-047b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "The plane left on time.",
+                  "answer": false
+                },
+                {
+                  "text": "Tom sat next to the window.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Samolot był opóźniony („the plane was late”). Tom miał miejsce przy oknie („a window seat”).",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-047c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "What did the family do when their room wasn't ready?",
+              "options": [
+                "They left their bags and went to the old town.",
+                "They waited in the hotel.",
+                "They took a taxi to the beach.",
+                "They looked for another hotel."
+              ],
+              "answer": 0,
+              "explanation": "„We left our bags at reception and walked to the old town.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-047d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "The text is mainly about…",
+              "options": [
+                "the first day of Tom's trip",
+                "how to pack a suitcase",
+                "Tom's favourite cakes",
+                "a problem with a taxi"
+              ],
+              "answer": 0,
+              "explanation": "Tom opisuje cały pierwszy dzień wyjazdu – od pobudki do zaśnięcia.",
+              "lang": "en"
+            }
+          ],
+          "explanation": "Szukaj w tekście dowodów – nie zgaduj.",
+          "lang": "en",
+          "points": 5
+        },
+        {
+          "id": "eng-trv-048",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "A: Good evening. I have a reservation for two nights. My name is Nowak.\nB: ___",
+          "options": [
+            "Welcome! Here is your key.",
+            "You're welcome.",
+            "Have a good flight!",
+            "Nice to meet you too."
+          ],
+          "answer": 0,
+          "explanation": "Recepcjonista wita gościa i podaje klucz. „You're welcome” to odpowiedź na „Thank you”.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        },
+        {
+          "id": "eng-trv-049",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak zapytasz po angielsku, o której odlatuje samolot?",
+          "options": [
+            "What time does the plane leave?",
+            "What time the plane leaves?",
+            "When leave the plane?",
+            "What hour is leaving the plane?"
+          ],
+          "answer": 0,
+          "explanation": "Rozkłady jazdy i lotów opisujemy w Present Simple. Szyk pytania: What time + does + the plane + leave?",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-trv-050",
+          "type": "match_pairs",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz słowa związane z lotniskiem z tłumaczeniem.",
+          "pairs": [
+            [
+              "check-in desk",
+              "stanowisko odprawy"
+            ],
+            [
+              "gate",
+              "wyjście do samolotu"
+            ],
+            [
+              "departures",
+              "odloty"
+            ],
+            [
+              "arrivals",
+              "przyloty"
+            ]
+          ],
+          "explanation": "Na tablicach na lotnisku zobaczysz napisy DEPARTURES i ARRIVALS.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-trv-051",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "A: Excuse me, how can I get to the city centre?\nB: ___",
+          "options": [
+            "Take the number 5 bus.",
+            "It's very nice.",
+            "I'm from Poland.",
+            "At six o'clock."
+          ],
+          "answer": 0,
+          "explanation": "Pytanie o drogę – odpowiadamy, czym lub jak dojechać.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        },
+        {
+          "id": "eng-trv-052",
+          "type": "type_answer",
+          "topic": "travel-vocab",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "bilet powrotny",
+          "answer": [
+            "return ticket",
+            "round-trip ticket",
+            "a return ticket"
+          ],
+          "explanation": "Bilet powrotny to „return ticket” (w USA: round-trip ticket). Bilet w jedną stronę to „single ticket”.",
+          "lang": "pl",
+          "instruction": "Przetłumacz na angielski (dwa słowa)."
+        }
+      ]
+    },
+    {
+      "id": "eng-trv-l6",
+      "type": "exam",
+      "title": "Exam tasks",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w formacie egzaminu ósmoklasisty z angielskiego: rozumienie ze słuchu (nagranie najwyżej 2 razy), rozumienie tekstu pisanego i środki językowe."
+      },
+      "questions": [
+        {
+          "id": "eng-trv-053",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Usłyszysz rozmowę dwojga przyjaciół. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi Sam! How was your weekend? ... Great, thanks! We went to the mountains. ... Did you go by car? ... No, we took the train. It left at seven in the morning! ... Did you climb to the top? ... We wanted to, but it was too foggy, so we visited an old castle instead. ... And where did you sleep? ... In a hostel. It was cheaper than a hotel, and the breakfast was really good.",
+            "lang": "en"
+          },
+          "questions": [
+            {
+              "id": "eng-trv-053a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "How did Sam travel to the mountains?",
+              "options": [
+                "by train",
+                "by car",
+                "by coach",
+                "by plane"
+              ],
+              "answer": 0,
+              "explanation": "„No, we took the train.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-053b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Why didn't Sam's family climb to the top?",
+              "options": [
+                "It was too foggy.",
+                "It was too cold.",
+                "They were too tired.",
+                "The train was late."
+              ],
+              "answer": 0,
+              "explanation": "„It was too foggy, so we visited an old castle instead.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-053c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Sam's family stayed in a hotel.",
+              "answer": false,
+              "explanation": "Spali w hostelu („In a hostel. It was cheaper than a hotel”). Słowo „hotel” pada tylko w porównaniu – to pułapka.",
+              "lang": "en"
+            }
+          ],
+          "explanation": "W nagraniu często padają słowa-pułapki. Sprawdzaj, czego dokładnie dotyczą.",
+          "points": 3
+        },
+        {
+          "id": "eng-trv-054",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Przeczytaj ogłoszenie i wykonaj zadania.",
+          "textTitle": "INFORMATION FOR GUESTS",
+          "text": "Welcome to the Sea View Hotel!\n\n• Breakfast is served from 7 to 10 a.m. in the garden restaurant.\n• Please leave your room by 11 a.m. on the day you go home.\n• You can borrow bikes for free at reception.\n• The swimming pool is closed on Mondays for cleaning.\n• Ask at reception for the Wi-Fi password.\n\nHave a lovely stay!",
+          "questions": [
+            {
+              "id": "eng-trv-054a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Where can you find this text?",
+              "options": [
+                "in a hotel",
+                "at a train station",
+                "in a school",
+                "in a museum"
+              ],
+              "answer": 0,
+              "explanation": "Tekst jest skierowany do gości hotelu (Sea View Hotel, rooms, reception).",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-054b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Guests must pay to use the bikes.",
+                  "answer": false
+                },
+                {
+                  "text": "Guests can have breakfast at 9:30.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Rowery są za darmo („for free”). Śniadanie jest od 7 do 10, więc o 9:30 można je zjeść.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-trv-054c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "When can't guests use the swimming pool?",
+              "options": [
+                "on Mondays",
+                "in the morning",
+                "after 11 a.m.",
+                "at the weekend"
+              ],
+              "answer": 0,
+              "explanation": "„The swimming pool is closed on Mondays for cleaning.”",
+              "lang": "en"
+            }
+          ],
+          "explanation": "W ogłoszeniach liczą się szczegóły: godziny, dni, ceny, zasady.",
+          "lang": "en",
+          "points": 4
+        },
+        {
+          "id": "eng-trv-055",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Last summer my family ___ to Italy. We ___ by car, but we ___ take the motorway because it was too expensive.",
+          "answer": [
+            "went",
+            "travelled",
+            "didn't"
+          ],
+          "explanation": "„Last summer” – Past Simple: went (go), travelled (travel). Przeczenie: didn't + forma podstawowa (take).",
+          "lang": "en",
+          "instruction": "Wybierz poprawne formy, aby uzyskać logiczny i poprawny tekst.",
+          "gaps": [
+            [
+              "went",
+              "go",
+              "goed"
+            ],
+            [
+              "travelled",
+              "travel",
+              "travelling"
+            ],
+            [
+              "didn't",
+              "don't",
+              "wasn't"
+            ]
+          ],
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

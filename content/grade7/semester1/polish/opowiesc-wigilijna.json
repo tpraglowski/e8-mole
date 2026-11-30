@@ -1,0 +1,1118 @@
+{
+  "id": "g7s1-pol-wigilia",
+  "grade": 7,
+  "semester": 1,
+  "subject": "polish",
+  "order": 1,
+  "title": "„Opowieść wigilijna” – fabuła, duchy, przemiana bohatera",
+  "theme": "Świecowa Dolina",
+  "minigame": "catch",
+  "topics": {
+    "wig-plot": "Fabuła lektury",
+    "wig-spirits": "Duchy i wizje",
+    "wig-characters": "Bohaterowie lektury",
+    "wig-change": "Przemiana bohatera",
+    "literary-terms": "Pojęcia literackie",
+    "reading": "Czytanie ze zrozumieniem",
+    "writing": "Wypowiedź pisemna"
+  },
+  "story": "W Świecowej Dolinie w każdym oknie stała świeca, ale od lat żadna się nie paliła – mieszkańcy zapomnieli, dla kogo mieliby je zapalać. Gdy ostatnia zagadka o skąpcu, który w jedną noc odzyskał serce, została rozwiązana, w pierwszym oknie błysnął płomyk, potem w drugim i w trzecim, aż cała dolina zajaśniała jak niebo pełne gwiazd.\n\nNajstarsza świeca nie stopiła się jednak w wosk, lecz w kartkę papieru – pierwszą odnalezioną stronę Wielkiego Atlasu. Narysowano na niej wysoką, krętą wieżę, w której każde piętro jest kilka razy wyższe od poprzedniego. Kto wie, ile stopni trzeba będzie pokonać, by dotrzeć na szczyt…",
+  "card": {
+    "name": "Świeca Przemiany",
+    "fact": "Charles Dickens wydał „Opowieść wigilijną” w grudniu 1843 roku, a pierwszy nakład książki wyprzedał się jeszcze przed Wigilią.",
+    "art": "candle"
+  },
+  "lessons": [
+    {
+      "id": "pol-wig-l1",
+      "type": "regular",
+      "title": "Wigilia w kantorze",
+      "intro": {
+        "title": "Przypomnij sobie fabułę",
+        "text": "Akcja „Opowieści wigilijnej” Charlesa Dickensa toczy się w XIX-wiecznym Londynie, w Wigilię i w pierwszy dzień Bożego Narodzenia.\n• Skąpy Ebenezer Scrooge nie znosi świąt.\n• Nocą odwiedza go duch zmarłego wspólnika, Jakuba Marleya.\n• Potem przychodzą trzy duchy, które pokazują mu przeszłość, teraźniejszość i przyszłość.\n• Rano Scrooge budzi się odmieniony."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-001",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "W jakim mieście rozgrywa się akcja „Opowieści wigilijnej”?",
+          "options": [
+            "w Londynie",
+            "w Paryżu",
+            "w Edynburgu",
+            "w Dublinie"
+          ],
+          "answer": 0,
+          "explanation": "Akcja toczy się w Londynie w XIX wieku – Dickens opisuje jego zimne, ciasne ulice i biedne domy."
+        },
+        {
+          "id": "pol-wig-002",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Kiedy rozpoczyna się akcja utworu?",
+          "options": [
+            "w Wigilię Bożego Narodzenia",
+            "w sylwestra",
+            "w Wielkanoc",
+            "w pierwszy dzień wiosny"
+          ],
+          "answer": 0,
+          "explanation": "Opowieść zaczyna się w Wigilię – stąd tytuł. Kończy się w pierwszy dzień świąt i krótko po nich."
+        },
+        {
+          "id": "pol-wig-003",
+          "type": "true_false",
+          "topic": "wig-plot",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jakub Marley był wspólnikiem Ebenezera Scrooge’a.",
+          "answer": true,
+          "explanation": "Prawda. Marley i Scrooge razem prowadzili interesy, a po śmierci Marleya Scrooge został jedynym właścicielem firmy."
+        },
+        {
+          "id": "pol-wig-004",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Ile lat przed rozpoczęciem akcji zmarł Jakub Marley?",
+          "options": [
+            "siedem",
+            "rok",
+            "trzy",
+            "dwadzieścia"
+          ],
+          "answer": 0,
+          "explanation": "Marley zmarł siedem lat wcześniej – i to dokładnie w Wigilię."
+        },
+        {
+          "id": "pol-wig-005",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak Scrooge reaguje na zaproszenie siostrzeńca Freda na świąteczny obiad?",
+          "options": [
+            "Odmawia i wyśmiewa święta.",
+            "Przyjmuje je z radością.",
+            "Obiecuje przyjść po pracy.",
+            "Wysyła Fredowi prezent zamiast siebie."
+          ],
+          "answer": 0,
+          "explanation": "Na początku Scrooge uważa święta za stratę czasu i pieniędzy, więc szorstko odmawia Fredowi."
+        },
+        {
+          "id": "pol-wig-006",
+          "type": "true_false",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Na początku utworu Scrooge chętnie daje pieniądze panom, którzy zbierają datki dla ubogich.",
+          "answer": false,
+          "explanation": "Fałsz. Scrooge odmawia i pyta, czy nie ma już więzień i przytułków dla biednych. Pokazuje to jego skąpstwo i brak współczucia."
+        },
+        {
+          "id": "pol-wig-007",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co dźwiga ze sobą duch Jakuba Marleya?",
+          "options": [
+            "ciężki łańcuch, który sam wykuł za życia",
+            "worek złotych monet",
+            "płonącą świecę",
+            "klepsydrę"
+          ],
+          "answer": 0,
+          "explanation": "Łańcuch z kasetek, kluczy, kłódek i ksiąg rachunkowych to symbol chciwości. Marley ostrzega, że łańcuch Scrooge’a jest jeszcze dłuższy."
+        },
+        {
+          "id": "pol-wig-008",
+          "type": "order_words",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Ułóż wydarzenia w kolejności, w jakiej następują w utworze.",
+          "answer": [
+            "Scrooge odmawia Fredowi",
+            "odwiedza go duch Marleya",
+            "trzy duchy pokazują mu wizje",
+            "Scrooge świętuje u Freda"
+          ],
+          "explanation": "Kolejność: odmowa w kantorze → wizyta Marleya → noc z trzema duchami → radosne święta u siostrzeńca."
+        },
+        {
+          "id": "pol-wig-009",
+          "type": "single_choice",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co Scrooge robi rano w dzień Bożego Narodzenia, gdy budzi się po nocy z duchami?",
+          "options": [
+            "Posyła rodzinie Cratchitów wielkiego indyka.",
+            "Zamyka kantor na zawsze.",
+            "Wyjeżdża z Londynu.",
+            "Zwalnia Boba Cratchita z pracy."
+          ],
+          "answer": 0,
+          "explanation": "Odmieniony Scrooge kupuje ogromnego indyka i wysyła go Cratchitom – nie zdradzając, od kogo jest."
+        },
+        {
+          "id": "pol-wig-010",
+          "type": "true_false",
+          "topic": "wig-plot",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Scrooge’owi wydaje się, że wizje trwały wiele nocy, a w rzeczywistości duchy odwiedziły go w ciągu jednej nocy.",
+          "answer": true,
+          "explanation": "Prawda. Rano Scrooge z radością odkrywa, że jest pierwszy dzień świąt – duchy „zrobiły wszystko w jedną noc”, więc może jeszcze naprawić swoje życie."
+        },
+        {
+          "id": "pol-wig-011",
+          "type": "fill_gap",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Po śmierci wspólnika Scrooge nie zmienił szyldu – nad drzwiami wciąż widniał napis „Scrooge i ___”.",
+          "answer": [
+            "Marley"
+          ],
+          "explanation": "Scrooge nie zamalował nazwiska Marleya, bo nie chciał wydawać pieniędzy na nowy szyld. To kolejny dowód jego skąpstwa.",
+          "gaps": [
+            [
+              "Marley",
+              "Cratchit",
+              "Fred"
+            ]
+          ],
+          "instruction": "Wybierz właściwe słowo."
+        }
+      ]
+    },
+    {
+      "id": "pol-wig-l2",
+      "type": "regular",
+      "title": "Trzy duchy",
+      "intro": {
+        "title": "Duchy i ich wizje",
+        "text": "Marley zapowiada Scrooge’owi wizyty trzech duchów:\n• Duch Wigilijnej Przeszłości – wspomnienia z dzieciństwa i młodości,\n• Duch Wigilijnej Teraźniejszości – święta innych ludzi w tę samą Wigilię,\n• Duch Wigilijnej Przyszłości – to, co się stanie, jeśli Scrooge się nie zmieni.\nDuchy i podróże w czasie to elementy fantastyczne utworu."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-012",
+          "type": "single_choice",
+          "topic": "wig-spirits",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Który duch odwiedza Scrooge’a jako pierwszy po Marleyu?",
+          "options": [
+            "Duch Wigilijnej Przeszłości",
+            "Duch Wigilijnej Teraźniejszości",
+            "Duch Wigilijnej Przyszłości",
+            "duch Freda"
+          ],
+          "answer": 0,
+          "explanation": "Kolejność wizyt odpowiada czasowi: najpierw przeszłość, potem teraźniejszość, na końcu przyszłość."
+        },
+        {
+          "id": "pol-wig-013",
+          "type": "match_pairs",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz ducha z tym, co pokazuje Scrooge’owi.",
+          "pairs": [
+            [
+              "Duch Wigilijnej Przeszłości",
+              "dzieciństwo i młodość Scrooge’a"
+            ],
+            [
+              "Duch Wigilijnej Teraźniejszości",
+              "święta u Cratchitów i u Freda"
+            ],
+            [
+              "Duch Wigilijnej Przyszłości",
+              "samotną śmierć Scrooge’a"
+            ]
+          ],
+          "explanation": "Każdy duch odpowiada za inny czas: wspomnienia, obecne święta innych ludzi i ponurą przyszłość."
+        },
+        {
+          "id": "pol-wig-014",
+          "type": "single_choice",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jakie radosne wspomnienie z młodości pokazuje Scrooge’owi Duch Wigilijnej Przeszłości?",
+          "options": [
+            "świąteczny bal u dawnego pracodawcy, pana Fezziwiga",
+            "podróż statkiem do Ameryki",
+            "ślub Scrooge’a",
+            "otwarcie własnego banku"
+          ],
+          "answer": 0,
+          "explanation": "Fezziwig był hojnym i wesołym szefem. Scrooge widzi, jak wiele radości może dać pracodawca swoim pracownikom – i porównuje to ze sobą."
+        },
+        {
+          "id": "pol-wig-015",
+          "type": "true_false",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Narzeczona odchodzi od młodego Scrooge’a, bo uważa, że pieniądze stały się dla niego ważniejsze niż ona.",
+          "answer": true,
+          "explanation": "Prawda. Dziewczyna mówi, że jej miejsce w jego sercu zajęło złoto. To moment, w którym widać początek samotności Scrooge’a."
+        },
+        {
+          "id": "pol-wig-016",
+          "type": "single_choice",
+          "topic": "wig-spirits",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak zachowuje się Duch Wigilijnej Przyszłości?",
+          "options": [
+            "milczy i tylko wskazuje ręką",
+            "ciągle żartuje",
+            "opowiada długie historie",
+            "śpiewa kolędy"
+          ],
+          "answer": 0,
+          "explanation": "Ostatni duch jest okryty czarną szatą i nie mówi ani słowa – to wzmaga grozę i lęk Scrooge’a."
+        },
+        {
+          "id": "pol-wig-017",
+          "type": "single_choice",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Czyje skromne, ale radosne święta pokazuje Scrooge’owi Duch Wigilijnej Teraźniejszości?",
+          "options": [
+            "rodziny Boba Cratchita",
+            "rodziny Fezziwiga",
+            "rodziny Marleya",
+            "panów zbierających datki"
+          ],
+          "answer": 0,
+          "explanation": "Cratchitowie są biedni, ale kochają się i cieszą świętami. Scrooge po raz pierwszy przejmuje się losem chorego Tima."
+        },
+        {
+          "id": "pol-wig-018",
+          "type": "single_choice",
+          "topic": "wig-spirits",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co Scrooge widzi na końcu wizji z Duchem Wigilijnej Przyszłości?",
+          "options": [
+            "zaniedbany grób ze swoim nazwiskiem",
+            "swój ślub",
+            "dorosłego Tima",
+            "nowy, większy kantor"
+          ],
+          "answer": 0,
+          "explanation": "Scrooge odkrywa, że zmarły, o którym nikt nie żałuje, to on sam. Ten widok przeraża go i przekonuje do przemiany."
+        },
+        {
+          "id": "pol-wig-019",
+          "type": "multiple_choice",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Zaznacz elementy fantastyczne w „Opowieści wigilijnej”.",
+          "options": [
+            "duch Jakuba Marleya",
+            "podróże w czasie z duchami",
+            "kantor w Londynie",
+            "świąteczny obiad u Cratchitów",
+            "łańcuch, który dźwiga duch"
+          ],
+          "answer": [
+            0,
+            1,
+            4
+          ],
+          "explanation": "Fantastyczne jest to, co niemożliwe w rzeczywistości: duchy, podróże w czasie, łańcuch zjawy. Kantor i obiad rodziny to elementy realistyczne."
+        },
+        {
+          "id": "pol-wig-020",
+          "type": "type_answer",
+          "topic": "wig-spirits",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Wizyty ilu duchów zapowiada Scrooge’owi Marley? Wpisz liczbę.",
+          "answer": [
+            "3",
+            "trzy"
+          ],
+          "explanation": "Marley zapowiada trzy duchy: Wigilijnej Przeszłości, Teraźniejszości i Przyszłości.",
+          "numeric": true
+        },
+        {
+          "id": "pol-wig-021",
+          "type": "true_false",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Wizje duchów pokazują Scrooge’owi, że jeśli nic się nie zmieni, Mały Tim umrze.",
+          "answer": true,
+          "explanation": "Prawda. Duch Teraźniejszości mówi o pustym miejscu przy stole i osieroconej kuli, a Duch Przyszłości pokazuje Cratchitów w żałobie po Timie."
+        },
+        {
+          "id": "pol-wig-022",
+          "type": "flashcard",
+          "topic": "wig-spirits",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Duch Wigilijnej Teraźniejszości",
+          "back": "olbrzym w zielonej szacie, który pokazuje Scrooge’owi, jak ludzie obchodzą bieżące święta",
+          "explanation": "Ten duch jest radosny i pełen życia – pokazuje, ile ciepła jest w domach biednych ludzi, takich jak Cratchitowie."
+        }
+      ]
+    },
+    {
+      "id": "pol-wig-l3",
+      "type": "regular",
+      "title": "Ludzie wokół Scrooge’a",
+      "intro": {
+        "title": "Bohaterowie utworu",
+        "text": "• Ebenezer Scrooge – bogaty, skąpy i samotny starzec.\n• Jakub Marley – zmarły wspólnik Scrooge’a.\n• Bob Cratchit – źle opłacany pracownik kantoru, ojciec dużej rodziny.\n• Mały Tim – chory, najmłodszy syn Boba.\n• Fred – życzliwy siostrzeniec Scrooge’a.\nZwróć uwagę, jak każda z tych postaci wpływa na Scrooge’a."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-023",
+          "type": "single_choice",
+          "topic": "wig-characters",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Kim jest Bob Cratchit?",
+          "options": [
+            "źle opłacanym pracownikiem w kantorze Scrooge’a",
+            "siostrzeńcem Scrooge’a",
+            "zmarłym wspólnikiem Scrooge’a",
+            "jednym z duchów"
+          ],
+          "answer": 0,
+          "explanation": "Bob pracuje u Scrooge’a za niewielką pensję, a mimo to jest pogodny i lojalny."
+        },
+        {
+          "id": "pol-wig-024",
+          "type": "single_choice",
+          "topic": "wig-characters",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Kim jest Fred dla Scrooge’a?",
+          "options": [
+            "siostrzeńcem",
+            "synem",
+            "bratem",
+            "wspólnikiem"
+          ],
+          "answer": 0,
+          "explanation": "Fred to syn zmarłej siostry Scrooge’a. Jest serdeczny i kocha święta."
+        },
+        {
+          "id": "pol-wig-025",
+          "type": "true_false",
+          "topic": "wig-characters",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Mały Tim jest chorym synem Boba Cratchita i chodzi o kuli.",
+          "answer": true,
+          "explanation": "Prawda. Tim jest słaby i chory, ale pogodny – wzrusza Scrooge’a swoją dobrocią."
+        },
+        {
+          "id": "pol-wig-026",
+          "type": "multiple_choice",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Zaznacz cechy Scrooge’a z początku utworu.",
+          "options": [
+            "skąpy",
+            "nieczuły",
+            "hojny",
+            "samotny",
+            "wesoły"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Na początku Scrooge żałuje pieniędzy nawet na węgiel, jest obojętny na biedę innych i nie ma bliskich, z którymi spędzałby czas."
+        },
+        {
+          "id": "pol-wig-027",
+          "type": "match_pairs",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz postać z opisem.",
+          "pairs": [
+            [
+              "Ebenezer Scrooge",
+              "bogaty, skąpy właściciel kantoru"
+            ],
+            [
+              "Jakub Marley",
+              "zmarły wspólnik"
+            ],
+            [
+              "Fred",
+              "życzliwy siostrzeniec"
+            ],
+            [
+              "Mały Tim",
+              "chory syn Boba"
+            ]
+          ],
+          "explanation": "Te cztery postacie są kluczowe dla losów Scrooge’a: Marley ostrzega, Fred zaprasza, a Tim budzi współczucie."
+        },
+        {
+          "id": "pol-wig-028",
+          "type": "single_choice",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Czego Mały Tim życzy wszystkim przy świątecznym stole?",
+          "options": [
+            "żeby Bóg błogosławił każdemu z nich",
+            "żeby dostali więcej prezentów",
+            "żeby szybko nadszedł Nowy Rok",
+            "żeby Scrooge stracił majątek"
+          ],
+          "answer": 0,
+          "explanation": "Tim życzy błogosławieństwa wszystkim. Jego słowa powtarza też narrator na samym końcu utworu."
+        },
+        {
+          "id": "pol-wig-029",
+          "type": "single_choice",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak Fred reaguje na niechęć wuja do świąt?",
+          "options": [
+            "Nie obraża się i zamierza zapraszać go co roku.",
+            "Zrywa z nim kontakt.",
+            "Wyśmiewa go przed gośćmi i już nigdy go nie zaprasza.",
+            "Prosi go o pożyczkę."
+          ],
+          "answer": 0,
+          "explanation": "Fred jest cierpliwy i życzliwy. Uważa, że wuj najbardziej szkodzi sam sobie, i chce dawać mu szansę każdego roku."
+        },
+        {
+          "id": "pol-wig-030",
+          "type": "true_false",
+          "topic": "wig-characters",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Bob Cratchit przy świątecznym stole wznosi toast za zdrowie Scrooge’a, choć jego żona niechętnie się na to zgadza.",
+          "answer": true,
+          "explanation": "Prawda. Bob jest tak dobry, że nawet skąpemu szefowi życzy dobrze. Pani Cratchit pije toast tylko ze względu na męża i święta."
+        },
+        {
+          "id": "pol-wig-031",
+          "type": "type_answer",
+          "topic": "wig-characters",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak ma na imię siostrzeniec Scrooge’a?",
+          "answer": [
+            "Fred"
+          ],
+          "explanation": "Siostrzeniec to Fred – syn zmarłej siostry Scrooge’a."
+        },
+        {
+          "id": "pol-wig-032",
+          "type": "single_choice",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Dlaczego Bob Cratchit marznie w kantorze?",
+          "options": [
+            "Scrooge oszczędza węgiel i pozwala mu palić tylko malutki ogień.",
+            "W kantorze zepsuł się piec.",
+            "Bob lubi chłód.",
+            "W oknach brakuje szyb."
+          ],
+          "answer": 0,
+          "explanation": "Scrooge trzyma skrzynię z węglem u siebie i nie pozwala Bobowi dokładać do ognia – to obraz jego skąpstwa."
+        },
+        {
+          "id": "pol-wig-033",
+          "type": "flashcard",
+          "topic": "wig-characters",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Fezziwig",
+          "back": "dawny pracodawca młodego Scrooge’a – wesoły i hojny, urządzał świąteczne bale dla pracowników",
+          "explanation": "Fezziwig jest przeciwieństwem Scrooge’a jako szefa. Wspomnienie o nim zawstydza Scrooge’a, który myśli wtedy o Bobie."
+        }
+      ]
+    },
+    {
+      "id": "pol-wig-l4",
+      "type": "regular",
+      "title": "Przemiana Scrooge’a",
+      "intro": {
+        "title": "Przemiana i charakterystyka",
+        "text": "Bohater dynamiczny zmienia się pod wpływem wydarzeń. Scrooge przechodzi przemianę wewnętrzną: zmienia sposób myślenia i postępowania.\nCharakterystyka postaci to:\n• przedstawienie postaci,\n• wygląd,\n• cechy charakteru poparte przykładami,\n• ocena postaci.\n„Opowieść wigilijna” należy do epiki: ma narratora i fabułę, jest napisana prozą."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-034",
+          "type": "single_choice",
+          "topic": "wig-change",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Scrooge to bohater dynamiczny, ponieważ:",
+          "options": [
+            "zmienia się pod wpływem przeżyć",
+            "często podróżuje",
+            "jest bardzo bogaty",
+            "pojawia się w każdej części utworu"
+          ],
+          "answer": 0,
+          "explanation": "„Dynamiczny” znaczy „zmieniający się”. Scrooge ze skąpca staje się hojnym, życzliwym człowiekiem."
+        },
+        {
+          "id": "pol-wig-035",
+          "type": "single_choice",
+          "topic": "wig-change",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co najbardziej przyczynia się do przemiany Scrooge’a?",
+          "options": [
+            "wizje duchów, które budzą w nim współczucie i lęk",
+            "rada lekarza",
+            "utrata majątku",
+            "list od Boba Cratchita"
+          ],
+          "answer": 0,
+          "explanation": "Wspomnienia, los Tima i widok własnej samotnej śmierci sprawiają, że Scrooge rozumie swoje błędy."
+        },
+        {
+          "id": "pol-wig-036",
+          "type": "match_pairs",
+          "topic": "wig-change",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Połącz zachowanie Scrooge’a sprzed przemiany z zachowaniem po przemianie.",
+          "pairs": [
+            [
+              "odmawia datków dla ubogich",
+              "hojnie wspiera ubogich"
+            ],
+            [
+              "odrzuca zaproszenie Freda",
+              "przychodzi na obiad do Freda"
+            ],
+            [
+              "źle płaci Bobowi",
+              "podnosi Bobowi pensję"
+            ],
+            [
+              "nie znosi świąt",
+              "radośnie świętuje"
+            ]
+          ],
+          "explanation": "Przemiana jest widoczna w czynach: Scrooge naprawia dokładnie te sprawy, które wcześniej zaniedbał."
+        },
+        {
+          "id": "pol-wig-037",
+          "type": "true_false",
+          "topic": "wig-change",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Przemiana Scrooge’a to przemiana wewnętrzna – zmienia się jego sposób myślenia i postępowania.",
+          "answer": true,
+          "explanation": "Prawda. Scrooge nie zmienia wyglądu, ale serce i postawę wobec ludzi."
+        },
+        {
+          "id": "pol-wig-038",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Do jakiego rodzaju literackiego należy „Opowieść wigilijna”?",
+          "options": [
+            "do epiki",
+            "do liryki",
+            "do dramatu",
+            "do publicystyki"
+          ],
+          "answer": 0,
+          "explanation": "Utwór ma narratora, fabułę i bohaterów, jest napisany prozą – to cechy epiki."
+        },
+        {
+          "id": "pol-wig-039",
+          "type": "multiple_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co powinna zawierać charakterystyka postaci?",
+          "options": [
+            "przedstawienie postaci",
+            "opis wyglądu",
+            "cechy charakteru poparte przykładami",
+            "ocenę postaci",
+            "streszczenie całej lektury"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Charakterystyka opisuje postać, a nie całą fabułę. Streszczenie nie jest jej częścią."
+        },
+        {
+          "id": "pol-wig-040",
+          "type": "fill_gap",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "W charakterystyce każdą cechę bohatera trzeba ___ przykładem z utworu, a na końcu ___ postać.",
+          "answer": [
+            "poprzeć",
+            "ocenić"
+          ],
+          "explanation": "Cecha bez przykładu jest gołosłowna. Ocena (np. „podziwiam go, bo…”) zamyka charakterystykę.",
+          "gaps": [
+            [
+              "poprzeć",
+              "ukryć",
+              "pominąć"
+            ],
+            [
+              "ocenić",
+              "narysować",
+              "przepisać"
+            ]
+          ],
+          "instruction": "Wybierz właściwe słowa."
+        },
+        {
+          "id": "pol-wig-041",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Które zdanie jest oceną postaci w charakterystyce Scrooge’a?",
+          "options": [
+            "Uważam, że Scrooge zasługuje na szacunek, bo umiał przyznać się do błędów i je naprawić.",
+            "Scrooge mieszkał w Londynie.",
+            "Scrooge był starym człowiekiem o spiczastym nosie.",
+            "Scrooge miał siostrzeńca Freda."
+          ],
+          "answer": 0,
+          "explanation": "Ocena wyraża opinię piszącego i jej uzasadnienie. Pozostałe zdania to informacje o postaci lub opis wyglądu."
+        },
+        {
+          "id": "pol-wig-042",
+          "type": "flashcard",
+          "topic": "wig-change",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "motyw przemiany",
+          "back": "sytuacja, w której bohater pod wpływem przeżyć zmienia swój sposób myślenia i postępowania",
+          "explanation": "Motyw przemiany występuje w wielu utworach – w „Opowieści wigilijnej” jest najważniejszy."
+        },
+        {
+          "id": "pol-wig-043",
+          "type": "true_false",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "W „Opowieści wigilijnej” elementy realistyczne (np. życie biednych rodzin w Londynie) łączą się z fantastycznymi (np. duchy).",
+          "answer": true,
+          "explanation": "Prawda. Realistyczne tło pokazuje biedę i trudne życie, a fantastyka pozwala Scrooge’owi zobaczyć przeszłość i przyszłość."
+        },
+        {
+          "id": "pol-wig-044",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Narrator „Opowieści wigilijnej”:",
+          "options": [
+            "opowiada w trzeciej osobie i czasem zwraca się bezpośrednio do czytelnika",
+            "jest jednym z duchów",
+            "jest Małym Timem",
+            "opowiada wyłącznie w drugiej osobie"
+          ],
+          "answer": 0,
+          "explanation": "Narrator opowiada o Scroogu z zewnątrz („Scrooge zobaczył”), ale wtrąca też uwagi skierowane wprost do czytelnika."
+        },
+        {
+          "id": "pol-wig-045",
+          "type": "type_answer",
+          "topic": "wig-change",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jak nazywamy bohatera, który zmienia się w trakcie utworu? Wpisz brakujące słowo: bohater …",
+          "answer": [
+            "dynamiczny"
+          ],
+          "explanation": "Bohater dynamiczny się zmienia, a statyczny pozostaje taki sam przez cały utwór."
+        }
+      ]
+    },
+    {
+      "id": "pol-wig-l5",
+      "type": "regular",
+      "title": "Czytamy tekst",
+      "length": 5,
+      "intro": {
+        "title": "Czytanie ze zrozumieniem",
+        "text": "Przeczytaj cały tekst, a potem odpowiadaj na pytania i wracaj do tekstu, szukając w nim dowodów. Zastanów się też, co łączy bohatera tekstu ze Scrooge’em."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-046",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Przeczytaj tekst i odpowiedz na pytania.",
+          "textTitle": "Kartka na drzwiach kiosku",
+          "text": "Pan Waldemar prowadził kiosk na rogu ulicy od trzydziestu lat i od trzydziestu lat powtarzał, że święta to strata czasu. Kiedy dzieci z osiedla przychodziły kolędować, zasuwał okienko i udawał, że go nie ma. – Hałas i wyłudzanie cukierków – mruczał pod nosem.\n\nTamtej grudniowej soboty spadło tyle śniegu, że samochód z gazetami nie dojechał. Pan Waldemar siedział w zimnej budce i po raz pierwszy od lat nie miał nic do roboty. Wtedy usłyszał skrobanie łopaty. Ośmioletni Kuba spod siódemki odśnieżał ścieżkę prowadzącą do kiosku.\n\n– Po co to robisz? – zapytał podejrzliwie pan Waldemar.\n– Żeby pan mógł wyjść – odpowiedział chłopiec. – Mama mówi, że w święta nikt nie powinien siedzieć zamknięty sam.\n\nPan Waldemar długo patrzył na swoje zmarznięte dłonie. Następnego dnia na drzwiach kiosku wisiała kartka: „Kolędników zapraszam. Gorąca herbata za darmo”.",
+          "questions": [
+            {
+              "id": "pol-wig-046a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Jak pan Waldemar dawniej reagował na kolędników?",
+              "options": [
+                "zasuwał okienko i udawał, że go nie ma",
+                "częstował ich herbatą",
+                "śpiewał razem z nimi",
+                "dawał im gazety"
+              ],
+              "answer": 0,
+              "explanation": "W tekście: „zasuwał okienko i udawał, że go nie ma”."
+            },
+            {
+              "id": "pol-wig-046b",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Pan Waldemar prowadził kiosk od dwudziestu lat.",
+                  "answer": false
+                },
+                {
+                  "text": "Kuba odśnieżał ścieżkę prowadzącą do kiosku.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Kiosk działał od trzydziestu lat. Kuba rzeczywiście odśnieżał ścieżkę."
+            },
+            {
+              "id": "pol-wig-046c",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Co skłoniło pana Waldemara do zmiany?",
+              "options": [
+                "bezinteresowna życzliwość Kuby",
+                "kara od właściciela osiedla",
+                "brak gazet do sprzedania",
+                "prośba mamy Kuby"
+              ],
+              "answer": 0,
+              "explanation": "Kuba pomógł bez proszenia i bez oczekiwania nagrody. Ten gest poruszył pana Waldemara."
+            },
+            {
+              "id": "pol-wig-046d",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Pod jakim względem pan Waldemar przypomina Scrooge’a?",
+              "options": [
+                "Na początku nie lubi świąt, a potem się zmienia.",
+                "Jest bogatym właścicielem kantoru.",
+                "Odwiedzają go duchy.",
+                "Ma siostrzeńca, który go zaprasza."
+              ],
+              "answer": 0,
+              "explanation": "Obaj bohaterowie przechodzą przemianę: od niechęci do świąt i ludzi do życzliwości."
+            },
+            {
+              "id": "pol-wig-046e",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Jaka narracja występuje w tekście?",
+              "options": [
+                "trzecioosobowa",
+                "pierwszoosobowa",
+                "drugoosobowa",
+                "w tekście nie ma narratora"
+              ],
+              "answer": 0,
+              "explanation": "„Pan Waldemar prowadził”, „zapytał” – narrator opowiada o bohaterze w 3. osobie."
+            }
+          ],
+          "explanation": "Odpowiedzi szukaj w konkretnych zdaniach tekstu.",
+          "points": 5
+        },
+        {
+          "id": "pol-wig-047",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Co najprawdopodobniej oznacza zdanie „Pan Waldemar długo patrzył na swoje zmarznięte dłonie”?",
+          "options": [
+            "Bohater zastanawia się nad sobą i swoim życiem.",
+            "Bohater szuka rękawiczek.",
+            "Bohater jest chory.",
+            "Bohater liczy pieniądze."
+          ],
+          "answer": 0,
+          "explanation": "Narrator nie mówi wprost, co czuje bohater, ale długie milczenie pokazuje, że słowa Kuby dały mu do myślenia."
+        },
+        {
+          "id": "pol-wig-048",
+          "type": "fill_gap",
+          "topic": "reading",
+          "difficulty": 1,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Na drzwiach kiosku zawisła kartka z zaproszeniem dla ___ i obietnicą darmowej ___.",
+          "answer": [
+            "kolędników",
+            "herbaty"
+          ],
+          "explanation": "W tekście: „Kolędników zapraszam. Gorąca herbata za darmo”.",
+          "instruction": "Uzupełnij zdanie słowami z tekstu „Kartka na drzwiach kiosku”."
+        },
+        {
+          "id": "pol-wig-049",
+          "type": "true_false",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "W tekście „Kartka na drzwiach kiosku”, tak jak w „Opowieści wigilijnej”, występują elementy fantastyczne.",
+          "answer": false,
+          "explanation": "Fałsz. Przemiana pana Waldemara następuje bez duchów i czarów – wszystkie wydarzenia są realistyczne."
+        },
+        {
+          "id": "pol-wig-050",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Które zdanie najlepiej streszcza tekst?",
+          "options": [
+            "Niechętny świętom kioskarz zmienia się dzięki życzliwości małego chłopca.",
+            "Chłopiec sprzedaje gazety w kiosku.",
+            "Śnieżyca niszczy kiosk pana Waldemara.",
+            "Kolędnicy przestają odwiedzać osiedle."
+          ],
+          "answer": 0,
+          "explanation": "Streszczenie zawiera najważniejsze: kim jest bohater, co się wydarzyło i jak się zmienił."
+        },
+        {
+          "id": "pol-wig-051",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Jaka myśl płynie z tekstu?",
+          "options": [
+            "Nawet drobny, dobry gest może zmienić czyjeś nastawienie do ludzi.",
+            "W zimie nie warto otwierać kiosku.",
+            "Dzieci nie powinny kolędować.",
+            "Gazety są ważniejsze niż święta."
+          ],
+          "answer": 0,
+          "explanation": "Kuba nie dał panu Waldemarowi nic cennego – a jednak jego życzliwość sprawiła, że kioskarz otworzył się na innych."
+        }
+      ]
+    },
+    {
+      "id": "pol-wig-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w stylu egzaminu ósmoklasisty: czytanie tekstu popularnonaukowego, zadanie „prawda/fałsz” i krótka wypowiedź pisemna. Przy zadaniu otwartym porównaj swoją odpowiedź ze wzorem i uczciwie przyznaj sobie punkty."
+      },
+      "questions": [
+        {
+          "id": "pol-wig-052",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Przeczytaj tekst i wykonaj zadania.",
+          "textTitle": "Skąd wziął się Scrooge?",
+          "text": "Charles Dickens dobrze wiedział, czym jest bieda. Gdy miał dwanaście lat, jego ojciec trafił do więzienia za długi, a chłopiec musiał pracować w fabryce, naklejając etykiety na pojemniki z pastą do butów. Te wspomnienia zostały z nim na całe życie.\n\nNiespełna dwadzieścia lat później Dickens był już znanym pisarzem, ale wciąż widział, w jakich warunkach żyją ubogie dzieci w Londynie. Postanowił napisać opowieść, która poruszy serca czytelników mocniej niż niejeden artykuł. Tak w 1843 roku powstała „Opowieść wigilijna”. Książka ukazała się tuż przed świętami i szybko zdobyła ogromną popularność.\n\nPisarz wiele razy czytał ją na głos przed publicznością. Dla kolejnych pokoleń historia skąpca, który odnalazł w sobie dobroć, stała się częścią świątecznej tradycji – tak jak wspólny posiłek i życzenia składane bliskim.",
+          "questions": [
+            {
+              "id": "pol-wig-052a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Główna myśl tekstu to:",
+              "options": [
+                "Własne doświadczenia i bieda innych ludzi skłoniły Dickensa do napisania „Opowieści wigilijnej”.",
+                "Dickens nie lubił świąt Bożego Narodzenia.",
+                "Ojciec Dickensa był znanym pisarzem.",
+                "„Opowieść wigilijna” nie była popularna."
+              ],
+              "answer": 0,
+              "explanation": "Tekst wyjaśnia, skąd wzięła się książka: z dzieciństwa autora i z jego obserwacji londyńskiej biedy."
+            },
+            {
+              "id": "pol-wig-052b",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Oceń prawdziwość zdań.",
+              "statements": [
+                {
+                  "text": "Ojciec Dickensa trafił do więzienia za długi.",
+                  "answer": true
+                },
+                {
+                  "text": "„Opowieść wigilijna” ukazała się latem, więc długo czekała na popularność.",
+                  "answer": false
+                }
+              ],
+              "explanation": "W tekście: ojciec „trafił do więzienia za długi”, a książka „ukazała się tuż przed świętami i szybko zdobyła ogromną popularność”."
+            },
+            {
+              "id": "pol-wig-052c",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 7,
+              "semester": 1,
+              "prompt": "Dlaczego Dickens napisał opowieść, a nie artykuł?",
+              "options": [
+                "Chciał mocniej poruszyć serca czytelników.",
+                "Nie umiał pisać artykułów.",
+                "Gazety nie chciały go drukować.",
+                "Chciał zarobić na Wigilię."
+              ],
+              "answer": 0,
+              "explanation": "W tekście: miała to być opowieść, „która poruszy serca czytelników mocniej niż niejeden artykuł”."
+            }
+          ],
+          "explanation": "W zadaniach do tekstu szukaj zdań-kluczy i porównuj je z odpowiedziami.",
+          "points": 4
+        },
+        {
+          "id": "pol-wig-053",
+          "type": "true_false",
+          "topic": "wig-plot",
+          "difficulty": 2,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Oceń prawdziwość podanych zdań dotyczących „Opowieści wigilijnej”.",
+          "statements": [
+            {
+              "text": "Duch Wigilijnej Przyszłości w ogóle się nie odzywa.",
+              "answer": true
+            },
+            {
+              "text": "Po przemianie Scrooge zwalnia Boba Cratchita.",
+              "answer": false
+            }
+          ],
+          "explanation": "Ostatni duch tylko wskazuje ręką. Po przemianie Scrooge podnosi Bobowi pensję i pomaga jego rodzinie.",
+          "points": 1
+        },
+        {
+          "id": "pol-wig-054",
+          "type": "open",
+          "topic": "writing",
+          "difficulty": 3,
+          "grade": 7,
+          "semester": 1,
+          "prompt": "Napisz 4–5 zdań: jak zmienia się Ebenezer Scrooge i co powoduje jego przemianę? Podaj co najmniej jeden przykład z lektury.",
+          "modelAnswer": "Ebenezer Scrooge jest bohaterem dynamicznym, bo w ciągu jednej nocy przechodzi przemianę wewnętrzną. Na początku jest skąpy i nieczuły: odmawia datków dla ubogich, odrzuca zaproszenie siostrzeńca Freda i każe Bobowi Cratchitowi marznąć w kantorze. Zmieniają go wizje trzech duchów – wspomnienia samotnej młodości, widok chorego Tima i własny zapomniany grób. Rano Scrooge wysyła Cratchitom indyka, przychodzi na obiad do Freda i podnosi Bobowi pensję. Dzięki temu staje się hojnym i życzliwym człowiekiem.",
+          "points": 3,
+          "explanation": "Punktacja: 1 pkt – nazwanie zmiany (od skąpca do hojnego, życzliwego człowieka), 1 pkt – wskazanie przyczyny (wizje duchów, np. los Tima lub własna śmierć), 1 pkt – trafny przykład z lektury i poprawny, spójny tekst."
+        }
+      ]
+    }
+  ]
+}
