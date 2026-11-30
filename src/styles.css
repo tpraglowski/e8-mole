@@ -499,3 +499,7 @@ body[data-subject="english"] .lesson { --c: var(--english); --c-soft: var(--engl
   .node { width: 68px; height: 68px; }
 }
 [tabindex="-1"]:focus { outline: none; }
+
+/* ekran powitalny */
+.welcome-actions { display: grid; gap: 12px; max-width: 360px; margin: 18px auto; }
+.welcome-actions .btn { width: 100%; }

@@ -5,7 +5,7 @@
 
 import './styles.css';
 import { loadAllSections } from './content';
-import { initCloud } from './cloud/cloud';
+import { initCloud, onAuthChange } from './cloud/cloud';
 import { initAudioOnFirstTap } from './fx/sound';
 import { initPWA } from './pwa';
 import { activeProfileId, installAutosave, listProfiles, save, state } from './state/store';
@@ -36,6 +36,11 @@ async function boot() {
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
 
   await withLoading(loadAllSections());
+  // Zapamiętane logowanie kończy się chwilę po starcie – wtedy z ekranu powitalnego
+  // przechodzimy od razu do profili (pobranych już z chmury).
+  onAuthChange((signedIn) => {
+    if (signedIn && document.body.dataset.screen === 'welcome') go('profiles');
+  });
   initCloud().catch(() => { /* offline lub brak konfiguracji – działamy lokalnie */ });
   hideLoadingNow();
 
