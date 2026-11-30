@@ -84,18 +84,19 @@ export const catchGame: GameFn = (box, qs, done) => {
   document.addEventListener('keydown', onKey);
 
   let last = performance.now();
+  const endAt = last + GAME_TIME * 1000; // czas liczony zegarem, niezależnie od płynności animacji
   let raf = 0;
   const frame = (t: number) => {
     if (!running) return;
-    const dt = Math.min(0.05, (t - last) / 1000);
+    const dt = Math.min(0.25, (t - last) / 1000); // limit na wypadek przerwy (np. karta w tle)
     last = t;
-    timeLeft -= dt;
+    timeLeft = (endAt - t) / 1000;
     if (timeLeft <= 0) { finish(); return; }
     const W = field.clientWidth, H = field.clientHeight;
     basket.style.transform = `translateX(${basketX * W - basket.offsetWidth / 2}px)`;
     for (const it of [...items]) {
       it.y += it.speed * dt;
-      const px = it.x * W - it.el.offsetWidth / 2;
+      const px = Math.max(4, Math.min(W - it.el.offsetWidth - 4, it.x * W - it.el.offsetWidth / 2));
       it.el.style.transform = `translate(${px}px, ${it.y * H}px)`;
       // Koszyk łapie, gdy odpowiedź dotrze na dół nad koszykiem.
       if (it.y * H + it.el.offsetHeight >= H - basket.offsetHeight && it.y * H < H) {
