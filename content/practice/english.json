@@ -1,0 +1,362 @@
+{
+  "id": "practice-english-1",
+  "subject": "english",
+  "grade": 8,
+  "semester": 2,
+  "title": "Język angielski – arkusz próbny 1 (skrócony)",
+  "timeLimitMin": 45,
+  "topics": {
+    "listening": "Rozumienie ze słuchu",
+    "functions": "Znajomość funkcji językowych",
+    "reading-en": "Rozumienie tekstów pisanych",
+    "grammar-en": "Środki językowe",
+    "writing-en": "Wypowiedź pisemna"
+  },
+  "tasks": [
+    {
+      "id": "pe1-01",
+      "type": "listening",
+      "topic": "listening",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Usłyszysz komunikat na dworcu. Odpowiedz na pytania.",
+      "audio": {
+        "text": "Attention please. The 10:15 train to Brighton is delayed by twenty minutes. It will leave from platform four, not platform two. Passengers travelling to Oxford, please note that your train is cancelled today. A bus will take you to Oxford from the main entrance at eleven o'clock. We apologise for any inconvenience.",
+        "lang": "en"
+      },
+      "questions": [
+        {
+          "id": "pe1-01a",
+          "type": "single_choice",
+          "topic": "listening",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "What time will the Brighton train leave?",
+          "options": [
+            "at 10:35",
+            "at 10:15",
+            "at 11:00",
+            "at 10:20"
+          ],
+          "answer": 0,
+          "explanation": "10:15 + 20 minut opóźnienia = 10:35.",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-01b",
+          "type": "single_choice",
+          "topic": "listening",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Which platform does the Brighton train leave from?",
+          "options": [
+            "four",
+            "two",
+            "one",
+            "eleven"
+          ],
+          "answer": 0,
+          "explanation": "„It will leave from platform four, not platform two.”",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-01c",
+          "type": "true_false",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Passengers to Oxford can travel by train today.",
+          "answer": false,
+          "explanation": "Pociąg do Oxfordu jest odwołany („cancelled”) – pojedzie autobus.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "W komunikatach często pada „not…” – uważaj, która informacja jest poprawiona.",
+      "points": 3
+    },
+    {
+      "id": "pe1-02",
+      "type": "listening",
+      "topic": "listening",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Usłyszysz rozmowę w sklepie. Odpowiedz na pytania.",
+      "audio": {
+        "text": "Good morning. Can I help you? ... Yes, I'm looking for a present for my brother. He's fourteen and he loves music. ... How about these headphones? They're forty pounds. ... Hmm, that's a bit expensive. I only have twenty-five. ... Then what about this music magazine with a free poster? It's six pounds. ... Perfect, I'll take it!",
+        "lang": "en"
+      },
+      "questions": [
+        {
+          "id": "pe1-02a",
+          "type": "single_choice",
+          "topic": "listening",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Who is the present for?",
+          "options": [
+            "her brother",
+            "her father",
+            "her friend",
+            "herself"
+          ],
+          "answer": 0,
+          "explanation": "„A present for my brother.”",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-02b",
+          "type": "single_choice",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "What does the girl buy?",
+          "options": [
+            "a magazine",
+            "headphones",
+            "a poster only",
+            "a CD"
+          ],
+          "answer": 0,
+          "explanation": "Słuchawki są za drogie, więc kupuje magazyn z darmowym plakatem.",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-02c",
+          "type": "single_choice",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "How much does she pay?",
+          "options": [
+            "£6",
+            "£25",
+            "£40",
+            "£14"
+          ],
+          "answer": 0,
+          "explanation": "Magazyn kosztuje sześć funtów.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "W rozmowach w sklepie pierwsza propozycja często zostaje odrzucona.",
+      "points": 3
+    },
+    {
+      "id": "pe1-03",
+      "type": "single_choice",
+      "topic": "functions",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Your friend says: \"I've got a terrible headache.\" You answer:",
+      "options": [
+        "Oh no! Maybe you should lie down.",
+        "Congratulations!",
+        "Yes, I have.",
+        "Help yourself."
+      ],
+      "answer": 0,
+      "explanation": "Reagujemy współczuciem i radą.",
+      "lang": "en",
+      "instruction": "Wybierz właściwą reakcję.",
+      "points": 1
+    },
+    {
+      "id": "pe1-04",
+      "type": "single_choice",
+      "topic": "functions",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "You want to know the price of a T-shirt. You ask:",
+      "options": [
+        "How much is this T-shirt?",
+        "How many is this T-shirt?",
+        "What costs this T-shirt?",
+        "How much are you?"
+      ],
+      "answer": 0,
+      "explanation": "O cenę pytamy: How much is…?",
+      "lang": "en",
+      "instruction": "Wybierz właściwą reakcję.",
+      "points": 1
+    },
+    {
+      "id": "pe1-05",
+      "type": "single_choice",
+      "topic": "functions",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "A: \"Shall we go for a walk?\" B: \"___\"",
+      "options": [
+        "Good idea! Let's go.",
+        "Yes, we shall walk.",
+        "I walk every day.",
+        "No, I am not."
+      ],
+      "answer": 0,
+      "explanation": "Na propozycję „Shall we…?” odpowiadamy: Good idea / Sure / Sorry, I can't.",
+      "lang": "en",
+      "instruction": "Wybierz właściwą reakcję.",
+      "points": 1
+    },
+    {
+      "id": "pe1-06",
+      "type": "reading",
+      "topic": "reading-en",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Przeczytaj tekst i odpowiedz na pytania.",
+      "textTitle": "The Lost Dog",
+      "text": "Last Sunday, twelve-year-old Leo was walking home from the park when he saw a small brown dog sitting alone near the bus stop. The dog had a red collar but no name tag. Leo waited for half an hour, but nobody came. He took the dog home and his mum called the local animal shelter. The next morning a woman phoned – it was her dog, Biscuit! She was so happy that she invited Leo and his family for a big homemade pizza.",
+      "questions": [
+        {
+          "id": "pe1-06a",
+          "type": "single_choice",
+          "topic": "reading-en",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Where did Leo find the dog?",
+          "options": [
+            "near the bus stop",
+            "in the park",
+            "at the shelter",
+            "in front of his house"
+          ],
+          "answer": 0,
+          "explanation": "„Near the bus stop.”",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-06b",
+          "type": "true_false",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "The dog had a name tag.",
+          "answer": false,
+          "explanation": "„A red collar but no name tag.”",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-06c",
+          "type": "single_choice",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Who called the animal shelter?",
+          "options": [
+            "Leo's mum",
+            "Leo",
+            "the dog's owner",
+            "a bus driver"
+          ],
+          "answer": 0,
+          "explanation": "„His mum called the local animal shelter.”",
+          "lang": "en"
+        },
+        {
+          "id": "pe1-06d",
+          "type": "single_choice",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "How did the owner thank Leo?",
+          "options": [
+            "She invited his family for pizza.",
+            "She gave him money.",
+            "She gave him a puppy.",
+            "She wrote to a newspaper."
+          ],
+          "answer": 0,
+          "explanation": "„She invited Leo and his family for a big homemade pizza.”",
+          "lang": "en"
+        }
+      ],
+      "explanation": "W tekstach narracyjnych śledź kolejność wydarzeń i kto co zrobił.",
+      "lang": "en",
+      "points": 4
+    },
+    {
+      "id": "pe1-07",
+      "type": "fill_gap",
+      "topic": "grammar-en",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Yesterday we ___ to the zoo. It ___ sunny, so we ___ a lot of photos.",
+      "answer": [
+        "went",
+        "was",
+        "took"
+      ],
+      "explanation": "Yesterday → Past Simple: go → went, is → was, take → took.",
+      "lang": "en",
+      "instruction": "Wybierz poprawne formy.",
+      "gaps": [
+        [
+          "went",
+          "go",
+          "goes"
+        ],
+        [
+          "was",
+          "were",
+          "is"
+        ],
+        [
+          "took",
+          "take",
+          "taked"
+        ]
+      ],
+      "points": 3
+    },
+    {
+      "id": "pe1-08",
+      "type": "fill_gap",
+      "topic": "grammar-en",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "I ___ breakfast at home. (nigdy nie jem)",
+      "answer": [
+        [
+          "never eat",
+          "never have"
+        ]
+      ],
+      "explanation": "Przysłówek „never” + czasownik bez -s (I): never eat / never have.",
+      "lang": "en",
+      "instruction": "Uzupełnij zdanie, tłumacząc fragment w nawiasie.",
+      "points": 1
+    },
+    {
+      "id": "pe1-09",
+      "type": "open",
+      "topic": "writing-en",
+      "difficulty": 3,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "You spent last weekend at your grandparents' house. Write an email (50–100 words) to your English friend. Write:\n• where your grandparents live,\n• what you did there,\n• what you liked most and why.",
+      "modelAnswer": "Hi Sam,\nHow are you? Last weekend I visited my grandparents. They live in a small village near the mountains. On Saturday we went for a long walk in the forest and my grandpa showed me how to make a campfire. On Sunday I helped my grandma bake an apple pie. I liked the pie most because it was delicious and we ate it together in the garden!\nWrite soon,\nOla",
+      "points": 4,
+      "explanation": "Punktacja uproszczona: 1 pkt za każdy z 3 punktów polecenia (rozwinięty, nie tylko wspomniany) + 1 pkt za poprawność językową (Past Simple, szyk zdania).",
+      "lang": "en"
+    }
+  ]
+}

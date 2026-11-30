@@ -1,0 +1,1260 @@
+{
+  "id": "g8s1-ang-daily",
+  "grade": 8,
+  "semester": 1,
+  "subject": "english",
+  "order": 3,
+  "title": "Daily life & Present Simple",
+  "theme": "Herbaciane Wzgórze",
+  "minigame": "catch",
+  "topics": {
+    "daily-vocab": "Słownictwo: dzień codzienny",
+    "present-simple": "Present Simple",
+    "adverbs-frequency": "Przysłówki częstotliwości",
+    "listening": "Rozumienie ze słuchu",
+    "functions": "Znajomość funkcji językowych",
+    "reading-en": "Rozumienie tekstów pisanych",
+    "grammar-en": "Środki językowe"
+  },
+  "story": "Na Herbacianym Wzgórzu wszyscy żyją według rytmu dnia: o siódmej wstają, o piątej piją herbatę, a o dziesiątej gaszą światła. Kiedy zrozumiałeś ich zwyczaje i zacząłeś mówić ich językiem, mieszkańcy zaprosili Cię na podwieczorek.\n\nW cukiernicy, zamiast cukru, leżała zwinięta trzecia strona Atlasu. Mapa prowadzi dalej – za wzgórza, tam gdzie ścieżki rozwidlają się na trzy strony. Ciąg dalszy nastąpi…",
+  "card": {
+    "name": "Filiżanka o piątej",
+    "fact": "Szacuje się, że w Wielkiej Brytanii wypija się około 100 milionów filiżanek herbaty dziennie.",
+    "art": "teacup-clock"
+  },
+  "lessons": [
+    {
+      "id": "eng-daily-l1",
+      "type": "regular",
+      "title": "My day",
+      "intro": {
+        "title": "Słownictwo: mój dzień",
+        "text": "W tej lekcji poznasz i powtórzysz czynności dnia codziennego: get up, have breakfast, catch the bus, do homework, go to bed…\nFiszki: najpierw pomyśl, co znaczy słowo, potem odwróć kartę i uczciwie oceń, czy znasz."
+      },
+      "questions": [
+        {
+          "id": "eng-daily-001",
+          "type": "flashcard",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "get up",
+          "back": "wstawać",
+          "explanation": "„Get up” to wstać z łóżka. Uwaga: „wake up” to obudzić się.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-002",
+          "type": "flashcard",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "have breakfast",
+          "back": "jeść śniadanie",
+          "explanation": "Po angielsku „mamy” posiłki: have breakfast, have lunch, have dinner.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-003",
+          "type": "flashcard",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "brush your teeth",
+          "back": "myć zęby",
+          "explanation": "„Brush” to szczotkować – myjemy zęby szczoteczką.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-004",
+          "type": "flashcard",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "go to bed",
+          "back": "iść spać",
+          "explanation": "„Go to bed” – iść do łóżka, położyć się spać.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-005",
+          "type": "match_pairs",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz wyrażenia z tłumaczeniem.",
+          "pairs": [
+            [
+              "do homework",
+              "odrabiać lekcje"
+            ],
+            [
+              "catch the bus",
+              "złapać autobus"
+            ],
+            [
+              "tidy my room",
+              "sprzątać swój pokój"
+            ],
+            [
+              "walk the dog",
+              "wyprowadzać psa"
+            ]
+          ],
+          "explanation": "Zapamiętaj kolokacje: DO homework, CATCH the bus, TIDY your room, WALK the dog.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-006",
+          "type": "single_choice",
+          "topic": "daily-vocab",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "I usually ___ a shower in the morning.",
+          "options": [
+            "take",
+            "make",
+            "do",
+            "go"
+          ],
+          "answer": 0,
+          "explanation": "Mówimy „take a shower” (albo „have a shower”), nie „make” ani „do”.",
+          "lang": "en",
+          "instruction": "Wybierz słowo, które pasuje do zdania."
+        },
+        {
+          "id": "eng-daily-007",
+          "type": "single_choice",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "On Saturdays I ___ my grandparents.",
+          "options": [
+            "visit",
+            "watch",
+            "spend",
+            "wake"
+          ],
+          "answer": 0,
+          "explanation": "„Visit” – odwiedzać. W soboty odwiedzam dziadków.",
+          "lang": "en",
+          "instruction": "Wybierz słowo, które pasuje do zdania."
+        },
+        {
+          "id": "eng-daily-008",
+          "type": "type_answer",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "kolacja",
+          "answer": [
+            "dinner",
+            "supper"
+          ],
+          "explanation": "Kolacja to „dinner” (wieczorny posiłek) lub „supper” (lżejsza kolacja).",
+          "lang": "pl",
+          "instruction": "Przetłumacz na angielski (jedno słowo)."
+        },
+        {
+          "id": "eng-daily-009",
+          "type": "single_choice",
+          "topic": "daily-vocab",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "What time do you ___ home from school?",
+          "options": [
+            "get",
+            "go",
+            "take",
+            "make"
+          ],
+          "answer": 0,
+          "explanation": "„Get home” – dotrzeć do domu. Przed „home” nie ma przyimka „to”.",
+          "lang": "en",
+          "instruction": "Wybierz słowo, które pasuje do zdania."
+        },
+        {
+          "id": "eng-daily-010",
+          "type": "order_words",
+          "topic": "daily-vocab",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ja jem obiad w szkole.",
+          "answer": [
+            "I",
+            "have",
+            "lunch",
+            "at",
+            "school"
+          ],
+          "explanation": "Szyk zdania: podmiot (I) + czasownik (have) + dopełnienie (lunch) + miejsce (at school).",
+          "lang": "pl",
+          "instruction": "Ułóż zdanie po angielsku."
+        },
+        {
+          "id": "eng-daily-011",
+          "type": "flashcard",
+          "topic": "daily-vocab",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "homework",
+          "back": "zadanie domowe, praca domowa",
+          "explanation": "„Homework” jest niepoliczalne: some homework, nie „a homework”.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-daily-l2",
+      "type": "regular",
+      "title": "He plays, she watches",
+      "intro": {
+        "title": "Present Simple – zdania twierdzące",
+        "text": "Present Simple opisuje rzeczy, które robimy regularnie, i stałe fakty.\nI / you / we / they play.\nHe / she / it play-S!\n• -es po -s, -sh, -ch, -x, -o: watches, goes\n• spółgłoska + y → -ies: study → studies\n• have → has"
+      },
+      "questions": [
+        {
+          "id": "eng-daily-012",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "My brother ___ football every Tuesday.",
+          "options": [
+            "plays",
+            "play",
+            "playing",
+            "is play"
+          ],
+          "answer": 0,
+          "explanation": "Brother = he, więc dodajemy -s: plays.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        },
+        {
+          "id": "eng-daily-013",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "They ___ in a small flat.",
+          "options": [
+            "live",
+            "lives",
+            "living",
+            "is live"
+          ],
+          "answer": 0,
+          "explanation": "Z „they” czasownik nie ma końcówki -s.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        },
+        {
+          "id": "eng-daily-014",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "She (watch) ___ TV after dinner.",
+          "answer": [
+            "watches"
+          ],
+          "explanation": "Po -ch dodajemy -es: watch → watches.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie."
+        },
+        {
+          "id": "eng-daily-015",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "He (study) ___ English at school.",
+          "answer": [
+            "studies"
+          ],
+          "explanation": "Spółgłoska + y → -ies: study → studies.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie."
+        },
+        {
+          "id": "eng-daily-016",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "My mum (go) ___ to work by car.",
+          "answer": [
+            "goes"
+          ],
+          "explanation": "Go → goes (po -o dodajemy -es).",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie."
+        },
+        {
+          "id": "eng-daily-017",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Tom (have) ___ two sisters.",
+          "answer": [
+            "has"
+          ],
+          "explanation": "„Have” z he/she/it zmienia się w „has”.",
+          "lang": "en",
+          "instruction": "Wpisz czasownik z nawiasu w poprawnej formie."
+        },
+        {
+          "id": "eng-daily-018",
+          "type": "true_false",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "The shop open at 9 o'clock.",
+          "answer": false,
+          "explanation": "Niepoprawne. The shop = it, więc: The shop opens at 9 o'clock.",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-daily-019",
+          "type": "multiple_choice",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Which sentences are correct?",
+          "options": [
+            "She likes pizza.",
+            "He go to the park.",
+            "We plays chess.",
+            "The cat sleeps a lot.",
+            "I walks home."
+          ],
+          "answer": [
+            0,
+            3
+          ],
+          "explanation": "Poprawne: She likes…, The cat sleeps… Błędy: he go → goes, we plays → play, I walks → walk.",
+          "lang": "en",
+          "instruction": "Zaznacz wszystkie poprawne zdania."
+        },
+        {
+          "id": "eng-daily-020",
+          "type": "fill_gap",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Every morning Anna ___ (wake) up at 7 and ___ (drink) a cup of tea.",
+          "answer": [
+            "wakes",
+            "drinks"
+          ],
+          "explanation": "Anna = she, więc oba czasowniki z -s: wakes, drinks.",
+          "lang": "en",
+          "instruction": "Uzupełnij luki czasownikami z nawiasów."
+        },
+        {
+          "id": "eng-daily-021",
+          "type": "order_words",
+          "topic": "present-simple",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Mój tata naprawia rowery.",
+          "answer": [
+            "My",
+            "dad",
+            "repairs",
+            "bikes"
+          ],
+          "explanation": "Dad = he, więc „repairs” z -s. Forma „repair” to pułapka.",
+          "lang": "pl",
+          "instruction": "Ułóż zdanie po angielsku. Uwaga: jedno słowo jest zbędne.",
+          "words": [
+            "repair"
+          ]
+        },
+        {
+          "id": "eng-daily-022",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Water ___ at 100 degrees Celsius.",
+          "options": [
+            "boils",
+            "boil",
+            "is boiling",
+            "boiling"
+          ],
+          "answer": 0,
+          "explanation": "Present Simple opisuje też fakty naukowe. Water = it → boils.",
+          "lang": "en",
+          "instruction": "Wybierz poprawną formę."
+        }
+      ]
+    },
+    {
+      "id": "eng-daily-l3",
+      "type": "regular",
+      "title": "Do you? Does she?",
+      "intro": {
+        "title": "Pytania i przeczenia",
+        "text": "Pytania: Do I/you/we/they…? Does he/she/it…?\nPrzeczenia: don't / doesn't + czasownik BEZ -s.\nShe doesn't like milk. (nie: doesn't likes)\nKrótkie odpowiedzi: Yes, she does. / No, they don't."
+      },
+      "questions": [
+        {
+          "id": "eng-daily-023",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "___ you like chocolate?",
+          "options": [
+            "Do",
+            "Does",
+            "Are",
+            "Is"
+          ],
+          "answer": 0,
+          "explanation": "Z „you” pytamy przez „Do”.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-daily-024",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "___ your sister speak French?",
+          "options": [
+            "Does",
+            "Do",
+            "Is",
+            "Has"
+          ],
+          "answer": 0,
+          "explanation": "Your sister = she, więc „Does”.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-daily-025",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "He ___ eat meat.",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't",
+            "not"
+          ],
+          "answer": 0,
+          "explanation": "He → doesn't + czasownik bez -s.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-daily-026",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "We ___ go to school on Sundays.",
+          "answer": [
+            "don't",
+            "do not"
+          ],
+          "explanation": "We → don't.",
+          "lang": "en",
+          "instruction": "Uzupełnij przeczeniem (don't albo doesn't)."
+        },
+        {
+          "id": "eng-daily-027",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "My cat ___ like water.",
+          "answer": [
+            "doesn't",
+            "does not"
+          ],
+          "explanation": "My cat = it → doesn't.",
+          "lang": "en",
+          "instruction": "Uzupełnij przeczeniem (don't albo doesn't)."
+        },
+        {
+          "id": "eng-daily-028",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Does she play the piano? – Yes, she ___.",
+          "options": [
+            "does",
+            "do",
+            "plays",
+            "is"
+          ],
+          "answer": 0,
+          "explanation": "Krótka odpowiedź powtarza operator: Does she…? – Yes, she does.",
+          "lang": "en",
+          "instruction": "Wybierz krótką odpowiedź."
+        },
+        {
+          "id": "eng-daily-029",
+          "type": "order_words",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Gdzie mieszka twój kolega?",
+          "answer": [
+            "Where",
+            "does",
+            "your",
+            "friend",
+            "live?"
+          ],
+          "explanation": "Szyk pytania: Where + does + podmiot + czasownik bez -s.",
+          "lang": "pl",
+          "instruction": "Ułóż pytanie po angielsku."
+        },
+        {
+          "id": "eng-daily-030",
+          "type": "true_false",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Does he works in a bank?",
+          "answer": false,
+          "explanation": "Niepoprawne. Po „does” czasownik jest bez -s: Does he work in a bank?",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-daily-031",
+          "type": "fill_gap",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "___ they play tennis? – No, they ___.",
+          "answer": [
+            "Do",
+            "don't"
+          ],
+          "explanation": "They → Do… ? – No, they don't.",
+          "lang": "en",
+          "instruction": "Wybierz właściwe słowa.",
+          "gaps": [
+            [
+              "Do",
+              "Does"
+            ],
+            [
+              "don't",
+              "doesn't"
+            ]
+          ]
+        },
+        {
+          "id": "eng-daily-032",
+          "type": "single_choice",
+          "topic": "present-simple",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "What time ___ the film start?",
+          "options": [
+            "does",
+            "do",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explanation": "The film = it → does.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne słowo."
+        },
+        {
+          "id": "eng-daily-033",
+          "type": "type_answer",
+          "topic": "present-simple",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "She drinks coffee.",
+          "answer": [
+            "She doesn't drink coffee",
+            "She does not drink coffee"
+          ],
+          "explanation": "Przeczenie: She doesn't drink coffee. „Drinks” traci -s, bo -s przechodzi na „does”.",
+          "lang": "en",
+          "instruction": "Zamień zdanie na przeczenie. Wpisz całe zdanie."
+        }
+      ]
+    },
+    {
+      "id": "eng-daily-l4",
+      "type": "regular",
+      "title": "How often?",
+      "intro": {
+        "title": "Przysłówki częstotliwości",
+        "text": "always (zawsze) – usually (zwykle) – often (często) – sometimes (czasami) – rarely (rzadko) – never (nigdy).\nStawiamy je PRZED czasownikiem: I often read.\nale PO czasowniku „be”: She is often tired.\nW zadaniu ze słuchania nagranie odtworzysz najwyżej dwa razy – jak na egzaminie."
+      },
+      "questions": [
+        {
+          "id": "eng-daily-034",
+          "type": "single_choice",
+          "topic": "adverbs-frequency",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ania loves sport. She ___ goes jogging – every single day!",
+          "options": [
+            "always",
+            "never",
+            "rarely",
+            "sometimes"
+          ],
+          "answer": 0,
+          "explanation": "„Every single day” – codziennie, czyli „always”.",
+          "lang": "en",
+          "instruction": "Wybierz pasujący przysłówek."
+        },
+        {
+          "id": "eng-daily-035",
+          "type": "order_words",
+          "topic": "adverbs-frequency",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "On zwykle je śniadanie o 7.",
+          "answer": [
+            "He",
+            "usually",
+            "has",
+            "breakfast",
+            "at",
+            "7"
+          ],
+          "explanation": "Przysłówek „usually” stoi przed czasownikiem „has”.",
+          "lang": "pl",
+          "instruction": "Ułóż zdanie po angielsku."
+        },
+        {
+          "id": "eng-daily-036",
+          "type": "single_choice",
+          "topic": "adverbs-frequency",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "She is often tired.",
+            "She often is tired.",
+            "Often she tired is.",
+            "She is tired often always."
+          ],
+          "answer": 0,
+          "explanation": "Z czasownikiem „be” przysłówek stoi PO nim: is often.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne zdanie."
+        },
+        {
+          "id": "eng-daily-037",
+          "type": "match_pairs",
+          "topic": "adverbs-frequency",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz przysłówki z tłumaczeniem.",
+          "pairs": [
+            [
+              "always",
+              "zawsze"
+            ],
+            [
+              "usually",
+              "zwykle"
+            ],
+            [
+              "sometimes",
+              "czasami"
+            ],
+            [
+              "never",
+              "nigdy"
+            ]
+          ],
+          "explanation": "Od najczęściej: always, usually, often, sometimes, rarely, never.",
+          "lang": "en"
+        },
+        {
+          "id": "eng-daily-038",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "How often do you go swimming? – ___",
+          "options": [
+            "Twice a week.",
+            "5 o'clock.",
+            "In the pool.",
+            "Yes, I do."
+          ],
+          "answer": 0,
+          "explanation": "Na „How often?” odpowiadamy, jak często: twice a week (dwa razy w tygodniu).",
+          "lang": "en",
+          "instruction": "Wybierz właściwą odpowiedź."
+        },
+        {
+          "id": "eng-daily-039",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Posłuchaj, jak Tom opowiada o swoim dniu, i odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi, I'm Tom. I get up at half past six every day. I have breakfast with my sister, and then we walk to school. School starts at eight. After school I usually play basketball, but on Fridays I have a guitar lesson. I never go to bed before ten.",
+            "lang": "en"
+          },
+          "questions": [
+            {
+              "id": "eng-daily-039a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What time does Tom get up?",
+              "options": [
+                "6:30",
+                "7:30",
+                "6:00",
+                "8:00"
+              ],
+              "answer": 0,
+              "explanation": "„Half past six” = 6:30.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-039b",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Tom goes to school by bus.",
+              "answer": false,
+              "explanation": "Tom mówi: „we walk to school” – chodzi pieszo.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-039c",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What does Tom do on Fridays?",
+              "options": [
+                "He has a guitar lesson.",
+                "He plays basketball.",
+                "He visits his sister.",
+                "He goes to bed early."
+              ],
+              "answer": 0,
+              "explanation": "„On Fridays I have a guitar lesson.”",
+              "lang": "en"
+            }
+          ],
+          "explanation": "Słuchaj słów-kluczy: godzin, dni tygodnia i czasowników.",
+          "points": 3
+        },
+        {
+          "id": "eng-daily-040",
+          "type": "type_answer",
+          "topic": "adverbs-frequency",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "rzadko",
+          "answer": [
+            "rarely",
+            "seldom"
+          ],
+          "explanation": "„Rzadko” to „rarely” (lub „seldom”).",
+          "lang": "pl",
+          "instruction": "Przetłumacz na angielski (jedno słowo)."
+        },
+        {
+          "id": "eng-daily-041",
+          "type": "true_false",
+          "topic": "adverbs-frequency",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "I go never to the cinema.",
+          "answer": false,
+          "explanation": "Niepoprawne. Przysłówek stoi przed czasownikiem: I never go to the cinema.",
+          "lang": "en",
+          "instruction": "Czy to zdanie jest poprawne gramatycznie?"
+        },
+        {
+          "id": "eng-daily-042",
+          "type": "single_choice",
+          "topic": "adverbs-frequency",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "We ___ have pizza on Fridays – it's our family tradition!",
+          "options": [
+            "usually",
+            "never",
+            "rarely",
+            "hardly ever"
+          ],
+          "answer": 0,
+          "explanation": "Tradycja = robimy to regularnie, więc „usually”. Pozostałe znaczą „nigdy” lub „rzadko”.",
+          "lang": "en",
+          "instruction": "Wybierz pasujący przysłówek."
+        },
+        {
+          "id": "eng-daily-043",
+          "type": "fill_gap",
+          "topic": "adverbs-frequency",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "My dad ___ reads the news in the morning. (zawsze)",
+          "answer": [
+            "always"
+          ],
+          "explanation": "„Zawsze” = always.",
+          "lang": "en",
+          "instruction": "Uzupełnij lukę po angielsku."
+        }
+      ]
+    },
+    {
+      "id": "eng-daily-l5",
+      "type": "regular",
+      "title": "Emails & reactions",
+      "length": 5,
+      "intro": {
+        "title": "Czytanie i reakcje",
+        "text": "Na egzaminie sprawdzane jest rozumienie tekstów (np. e-maili, ogłoszeń) i reagowanie w typowych sytuacjach: przeprosiny, propozycje, pytania o częstotliwość.\nCzytaj uważnie – tekst cały czas jest widoczny obok pytań."
+      },
+      "questions": [
+        {
+          "id": "eng-daily-044",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Przeczytaj e-mail i odpowiedz na pytania.",
+          "textTitle": "From: Emma",
+          "text": "Hi Kasia,\n\nThanks for your email! Let me tell you about my week. I live in a small town near the sea, so I go to school by bike. Lessons start at 8:30 and finish at 3 p.m. On Mondays and Wednesdays I have swimming practice after school. My favourite day is Thursday because we have art and I love painting.\n\nAt the weekend I help my parents in our café – I serve drinks and sometimes I bake cookies. What about you? What do you do after school?\n\nLove,\nEmma",
+          "questions": [
+            {
+              "id": "eng-daily-044a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "How does Emma get to school?",
+              "options": [
+                "by bike",
+                "on foot",
+                "by bus",
+                "by car"
+              ],
+              "answer": 0,
+              "explanation": "„I go to school by bike.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-044b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Emma has swimming practice three times a week.",
+              "answer": false,
+              "explanation": "Tylko w poniedziałki i środy – dwa razy w tygodniu.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-044c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Why does Emma like Thursdays?",
+              "options": [
+                "She has art lessons.",
+                "She doesn't have school.",
+                "She works in the café.",
+                "She goes swimming."
+              ],
+              "answer": 0,
+              "explanation": "„My favourite day is Thursday because we have art.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-044d",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What is the main purpose of the email?",
+              "options": [
+                "to describe her weekly routine",
+                "to invite Kasia to the café",
+                "to say sorry",
+                "to ask for help with homework"
+              ],
+              "answer": 0,
+              "explanation": "Emma opisuje swój zwykły tydzień – to jej rutyna.",
+              "lang": "en"
+            }
+          ],
+          "explanation": "Szukaj w tekście dowodów – nie zgaduj.",
+          "lang": "en",
+          "points": 4
+        },
+        {
+          "id": "eng-daily-045",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "A: How often do you go to the cinema?\nB: ___",
+          "options": [
+            "About once a month.",
+            "I go to the cinema.",
+            "Yes, I like it.",
+            "It's in the city centre."
+          ],
+          "answer": 0,
+          "explanation": "Pytanie „How often?” dotyczy częstotliwości: about once a month.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        },
+        {
+          "id": "eng-daily-046",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "A: Would you like a cup of tea?\nB: ___",
+          "options": [
+            "Yes, please.",
+            "Yes, I would like.",
+            "No, I don't drink.",
+            "Thank you, me too."
+          ],
+          "answer": 0,
+          "explanation": "Na propozycję odpowiadamy „Yes, please” lub „No, thank you”.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        },
+        {
+          "id": "eng-daily-047",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jak zapytasz kolegę po angielsku, o której zwykle wstaje?",
+          "options": [
+            "What time do you usually get up?",
+            "What time are you usually get up?",
+            "When you get up usually?",
+            "What hour do you get up usually?"
+          ],
+          "answer": 0,
+          "explanation": "Szyk: What time + do + you + usually + get up?",
+          "lang": "pl"
+        },
+        {
+          "id": "eng-daily-048",
+          "type": "single_choice",
+          "topic": "functions",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "A: I'm sorry I'm late.\nB: ___",
+          "options": [
+            "No problem.",
+            "You're welcome.",
+            "Nice to meet you.",
+            "Me too."
+          ],
+          "answer": 0,
+          "explanation": "Na przeprosiny reagujemy: No problem / That's OK. „You're welcome” to odpowiedź na „Thank you”.",
+          "lang": "en",
+          "instruction": "Wybierz właściwą reakcję."
+        },
+        {
+          "id": "eng-daily-049",
+          "type": "match_pairs",
+          "topic": "functions",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz pytania z odpowiedziami.",
+          "pairs": [
+            [
+              "Where do you live?",
+              "In Gdańsk."
+            ],
+            [
+              "What do you do?",
+              "I'm a student."
+            ],
+            [
+              "How do you get to school?",
+              "By tram."
+            ],
+            [
+              "When do you finish school?",
+              "At 2:30."
+            ]
+          ],
+          "explanation": "Where – gdzie, What do you do – czym się zajmujesz, How – jak, When – kiedy.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "eng-daily-l6",
+      "type": "exam",
+      "title": "Exam tasks",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w formacie egzaminu ósmoklasisty z angielskiego: rozumienie ze słuchu (nagranie najwyżej 2 razy), rozumienie tekstu pisanego i środki językowe."
+      },
+      "questions": [
+        {
+          "id": "eng-daily-050",
+          "type": "listening",
+          "topic": "listening",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Usłyszysz rozmowę dwóch przyjaciół. Odpowiedz na pytania.",
+          "audio": {
+            "text": "Hi Max! Are you free on Saturday? ... Hmm, in the morning I help my dad in the garden. ... What about the afternoon? There's a new comedy at the cinema at four. ... Sounds great! But I have a piano lesson at three. It finishes at half past three. ... Perfect! So let's meet at the cinema at a quarter to four. ... OK, see you there!",
+            "lang": "en"
+          },
+          "questions": [
+            {
+              "id": "eng-daily-050a",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What does Max do on Saturday morning?",
+              "options": [
+                "He helps in the garden.",
+                "He has a piano lesson.",
+                "He goes to the cinema.",
+                "He meets a friend."
+              ],
+              "answer": 0,
+              "explanation": "„In the morning I help my dad in the garden.”",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-050b",
+              "type": "single_choice",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What time does the film start?",
+              "options": [
+                "at 4:00",
+                "at 3:00",
+                "at 3:30",
+                "at 3:45"
+              ],
+              "answer": 0,
+              "explanation": "„There's a new comedy at the cinema at four.” Pozostałe godziny to lekcja pianina i spotkanie.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-050c",
+              "type": "true_false",
+              "topic": "listening",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Max and his friend are going to meet at the cinema at 3:45.",
+              "answer": true,
+              "explanation": "„A quarter to four” = 3:45.",
+              "lang": "en"
+            }
+          ],
+          "explanation": "W nagraniu pada kilka godzin – zapisuj je na marginesie i sprawdzaj, czego dotyczą.",
+          "points": 3
+        },
+        {
+          "id": "eng-daily-051",
+          "type": "reading",
+          "topic": "reading-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Przeczytaj ogłoszenie i wykonaj zadania.",
+          "textTitle": "SUMMER SPORTS CLUB",
+          "text": "Do you like being active? Join our club for teenagers aged 12–16!\n\n• Football: Mondays and Thursdays, 4–6 p.m.\n• Climbing wall: Wednesdays, 5–7 p.m. (bring your own trainers)\n• Yoga: Saturdays, 10–11 a.m.\n\nMembership: £20 per month. The first week is free!\nSign up at the reception or on our website.",
+          "questions": [
+            {
+              "id": "eng-daily-051a",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "This text is…",
+              "options": [
+                "an advertisement",
+                "a letter of complaint",
+                "a story",
+                "a birthday invitation"
+              ],
+              "answer": 0,
+              "explanation": "Tekst zachęca do zapisania się do klubu – to ogłoszenie/reklama.",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-051b",
+              "type": "true_false",
+              "topic": "reading-en",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Football practice is twice a week.",
+                  "answer": true
+                },
+                {
+                  "text": "You must pay for the first week.",
+                  "answer": false
+                }
+              ],
+              "explanation": "Piłka nożna jest w poniedziałki i czwartki. Pierwszy tydzień jest darmowy („free”).",
+              "lang": "en"
+            },
+            {
+              "id": "eng-daily-051c",
+              "type": "single_choice",
+              "topic": "reading-en",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "What should you bring to the climbing wall?",
+              "options": [
+                "trainers",
+                "a ball",
+                "a yoga mat",
+                "£20"
+              ],
+              "answer": 0,
+              "explanation": "„Bring your own trainers.”",
+              "lang": "en"
+            }
+          ],
+          "explanation": "W ogłoszeniach liczą się szczegóły: dni, godziny, ceny, warunki.",
+          "lang": "en",
+          "points": 4
+        },
+        {
+          "id": "eng-daily-052",
+          "type": "fill_gap",
+          "topic": "grammar-en",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "My cousin ___ in London. He ___ to work by underground, but he ___ like the crowds.",
+          "answer": [
+            "lives",
+            "goes",
+            "doesn't"
+          ],
+          "explanation": "He → lives, goes (z -s), a przeczenie: doesn't like.",
+          "lang": "en",
+          "instruction": "Wybierz poprawne formy, aby uzyskać logiczny i poprawny tekst.",
+          "gaps": [
+            [
+              "lives",
+              "live",
+              "living"
+            ],
+            [
+              "goes",
+              "go",
+              "is going"
+            ],
+            [
+              "doesn't",
+              "don't",
+              "isn't"
+            ]
+          ],
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

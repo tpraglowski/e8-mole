@@ -1,0 +1,307 @@
+{
+  "id": "practice-polish-1",
+  "subject": "polish",
+  "grade": 8,
+  "semester": 2,
+  "title": "Język polski – arkusz próbny 1 (skrócony)",
+  "timeLimitMin": 60,
+  "topics": {
+    "reading-lit": "Czytanie tekstu literackiego",
+    "reading-info": "Czytanie tekstu nieliterackiego",
+    "grammar": "Gramatyka i ortografia",
+    "idioms": "Frazeologia",
+    "literary-terms": "Pojęcia literackie",
+    "writing": "Wypowiedź pisemna"
+  },
+  "tasks": [
+    {
+      "id": "pp1-01",
+      "type": "reading",
+      "topic": "reading-lit",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "textTitle": "Zegarmistrz",
+      "text": "Pan Kazimierz od czterdziestu lat naprawiał zegary w małym warsztacie przy rynku. Ludzie mówili, że potrafi „usłyszeć”, co dolega każdemu mechanizmowi. Pewnego dnia do warsztatu weszła dziewczynka z kieszonkowym zegarkiem dziadka.\n– Stoi od dawna – powiedziała cicho. – Mama mówi, że to już tylko pamiątka.\nZegarmistrz otworzył kopertę, długo patrzył w maleńkie kółka, a potem uśmiechnął się pod wąsem.\n– Zegarek nie jest zepsuty. On po prostu czeka, aż ktoś znów zacznie go nakręcać – codziennie, o tej samej porze. Pamiątki też trzeba czasem nakręcać, wiesz?\nDziewczynka wyszła z warsztatu, ściskając zegarek tak, jakby był żywym ptakiem.",
+      "questions": [
+        {
+          "id": "pp1-01a",
+          "type": "single_choice",
+          "topic": "reading-lit",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Dlaczego dziewczynka przyszła do warsztatu?",
+          "options": [
+            "Zegarek dziadka przestał chodzić.",
+            "Chciała kupić nowy zegarek.",
+            "Chciała zostać zegarmistrzem.",
+            "Zgubiła zegarek dziadka."
+          ],
+          "answer": 0,
+          "explanation": "Dziewczynka mówi: „Stoi od dawna”."
+        },
+        {
+          "id": "pp1-01b",
+          "type": "single_choice",
+          "topic": "reading-lit",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Co oznaczają słowa zegarmistrza „Pamiątki też trzeba czasem nakręcać”?",
+          "options": [
+            "O pamięci o bliskich trzeba dbać – wracać do niej i ją pielęgnować.",
+            "Stare przedmioty trzeba często naprawiać.",
+            "Pamiątki należy sprzedawać.",
+            "Zegarki są ważniejsze niż ludzie."
+          ],
+          "answer": 0,
+          "explanation": "To przenośnia: pamięć o dziadku „ożywa”, gdy o nią dbamy."
+        },
+        {
+          "id": "pp1-01c",
+          "type": "single_choice",
+          "topic": "reading-lit",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "W zdaniu „ściskając zegarek tak, jakby był żywym ptakiem” zastosowano",
+          "options": [
+            "porównanie",
+            "epitet",
+            "wyraz dźwiękonaśladowczy",
+            "pytanie retoryczne"
+          ],
+          "answer": 0,
+          "explanation": "Porównanie łączy dwie rzeczy słowami „jak”, „jakby”, „niczym”."
+        },
+        {
+          "id": "pp1-01d",
+          "type": "true_false",
+          "topic": "reading-lit",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+          "statements": [
+            {
+              "text": "Zegarmistrz pracował w warsztacie od czterdziestu lat.",
+              "answer": true
+            },
+            {
+              "text": "Zegarmistrz musiał wymienić w zegarku wiele części.",
+              "answer": false
+            }
+          ],
+          "explanation": "Zegarek „nie jest zepsuty” – wystarczy go nakręcać."
+        }
+      ],
+      "explanation": "Pytania o przenośnie sprawdzają, czy rozumiesz sens, a nie tylko słowa.",
+      "points": 4
+    },
+    {
+      "id": "pp1-02",
+      "type": "reading",
+      "topic": "reading-info",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "textTitle": "Czy czytanie z ekranu to też czytanie?",
+      "text": "Coraz więcej nastolatków czyta na telefonach i tabletach. Badacze zauważają, że tekst na ekranie często „przelatujemy” wzrokiem: skaczemy po nagłówkach i pogrubieniach, szukając najważniejszych informacji. To przydatna umiejętność, gdy chcemy szybko coś sprawdzić.\n\nGorzej, gdy trzeba zrozumieć dłuższy, trudniejszy tekst. Wtedy lepiej sprawdza się powolne, uważne czytanie – na papierze albo na ekranie, ale bez powiadomień i przeskakiwania między aplikacjami. Nie chodzi więc o to, CZYM czytamy, ale JAK czytamy.",
+      "questions": [
+        {
+          "id": "pp1-02a",
+          "type": "single_choice",
+          "topic": "reading-info",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Jaki jest główny wniosek autora?",
+          "options": [
+            "Najważniejszy jest sposób czytania, a nie urządzenie.",
+            "Czytanie z ekranu jest szkodliwe.",
+            "Należy czytać tylko książki papierowe.",
+            "Nastolatki w ogóle nie czytają."
+          ],
+          "answer": 0,
+          "explanation": "Ostatnie zdanie: „Nie chodzi więc o to, CZYM czytamy, ale JAK czytamy”."
+        },
+        {
+          "id": "pp1-02b",
+          "type": "true_false",
+          "topic": "reading-info",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Oceń prawdziwość zdań.",
+          "statements": [
+            {
+              "text": "Według tekstu szybkie przeglądanie tekstu może być przydatne.",
+              "answer": true
+            },
+            {
+              "text": "Autor radzi, by trudne teksty czytać z włączonymi powiadomieniami.",
+              "answer": false
+            }
+          ],
+          "explanation": "Szybkie przeglądanie jest „przydatną umiejętnością”, a trudne teksty lepiej czytać „bez powiadomień”."
+        },
+        {
+          "id": "pp1-02c",
+          "type": "single_choice",
+          "topic": "reading-info",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Tekst ma charakter",
+          "options": [
+            "informacyjno-publicystyczny",
+            "baśniowy",
+            "liryczny",
+            "dramatyczny"
+          ],
+          "answer": 0,
+          "explanation": "Tekst przekazuje informacje i opinię autora – to tekst publicystyczny, nieliteracki."
+        },
+        {
+          "id": "pp1-02d",
+          "type": "single_choice",
+          "topic": "reading-info",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 2,
+          "prompt": "Słowo „przelatujemy” zostało ujęte w cudzysłów, ponieważ",
+          "options": [
+            "jest użyte w znaczeniu przenośnym",
+            "jest cytatem z wiersza",
+            "jest błędem ortograficznym",
+            "to nazwa własna"
+          ],
+          "answer": 0,
+          "explanation": "Nie latamy dosłownie – chodzi o szybkie przebieganie wzrokiem."
+        }
+      ],
+      "explanation": "Szukaj zdania, które podsumowuje cały tekst – zwykle jest na początku lub na końcu.",
+      "points": 4
+    },
+    {
+      "id": "pp1-03",
+      "type": "single_choice",
+      "topic": "grammar",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "W którym zdaniu występuje orzeczenie imienne?",
+      "options": [
+        "Las był cichy i ciemny.",
+        "Dzieci biegły do szkoły.",
+        "Wiatr szumiał w koronach drzew.",
+        "Zosia otworzyła drzwi."
+      ],
+      "answer": 0,
+      "explanation": "Orzeczenie imienne = łącznik (być, zostać…) + orzecznik: „był cichy”.",
+      "points": 1
+    },
+    {
+      "id": "pp1-04",
+      "type": "single_choice",
+      "topic": "grammar",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Które słowo jest zapisane poprawnie?",
+      "options": [
+        "żółw",
+        "rzółw",
+        "żułw",
+        "rzułw"
+      ],
+      "answer": 0,
+      "explanation": "W słowie „żółw” zarówno „ż”, jak i „ó” są niewymienne – tę pisownię trzeba zapamiętać.",
+      "points": 1
+    },
+    {
+      "id": "pp1-05",
+      "type": "single_choice",
+      "topic": "grammar",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Wskaż zdanie złożone podrzędnie.",
+      "options": [
+        "Wiem, że jutro będzie padać.",
+        "Padało i wiało.",
+        "Był zimny, ale słoneczny dzień.",
+        "Przyszedł, zobaczył, zwyciężył."
+      ],
+      "answer": 0,
+      "explanation": "Zdanie „że jutro będzie padać” odpowiada na pytanie „co wiem?” – jest podrzędne wobec „wiem”.",
+      "points": 1
+    },
+    {
+      "id": "pp1-06",
+      "type": "true_false",
+      "topic": "grammar",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Oceń prawdziwość zdań.",
+      "statements": [
+        {
+          "text": "„Szybko” to przysłówek.",
+          "answer": true
+        },
+        {
+          "text": "„Biegać” to przymiotnik.",
+          "answer": false
+        }
+      ],
+      "explanation": "„Szybko” odpowiada na pytanie „jak?” – przysłówek. „Biegać” to czasownik.",
+      "points": 1
+    },
+    {
+      "id": "pp1-07",
+      "type": "single_choice",
+      "topic": "idioms",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Związek frazeologiczny „mieć węża w kieszeni” oznacza",
+      "options": [
+        "być skąpym",
+        "bać się zwierząt",
+        "być bogatym",
+        "mieć tajemnicę"
+      ],
+      "answer": 0,
+      "explanation": "Kto „ma węża w kieszeni”, nie lubi wydawać pieniędzy – jest skąpy.",
+      "points": 1
+    },
+    {
+      "id": "pp1-08",
+      "type": "open",
+      "topic": "literary-terms",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Wyjaśnij w 2–3 zdaniach, czym różni się bohater dynamiczny od statycznego. Podaj przykład bohatera dynamicznego z dowolnej lektury.",
+      "modelAnswer": "Bohater dynamiczny zmienia się pod wpływem wydarzeń (np. zmienia poglądy, postawę, charakter), a bohater statyczny przez cały utwór pozostaje taki sam. Przykładem bohatera dynamicznego jest Ebenezer Scrooge z „Opowieści wigilijnej” – ze skąpca staje się hojnym i życzliwym człowiekiem.",
+      "points": 2,
+      "explanation": "1 pkt – poprawne wyjaśnienie różnicy, 1 pkt – trafny przykład z lektury z krótkim uzasadnieniem."
+    },
+    {
+      "id": "pp1-09",
+      "type": "open",
+      "topic": "writing",
+      "difficulty": 3,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Napisz opowiadanie (co najmniej 150 słów) o wyprawie do niezwykłego miejsca. Zadbaj o trójdzielną kompozycję (wstęp, rozwinięcie, zakończenie) i wprowadź dialog.",
+      "modelAnswer": "Na co zwrócić uwagę (porównaj ze swoim tekstem):\n• Wstęp: kto, gdzie, kiedy – np. bohater znajduje w bibliotece mapę z zaznaczonym przejściem.\n• Rozwinięcie: kolejne wydarzenia, punkt kulminacyjny (np. przejście znika, bohater musi rozwiązać zagadkę).\n• Dialog: co najmniej 2–3 kwestie zapisane poprawnie (myślnik, nowa linijka).\n• Zakończenie: rozwiązanie akcji i refleksja bohatera.\n• Język: różnorodne słownictwo, opisy, akapity, poprawna ortografia i interpunkcja.",
+      "points": 6,
+      "explanation": "Punktacja uproszczona: 2 pkt – zgodność z formą i tematem, 1 pkt – trójdzielna kompozycja i akapity, 1 pkt – dialog, 1 pkt – bogaty język, 1 pkt – poprawność językowa i ortograficzna."
+    }
+  ]
+}

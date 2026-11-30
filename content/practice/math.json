@@ -1,0 +1,321 @@
+{
+  "id": "practice-math-1",
+  "subject": "math",
+  "grade": 8,
+  "semester": 2,
+  "title": "Matematyka – arkusz próbny 1 (skrócony)",
+  "timeLimitMin": 50,
+  "topics": {
+    "powers": "Potęgi i pierwiastki",
+    "percent": "Procenty",
+    "equations": "Wyrażenia i równania",
+    "geometry": "Geometria",
+    "statistics": "Statystyka",
+    "fractions": "Ułamki",
+    "reasoning": "Rozumowanie i uzasadnianie"
+  },
+  "tasks": [
+    {
+      "id": "pm1-01",
+      "type": "single_choice",
+      "topic": "powers",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Liczba 2⁵ · 2³ jest równa",
+      "options": [
+        "2⁸",
+        "2¹⁵",
+        "4⁸",
+        "4¹⁵"
+      ],
+      "answer": 0,
+      "explanation": "Przy mnożeniu potęg o tej samej podstawie dodajemy wykładniki: 5 + 3 = 8.",
+      "points": 1
+    },
+    {
+      "id": "pm1-02",
+      "type": "true_false",
+      "topic": "powers",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Oceń prawdziwość zdań.",
+      "statements": [
+        {
+          "text": "Liczba 0,(3) jest równa 1/3.",
+          "answer": true
+        },
+        {
+          "text": "√49 + √1 = √50",
+          "answer": false
+        }
+      ],
+      "explanation": "0,(3) = 1/3 – prawda. √49 + √1 = 7 + 1 = 8, a √50 ≈ 7,07 – fałsz.",
+      "points": 1
+    },
+    {
+      "id": "pm1-03",
+      "type": "single_choice",
+      "topic": "percent",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Kurtka kosztowała 200 zł. Po obniżce o 15% kosztuje",
+      "options": [
+        "170 zł",
+        "185 zł",
+        "150 zł",
+        "30 zł"
+      ],
+      "answer": 0,
+      "explanation": "15% z 200 zł = 30 zł, 200 − 30 = 170 zł.",
+      "points": 1
+    },
+    {
+      "id": "pm1-04",
+      "type": "single_choice",
+      "topic": "equations",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Rozwiązaniem równania 3x − 7 = 11 jest liczba",
+      "options": [
+        "6",
+        "4/3",
+        "18",
+        "−6"
+      ],
+      "answer": 0,
+      "explanation": "3x = 18, więc x = 6.",
+      "points": 1
+    },
+    {
+      "id": "pm1-05",
+      "type": "single_choice",
+      "topic": "geometry",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Każdy kąt wewnętrzny trójkąta równobocznego ma miarę",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "180°"
+      ],
+      "answer": 0,
+      "explanation": "Suma kątów trójkąta to 180°, a wszystkie trzy kąty są równe: 180° : 3 = 60°.",
+      "points": 1
+    },
+    {
+      "id": "pm1-06",
+      "type": "single_choice",
+      "topic": "statistics",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Średnia arytmetyczna liczb 4, 7, 9, 12 jest równa",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "(4 + 7 + 9 + 12) : 4 = 32 : 4 = 8.",
+      "points": 1
+    },
+    {
+      "id": "pm1-07",
+      "type": "true_false",
+      "topic": "geometry",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Kwadrat ma bok długości 6 cm. Oceń prawdziwość zdań.",
+      "statements": [
+        {
+          "text": "Pole tego kwadratu jest równe 36 cm².",
+          "answer": true
+        },
+        {
+          "text": "Obwód tego kwadratu jest równy 36 cm.",
+          "answer": false
+        }
+      ],
+      "explanation": "Pole: 6 · 6 = 36 cm². Obwód: 4 · 6 = 24 cm.",
+      "points": 1
+    },
+    {
+      "id": "pm1-08",
+      "type": "single_choice",
+      "topic": "equations",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Wyrażenie 2(x + 3) − x jest równe",
+      "options": [
+        "x + 6",
+        "x + 3",
+        "3x + 6",
+        "2x + 6"
+      ],
+      "answer": 0,
+      "explanation": "2x + 6 − x = x + 6.",
+      "points": 1
+    },
+    {
+      "id": "pm1-09",
+      "type": "single_choice",
+      "topic": "geometry",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Przyprostokątne trójkąta prostokątnego mają długości 6 i 8. Przeciwprostokątna ma długość",
+      "options": [
+        "10",
+        "14",
+        "48",
+        "√28"
+      ],
+      "answer": 0,
+      "explanation": "Twierdzenie Pitagorasa: 6² + 8² = 36 + 64 = 100, √100 = 10.",
+      "points": 1
+    },
+    {
+      "id": "pm1-10",
+      "type": "single_choice",
+      "topic": "powers",
+      "difficulty": 1,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Liczba 3,5 · 10⁴ jest równa",
+      "options": [
+        "35 000",
+        "3 500",
+        "350 000",
+        "0,00035"
+      ],
+      "answer": 0,
+      "explanation": "Mnożenie przez 10⁴ przesuwa przecinek o 4 miejsca w prawo: 35 000.",
+      "points": 1
+    },
+    {
+      "id": "pm1-11",
+      "type": "type_answer",
+      "topic": "fractions",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Oblicz wartość wyrażenia 1/2 + 1/3 · 3/4.",
+      "answer": [
+        "3/4"
+      ],
+      "explanation": "Najpierw mnożenie: 1/3 · 3/4 = 1/4. Potem 1/2 + 1/4 = 3/4.",
+      "numeric": true,
+      "points": 1
+    },
+    {
+      "id": "pm1-12",
+      "type": "word_problem",
+      "topic": "percent",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Rower kosztował 1200 zł. Najpierw jego cenę podniesiono o 10%, a potem nową cenę obniżono o 10%.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ile kosztował rower po podwyżce?",
+          "answer": "1320",
+          "unit": "zł"
+        },
+        {
+          "label": "b",
+          "prompt": "Ile kosztował rower po obniżce?",
+          "answer": "1188",
+          "unit": "zł"
+        }
+      ],
+      "steps": [
+        "Podwyżka: 1200 · 1,1 = 1320 zł.",
+        "Obniżka liczona od nowej ceny: 1320 · 0,9 = 1188 zł.",
+        "Cena końcowa jest niższa od początkowej, bo 10% z 1320 to więcej niż 10% z 1200."
+      ],
+      "explanation": "Pułapka: obniżka o 10% liczy się od nowej, wyższej ceny.",
+      "points": 2
+    },
+    {
+      "id": "pm1-13",
+      "type": "word_problem",
+      "topic": "geometry",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Prostopadłościan ma krawędzie długości 3 cm, 4 cm i 5 cm.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Oblicz objętość prostopadłościanu.",
+          "answer": "60",
+          "unit": "cm³"
+        },
+        {
+          "label": "b",
+          "prompt": "Oblicz pole powierzchni całkowitej.",
+          "answer": "94",
+          "unit": "cm²"
+        }
+      ],
+      "steps": [
+        "V = 3 · 4 · 5 = 60 cm³.",
+        "Pole: 2 · (3·4 + 3·5 + 4·5) = 2 · (12 + 15 + 20) = 2 · 47 = 94 cm²."
+      ],
+      "explanation": "Prostopadłościan ma 3 pary jednakowych ścian.",
+      "points": 3
+    },
+    {
+      "id": "pm1-14",
+      "type": "word_problem",
+      "topic": "equations",
+      "difficulty": 2,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Kasia jest o 4 lata starsza od Tomka. Razem mają 30 lat.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ile lat ma Tomek?",
+          "answer": "13",
+          "unit": "lat"
+        },
+        {
+          "label": "b",
+          "prompt": "Ile lat ma Kasia?",
+          "answer": "17",
+          "unit": "lat"
+        }
+      ],
+      "steps": [
+        "Tomek: x, Kasia: x + 4.",
+        "x + x + 4 = 30, więc 2x = 26, x = 13.",
+        "Kasia ma 13 + 4 = 17 lat."
+      ],
+      "explanation": "Oznacz niewiadomą i ułóż równanie.",
+      "points": 2
+    },
+    {
+      "id": "pm1-15",
+      "type": "open",
+      "topic": "reasoning",
+      "difficulty": 3,
+      "grade": 8,
+      "semester": 2,
+      "prompt": "Uzasadnij, że suma trzech kolejnych liczb naturalnych jest podzielna przez 3.",
+      "modelAnswer": "Oznaczmy trzy kolejne liczby naturalne: n, n + 1, n + 2.\nIch suma: n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1).\nWynik jest iloczynem liczby 3 i liczby naturalnej n + 1, więc jest podzielny przez 3.",
+      "points": 2,
+      "explanation": "1 pkt – poprawne zapisanie trzech kolejnych liczb i ich sumy, 1 pkt – przekształcenie do postaci 3(n + 1) i wniosek."
+    }
+  ]
+}

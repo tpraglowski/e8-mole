@@ -1,0 +1,981 @@
+{
+  "id": "g8s1-mat-ulamki",
+  "grade": 8,
+  "semester": 1,
+  "subject": "math",
+  "order": 2,
+  "title": "Ułamki zwykłe i dziesiętne",
+  "theme": "Most Ułamków",
+  "minigame": "boss",
+  "boss": "Strażnik Mostu",
+  "topics": {
+    "fractions-basics": "Ułamki – podstawy",
+    "fractions-add": "Dodawanie i odejmowanie ułamków",
+    "fractions-mul": "Mnożenie i dzielenie ułamków",
+    "fractions-decimal": "Ułamki dziesiętne",
+    "fractions-word": "Zadania tekstowe z ułamkami"
+  },
+  "story": "Most Ułamków skrzypiał przy każdym kroku, bo brakowało w nim desek – każda deska była kawałkiem całości. Ty jednak policzyłeś wszystko co do jednej ósmej i most stanął pewnie jak skała.\n\nStrażnik Mostu ukłonił się nisko i podał Ci drugą stronę Atlasu. Widać na niej zielone wzgórza i domki, z których kominów unosi się zapach herbaty. Mieszkańcy mówią tam w innym języku – czas ruszać w drogę!",
+  "card": {
+    "name": "Most Ułamków",
+    "fact": "Starożytni Egipcjanie zapisywali prawie wszystkie ułamki jako sumy ułamków z licznikiem 1, np. 3/4 = 1/2 + 1/4.",
+    "art": "fraction-bridge"
+  },
+  "lessons": [
+    {
+      "id": "mat-frac-l1",
+      "type": "regular",
+      "title": "Ułamki od podstaw",
+      "intro": {
+        "title": "Rozszerzanie i skracanie",
+        "text": "Ułamek nie zmienia wartości, gdy licznik i mianownik pomnożymy (rozszerzanie) lub podzielimy (skracanie) przez tę samą liczbę różną od zera.\nPrzykład: 2/3 = 4/6 = 6/9, a 12/18 = 2/3.\nLiczba mieszana: 2 1/3 = (2·3 + 1)/3 = 7/3.\nOdpowiedzi wpisuj jako ułamek (np. 3/4) albo liczbę z przecinkiem (np. 0,75)."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-001",
+          "type": "single_choice",
+          "topic": "fractions-basics",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Który ułamek jest równy 2/3?",
+          "options": [
+            "4/9",
+            "6/9",
+            "3/2",
+            "5/6"
+          ],
+          "answer": 1,
+          "explanation": "2/3 = (2·3)/(3·3) = 6/9."
+        },
+        {
+          "id": "mat-frac-002",
+          "type": "type_answer",
+          "topic": "fractions-basics",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Skróć ułamek 12/18 do postaci nieskracalnej.",
+          "answer": [
+            "2/3"
+          ],
+          "explanation": "NWD(12, 18) = 6, więc 12/18 = (12:6)/(18:6) = 2/3.",
+          "numeric": false
+        },
+        {
+          "id": "mat-frac-003",
+          "type": "single_choice",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Który ułamek jest największy?",
+          "options": [
+            "3/4",
+            "2/3",
+            "5/8",
+            "7/12"
+          ],
+          "answer": 0,
+          "explanation": "Sprowadź do mianownika 24: 3/4 = 18/24, 2/3 = 16/24, 5/8 = 15/24, 7/12 = 14/24. Największy jest 3/4."
+        },
+        {
+          "id": "mat-frac-004",
+          "type": "true_false",
+          "topic": "fractions-basics",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ułamek 5/5 jest równy 1.",
+          "answer": true,
+          "explanation": "Gdy licznik jest równy mianownikowi, ułamek jest równy 1."
+        },
+        {
+          "id": "mat-frac-005",
+          "type": "type_answer",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zamień liczbę mieszaną 2 1/3 na ułamek niewłaściwy.",
+          "answer": [
+            "7/3"
+          ],
+          "explanation": "2 1/3 = (2·3 + 1)/3 = 7/3.",
+          "numeric": false
+        },
+        {
+          "id": "mat-frac-006",
+          "type": "single_choice",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ułamek 17/5 zapisany jako liczba mieszana to:",
+          "options": [
+            "3 2/5",
+            "3 1/5",
+            "2 7/5",
+            "4 3/5"
+          ],
+          "answer": 0,
+          "explanation": "17 : 5 = 3 reszty 2, więc 17/5 = 3 2/5."
+        },
+        {
+          "id": "mat-frac-007",
+          "type": "fill_gap",
+          "topic": "fractions-basics",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "3/4 = ___/20",
+          "answer": [
+            "15"
+          ],
+          "explanation": "Mianownik pomnożono przez 5 (4·5 = 20), więc licznik też: 3·5 = 15.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-008",
+          "type": "multiple_choice",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zaznacz wszystkie ułamki równe 1/2.",
+          "options": [
+            "2/4",
+            "3/5",
+            "5/10",
+            "4/9",
+            "50/100"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "Ułamek jest równy 1/2, gdy licznik to połowa mianownika: 2/4, 5/10, 50/100."
+        },
+        {
+          "id": "mat-frac-009",
+          "type": "single_choice",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Odcinek od 0 do 1 na osi liczbowej podzielono na 8 równych części. Punkt A leży na trzeciej kresce od zera. Jaką liczbę oznacza punkt A?",
+          "options": [
+            "3/8",
+            "1/3",
+            "3/5",
+            "8/3"
+          ],
+          "answer": 0,
+          "explanation": "Każda część to 1/8, trzy części to 3/8."
+        },
+        {
+          "id": "mat-frac-010",
+          "type": "match_pairs",
+          "topic": "fractions-basics",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz ułamki o tej samej wartości.",
+          "pairs": [
+            [
+              "1/2",
+              "4/8"
+            ],
+            [
+              "2/5",
+              "6/15"
+            ],
+            [
+              "3/4",
+              "9/12"
+            ],
+            [
+              "1/3",
+              "5/15"
+            ]
+          ],
+          "explanation": "Rozszerz ułamki z lewej: 1/2 = 4/8, 2/5 = 6/15, 3/4 = 9/12, 1/3 = 5/15."
+        },
+        {
+          "id": "mat-frac-011",
+          "type": "type_answer",
+          "topic": "fractions-basics",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Która liczba jest większa: 5/6 czy 7/9? Wpisz większą.",
+          "answer": [
+            "5/6"
+          ],
+          "explanation": "Wspólny mianownik 18: 5/6 = 15/18, 7/9 = 14/18. Większa jest 5/6.",
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "id": "mat-frac-l2",
+      "type": "regular",
+      "title": "Dodawanie i odejmowanie",
+      "intro": {
+        "title": "Wspólny mianownik",
+        "text": "Dodajemy i odejmujemy tylko ułamki o tym samym mianowniku. Najpierw sprowadź je do wspólnego mianownika, potem działaj na licznikach.\nPrzykład: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.\nWynik skróć, jeśli się da."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-012",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1/2 + 1/4 = ?",
+          "answer": [
+            "3/4"
+          ],
+          "explanation": "1/2 = 2/4, więc 2/4 + 1/4 = 3/4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-013",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "2/3 − 1/6 = ?",
+          "answer": [
+            "1/2"
+          ],
+          "explanation": "2/3 = 4/6, 4/6 − 1/6 = 3/6 = 1/2.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-014",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "3/5 + 2/7 = ?",
+          "answer": [
+            "31/35"
+          ],
+          "explanation": "Wspólny mianownik 35: 21/35 + 10/35 = 31/35.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-015",
+          "type": "single_choice",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ile to jest 1 1/2 + 2 2/3?",
+          "options": [
+            "4 1/6",
+            "3 3/5",
+            "4 1/3",
+            "3 1/6"
+          ],
+          "answer": 0,
+          "explanation": "Całości: 1 + 2 = 3. Ułamki: 1/2 + 2/3 = 3/6 + 4/6 = 7/6 = 1 1/6. Razem 4 1/6."
+        },
+        {
+          "id": "mat-frac-016",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "5 − 2 3/4 = ?",
+          "answer": [
+            "2 1/4"
+          ],
+          "explanation": "5 = 4 4/4, więc 4 4/4 − 2 3/4 = 2 1/4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-017",
+          "type": "true_false",
+          "topic": "fractions-add",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1/3 + 1/3 = 2/6",
+          "answer": false,
+          "explanation": "Fałsz. Mianowników nie dodajemy: 1/3 + 1/3 = 2/3."
+        },
+        {
+          "id": "mat-frac-018",
+          "type": "fill_gap",
+          "topic": "fractions-add",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "3/8 + ___ = 1",
+          "answer": [
+            "5/8"
+          ],
+          "explanation": "1 = 8/8, a 8/8 − 3/8 = 5/8.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-019",
+          "type": "single_choice",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Najmniejszy wspólny mianownik ułamków 5/6 i 3/8 to:",
+          "options": [
+            "24",
+            "48",
+            "14",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "Najmniejsza liczba podzielna przez 6 i przez 8 to 24."
+        },
+        {
+          "id": "mat-frac-020",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "7/10 − 1/4 = ?",
+          "answer": [
+            "9/20"
+          ],
+          "explanation": "Wspólny mianownik 20: 14/20 − 5/20 = 9/20.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-021",
+          "type": "type_answer",
+          "topic": "fractions-add",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "2 1/3 − 1 5/6 = ?",
+          "answer": [
+            "1/2"
+          ],
+          "explanation": "Zamień na ułamki niewłaściwe: 7/3 − 11/6 = 14/6 − 11/6 = 3/6 = 1/2.",
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "id": "mat-frac-l3",
+      "type": "regular",
+      "title": "Mnożenie i dzielenie",
+      "intro": {
+        "title": "Mnożenie i dzielenie ułamków",
+        "text": "Mnożenie: licznik razy licznik, mianownik razy mianownik: 2/3 · 3/4 = 6/12 = 1/2.\nDzielenie: mnożymy przez odwrotność: 1/2 : 1/4 = 1/2 · 4/1 = 2.\nLiczby mieszane najpierw zamień na ułamki niewłaściwe."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-022",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "2/3 · 3/4 = ?",
+          "answer": [
+            "1/2"
+          ],
+          "explanation": "(2·3)/(3·4) = 6/12 = 1/2.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-023",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1/2 : 1/4 = ?",
+          "answer": [
+            "2"
+          ],
+          "explanation": "Dzielimy przez 1/4, czyli mnożymy przez 4: 1/2 · 4 = 2.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-024",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "3 · 2/5 = ?",
+          "answer": [
+            "6/5"
+          ],
+          "explanation": "3 · 2/5 = 6/5 = 1 1/5.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-025",
+          "type": "single_choice",
+          "topic": "fractions-mul",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Odwrotność liczby 2 1/2 to:",
+          "options": [
+            "2/5",
+            "5/2",
+            "1/2",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "2 1/2 = 5/2, a odwrotność 5/2 to 2/5."
+        },
+        {
+          "id": "mat-frac-026",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1 1/2 · 2 2/3 = ?",
+          "answer": [
+            "4"
+          ],
+          "explanation": "3/2 · 8/3 = 24/6 = 4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-027",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "4/9 : 2/3 = ?",
+          "answer": [
+            "2/3"
+          ],
+          "explanation": "4/9 · 3/2 = 12/18 = 2/3.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-028",
+          "type": "true_false",
+          "topic": "fractions-mul",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Dzielenie przez 1/2 to to samo co mnożenie przez 2.",
+          "answer": true,
+          "explanation": "Odwrotnością 1/2 jest 2, więc x : 1/2 = x · 2."
+        },
+        {
+          "id": "mat-frac-029",
+          "type": "single_choice",
+          "topic": "fractions-mul",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ile to jest 3/4 z liczby 48?",
+          "options": [
+            "36",
+            "12",
+            "32",
+            "64"
+          ],
+          "answer": 0,
+          "explanation": "48 : 4 = 12, a 12 · 3 = 36."
+        },
+        {
+          "id": "mat-frac-030",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "(1/2)² = ?",
+          "answer": [
+            "1/4"
+          ],
+          "explanation": "(1/2)² = 1/2 · 1/2 = 1/4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-031",
+          "type": "type_answer",
+          "topic": "fractions-mul",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "2 1/4 : 3 = ?",
+          "answer": [
+            "3/4"
+          ],
+          "explanation": "9/4 : 3 = 9/4 · 1/3 = 9/12 = 3/4.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-032",
+          "type": "multiple_choice",
+          "topic": "fractions-mul",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Które działania mają wynik równy 1?",
+          "options": [
+            "2/3 · 3/2",
+            "1/2 : 1/2",
+            "3/4 · 4/5",
+            "5/6 : 6/5"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation": "2/3 · 3/2 = 1 i 1/2 : 1/2 = 1. Natomiast 3/4 · 4/5 = 3/5, a 5/6 : 6/5 = 25/36."
+        }
+      ]
+    },
+    {
+      "id": "mat-frac-l4",
+      "type": "regular",
+      "title": "Ułamki dziesiętne",
+      "intro": {
+        "title": "Ułamki zwykłe i dziesiętne",
+        "text": "Aby zamienić ułamek zwykły na dziesiętny, podziel licznik przez mianownik: 3/4 = 3 : 4 = 0,75.\nNiektóre ułamki mają rozwinięcie nieskończone okresowe: 1/3 = 0,333… = 0,(3).\nW Polsce część dziesiętną oddzielamy przecinkiem."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-033",
+          "type": "type_answer",
+          "topic": "fractions-decimal",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zamień 3/4 na ułamek dziesiętny.",
+          "answer": [
+            "0,75"
+          ],
+          "explanation": "3 : 4 = 0,75.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-034",
+          "type": "type_answer",
+          "topic": "fractions-decimal",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zapisz 0,4 jako ułamek zwykły nieskracalny.",
+          "answer": [
+            "2/5"
+          ],
+          "explanation": "0,4 = 4/10 = 2/5.",
+          "numeric": false
+        },
+        {
+          "id": "mat-frac-035",
+          "type": "single_choice",
+          "topic": "fractions-decimal",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Która liczba jest największa?",
+          "options": [
+            "0,7",
+            "2/3",
+            "0,65",
+            "5/8"
+          ],
+          "answer": 0,
+          "explanation": "2/3 ≈ 0,667, 5/8 = 0,625. Największa jest 0,7."
+        },
+        {
+          "id": "mat-frac-036",
+          "type": "true_false",
+          "topic": "fractions-decimal",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1/3 = 0,33",
+          "answer": false,
+          "explanation": "Fałsz. 1/3 = 0,333… = 0,(3). Liczba 0,33 jest tylko przybliżeniem."
+        },
+        {
+          "id": "mat-frac-037",
+          "type": "type_answer",
+          "topic": "fractions-decimal",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "0,25 + 1/2 = ?",
+          "answer": [
+            "0,75"
+          ],
+          "explanation": "1/2 = 0,5, a 0,25 + 0,5 = 0,75.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-038",
+          "type": "single_choice",
+          "topic": "fractions-decimal",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Rozwinięcie dziesiętne ułamka 1/6 to:",
+          "options": [
+            "0,1(6)",
+            "0,16",
+            "0,(16)",
+            "0,6"
+          ],
+          "answer": 0,
+          "explanation": "1 : 6 = 0,1666…, czyli 0,1(6) – powtarza się tylko szóstka."
+        },
+        {
+          "id": "mat-frac-039",
+          "type": "type_answer",
+          "topic": "fractions-decimal",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "1,2 · 0,5 = ?",
+          "answer": [
+            "0,6"
+          ],
+          "explanation": "1,2 · 0,5 to połowa z 1,2, czyli 0,6.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-040",
+          "type": "type_answer",
+          "topic": "fractions-decimal",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "2,4 : 0,08 = ?",
+          "answer": [
+            "30"
+          ],
+          "explanation": "Przesuń przecinki o 2 miejsca: 240 : 8 = 30.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-041",
+          "type": "match_pairs",
+          "topic": "fractions-decimal",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz ułamek zwykły z dziesiętnym.",
+          "pairs": [
+            [
+              "1/2",
+              "0,5"
+            ],
+            [
+              "1/5",
+              "0,2"
+            ],
+            [
+              "3/8",
+              "0,375"
+            ],
+            [
+              "7/4",
+              "1,75"
+            ]
+          ],
+          "explanation": "Podziel licznik przez mianownik: 1:2 = 0,5; 1:5 = 0,2; 3:8 = 0,375; 7:4 = 1,75."
+        },
+        {
+          "id": "mat-frac-042",
+          "type": "fill_gap",
+          "topic": "fractions-decimal",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "0,125 = 1/___",
+          "answer": [
+            "8"
+          ],
+          "explanation": "0,125 = 125/1000 = 1/8.",
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "id": "mat-frac-l5",
+      "type": "regular",
+      "title": "Zadania z treścią",
+      "length": 6,
+      "intro": {
+        "title": "Ułamek z liczby",
+        "text": "Aby obliczyć ułamek z liczby, pomnóż ją przez ten ułamek: 3/7 z 28 = 28 · 3/7 = 12.\nJeśli znasz część (np. 3/8 trasy = 24 km), całość obliczysz, dzieląc: 24 : 3/8 = 64 km.\nW zadaniach z częściami a), b) każda część jest sprawdzana osobno."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-043",
+          "type": "word_problem",
+          "topic": "fractions-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ola przeczytała w poniedziałek 1/4 książki, a we wtorek 1/3 książki. Książka ma 240 stron.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaką część książki przeczytała w ciągu dwóch dni?",
+              "answer": "7/12"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile stron zostało jej do przeczytania?",
+              "answer": "100",
+              "unit": "stron"
+            }
+          ],
+          "steps": [
+            "1/4 + 1/3 = 3/12 + 4/12 = 7/12 książki.",
+            "Zostało 1 − 7/12 = 5/12 książki.",
+            "5/12 z 240 = 240 : 12 · 5 = 100 stron."
+          ],
+          "explanation": "Najpierw dodaj części, potem oblicz, jaka część zostaje, i zamień ją na strony."
+        },
+        {
+          "id": "mat-frac-044",
+          "type": "word_problem",
+          "topic": "fractions-word",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Butelka zawiera 1,5 litra soku. Kuba wypił 2/5 soku.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Ile litrów soku wypił Kuba?",
+              "answer": "0,6",
+              "unit": "l"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile litrów soku zostało?",
+              "answer": "0,9",
+              "unit": "l"
+            }
+          ],
+          "steps": [
+            "2/5 z 1,5 l = 1,5 · 2/5 = 3/5 = 0,6 l.",
+            "Zostało 1,5 − 0,6 = 0,9 l."
+          ],
+          "explanation": "Ułamek z liczby obliczasz mnożeniem."
+        },
+        {
+          "id": "mat-frac-045",
+          "type": "single_choice",
+          "topic": "fractions-word",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "W klasie jest 28 uczniów, a 3/7 z nich to chłopcy. Ilu jest chłopców?",
+          "options": [
+            "12",
+            "16",
+            "21",
+            "7"
+          ],
+          "answer": 0,
+          "explanation": "28 : 7 = 4, a 4 · 3 = 12."
+        },
+        {
+          "id": "mat-frac-046",
+          "type": "type_answer",
+          "topic": "fractions-word",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ciasto pokrojono na 12 równych kawałków. Zjedzono 3/4 ciasta. Ile kawałków zostało?",
+          "answer": [
+            "3"
+          ],
+          "explanation": "3/4 z 12 = 9 kawałków zjedzono, zostały 3.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-047",
+          "type": "word_problem",
+          "topic": "fractions-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Pan Adam przejechał rowerem 3/8 trasy, czyli 24 km.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaka jest długość całej trasy?",
+              "answer": "64",
+              "unit": "km"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile kilometrów zostało do przejechania?",
+              "answer": "40",
+              "unit": "km"
+            }
+          ],
+          "steps": [
+            "3/8 trasy = 24 km, więc 1/8 trasy = 24 : 3 = 8 km.",
+            "Cała trasa = 8 · 8 = 64 km.",
+            "Zostało 64 − 24 = 40 km."
+          ],
+          "explanation": "Gdy znasz część całości, najpierw oblicz jedną „cząstkę” (1/8), potem całość."
+        },
+        {
+          "id": "mat-frac-048",
+          "type": "type_answer",
+          "topic": "fractions-word",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Liczba x to 2/3 liczby 45. Ile wynosi x?",
+          "answer": [
+            "30"
+          ],
+          "explanation": "45 : 3 = 15, a 15 · 2 = 30.",
+          "numeric": true
+        },
+        {
+          "id": "mat-frac-049",
+          "type": "true_false",
+          "topic": "fractions-word",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jeśli 1/5 kwoty to 30 zł, to cała kwota wynosi 150 zł.",
+          "answer": true,
+          "explanation": "Cała kwota to 5 piątych: 5 · 30 zł = 150 zł."
+        },
+        {
+          "id": "mat-frac-050",
+          "type": "word_problem",
+          "topic": "fractions-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Prostokąt ma długość 3 1/2 cm i szerokość 2 2/5 cm.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Oblicz pole prostokąta.",
+              "answer": "8,4",
+              "unit": "cm²"
+            },
+            {
+              "label": "b",
+              "prompt": "Oblicz obwód prostokąta.",
+              "answer": "11,8",
+              "unit": "cm"
+            }
+          ],
+          "steps": [
+            "3 1/2 = 3,5 cm, 2 2/5 = 2,4 cm.",
+            "Pole: 3,5 · 2,4 = 8,4 cm².",
+            "Obwód: 2 · (3,5 + 2,4) = 2 · 5,9 = 11,8 cm."
+          ],
+          "explanation": "Zamień liczby mieszane na dziesiętne – łatwiej liczyć."
+        }
+      ]
+    },
+    {
+      "id": "mat-frac-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne",
+      "length": 3,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Trzy zadania w stylu egzaminu ósmoklasisty: zadanie „prawda/fałsz”, zadanie zamknięte i zadanie otwarte z kilkoma częściami. Po odpowiedzi zobaczysz rozwiązanie krok po kroku."
+      },
+      "questions": [
+        {
+          "id": "mat-frac-051",
+          "type": "true_false",
+          "topic": "fractions-add",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Oceń prawdziwość podanych zdań.",
+          "statements": [
+            {
+              "text": "Wartość wyrażenia 2/3 + 1/6 jest równa 5/6.",
+              "answer": true
+            },
+            {
+              "text": "Liczba 7/8 jest większa od 0,9.",
+              "answer": false
+            }
+          ],
+          "explanation": "2/3 + 1/6 = 4/6 + 1/6 = 5/6 – prawda. 7/8 = 0,875, a to mniej niż 0,9 – fałsz.",
+          "points": 1
+        },
+        {
+          "id": "mat-frac-052",
+          "type": "single_choice",
+          "topic": "fractions-mul",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Dokończ zdanie. Wartość wyrażenia (1 1/2 − 3/4) : 3/8 jest równa",
+          "options": [
+            "2",
+            "9/32",
+            "1/2",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "1 1/2 − 3/4 = 6/4 − 3/4 = 3/4. Potem 3/4 : 3/8 = 3/4 · 8/3 = 2.",
+          "points": 1
+        },
+        {
+          "id": "mat-frac-053",
+          "type": "word_problem",
+          "topic": "fractions-word",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Rodzina Nowaków wydała 3/5 miesięcznego budżetu na rachunki i jedzenie, a 1/4 pozostałej kwoty na ubrania. Zostało im jeszcze 1260 zł.",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "Jaką część całego budżetu wydali na ubrania?",
+              "answer": "1/10"
+            },
+            {
+              "label": "b",
+              "prompt": "Ile złotych wynosił cały budżet?",
+              "answer": "4200",
+              "unit": "zł"
+            }
+          ],
+          "steps": [
+            "Po rachunkach zostało 1 − 3/5 = 2/5 budżetu.",
+            "Na ubrania: 1/4 z 2/5 = 2/20 = 1/10 budżetu.",
+            "Zostało: 2/5 − 1/10 = 4/10 − 1/10 = 3/10 budżetu.",
+            "3/10 budżetu = 1260 zł, więc 1/10 = 420 zł, a cały budżet = 4200 zł."
+          ],
+          "explanation": "Uważaj: „1/4 pozostałej kwoty” to ułamek z tego, co zostało, a nie z całości.",
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

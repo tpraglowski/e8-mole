@@ -1,0 +1,1065 @@
+{
+  "id": "g8s1-pol-narnia",
+  "grade": 8,
+  "semester": 1,
+  "subject": "polish",
+  "order": 1,
+  "title": "„Lew, czarownica i stara szafa” – lektura, narracja, bohaterowie",
+  "theme": "Szepczący Las",
+  "minigame": "catch",
+  "topics": {
+    "narnia-plot": "Fabuła lektury",
+    "narnia-characters": "Bohaterowie lektury",
+    "narration": "Narracja i narrator",
+    "literary-terms": "Pojęcia literackie",
+    "reading": "Czytanie ze zrozumieniem",
+    "writing": "Wypowiedź pisemna"
+  },
+  "story": "Szepczący Las przestał szeptać dopiero wtedy, gdy rozwiązałeś ostatnią zagadkę. Drzewa rozchyliły gałęzie i odsłoniły ścieżkę wysypaną drobnymi kamykami – każdy był podpisany innym słowem: „narrator”, „bohater”, „fabuła”.\n\nNa końcu ścieżki czekała pierwsza zagubiona strona Wielkiego Atlasu. Była na niej narysowana rzeka, a nad nią most z dziwnymi liczbami. Wygląda na to, że to Twój następny przystanek…",
+  "card": {
+    "name": "Drzewo Opowieści",
+    "fact": "C.S. Lewis napisał siedem tomów „Opowieści z Narnii”. Część o szafie ukazała się w 1950 roku.",
+    "art": "book-tree"
+  },
+  "lessons": [
+    {
+      "id": "pol-narnia-l1",
+      "type": "regular",
+      "title": "Wyprawa przez szafę",
+      "intro": {
+        "title": "Przypomnij sobie fabułę",
+        "text": "Fabuła to ciąg wydarzeń w utworze. W tej lekcji sprawdzisz, czy pamiętasz najważniejsze wydarzenia powieści C.S. Lewisa: wyjazd z Londynu, odkrycie Narnii, zdradę Edmunda, ofiarę Aslana i bitwę o Narnię."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-001",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Dlaczego rodzeństwo Pevensie trafia do domu profesora na wsi?",
+          "options": [
+            "Uciekają przed nalotami na Londyn w czasie wojny.",
+            "Spędzają tam wakacje z rodzicami.",
+            "Profesor jest ich dziadkiem.",
+            "Ich szkoła jest w remoncie."
+          ],
+          "answer": 0,
+          "explanation": "Akcja zaczyna się w czasie II wojny światowej – dzieci zostają wysłane z Londynu na wieś, bo w mieście było niebezpiecznie."
+        },
+        {
+          "id": "pol-narnia-002",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Przez jaki przedmiot dzieci przechodzą do Narnii?",
+          "options": [
+            "przez starą szafę",
+            "przez lustro",
+            "przez obraz",
+            "przez drzwi do piwnicy"
+          ],
+          "answer": 0,
+          "explanation": "Przejściem do Narnii jest stara szafa w pustym pokoju domu profesora."
+        },
+        {
+          "id": "pol-narnia-003",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Kto jako pierwszy trafia do Narnii?",
+          "options": [
+            "Łucja",
+            "Edmund",
+            "Piotr",
+            "Zuzanna"
+          ],
+          "answer": 0,
+          "explanation": "Najmłodsza Łucja chowa się w szafie podczas zabawy i jako pierwsza odkrywa Narnię."
+        },
+        {
+          "id": "pol-narnia-004",
+          "type": "true_false",
+          "topic": "narnia-plot",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "W Narnii rządzonej przez Białą Czarownicę zawsze jest zima, ale nigdy nie ma Bożego Narodzenia.",
+          "answer": true,
+          "explanation": "To prawda – to znak władzy Czarownicy. Gdy wraca Aslan, zima zaczyna topnieć."
+        },
+        {
+          "id": "pol-narnia-005",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Czym Biała Czarownica kusi Edmunda?",
+          "options": [
+            "rachatłukum",
+            "czekoladą",
+            "złotą koroną",
+            "mieczem"
+          ],
+          "answer": 0,
+          "explanation": "Czarownica częstuje Edmunda zaczarowanym rachatłukum i obiecuje mu, że zostanie księciem."
+        },
+        {
+          "id": "pol-narnia-006",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Kto ukrywa dzieci przed Czarownicą i prowadzi je w stronę Aslana?",
+          "options": [
+            "państwo Bobrowie",
+            "pan Tumnus",
+            "Święty Mikołaj",
+            "profesor Kirke"
+          ],
+          "answer": 0,
+          "explanation": "Pan i pani Bóbr goszczą dzieci w swojej tamie i prowadzą je na spotkanie z Aslanem."
+        },
+        {
+          "id": "pol-narnia-007",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Gdzie Aslan oddaje życie za Edmunda?",
+          "options": [
+            "na Kamiennym Stole",
+            "w zamku Czarownicy",
+            "przy latarni",
+            "w Ker-Paravelu"
+          ],
+          "answer": 0,
+          "explanation": "Aslan pozwala się zabić na Kamiennym Stole, by ocalić Edmunda, który według dawnego prawa należał do Czarownicy."
+        },
+        {
+          "id": "pol-narnia-008",
+          "type": "order_words",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Ułóż wydarzenia w kolejności, w jakiej następują w powieści.",
+          "answer": [
+            "Łucja odkrywa Narnię",
+            "Edmund zdradza rodzeństwo",
+            "Aslan oddaje życie",
+            "dzieci zostają królami"
+          ],
+          "explanation": "Kolejność: odkrycie Narnii → zdrada Edmunda → ofiara Aslana → koronacja w Ker-Paravelu."
+        },
+        {
+          "id": "pol-narnia-009",
+          "type": "true_false",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Po powrocie z Narnii dzieci są dorosłe, bo w Narnii minęło wiele lat.",
+          "answer": false,
+          "explanation": "Fałsz. W Narnii dorosły, ale po powrocie przez szafę znów są dziećmi, a w świecie profesora nie minęła prawie żadna chwila."
+        },
+        {
+          "id": "pol-narnia-010",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Co sprawia, że Aslan wraca do życia?",
+          "options": [
+            "dawniejsza, głębsza magia, starsza niż prawo Czarownicy",
+            "rozkaz Czarownicy",
+            "prośba Piotra",
+            "czar pana Tumnusa"
+          ],
+          "answer": 0,
+          "explanation": "Czarownica znała tylko część dawnego prawa. Głębsza magia mówi, że gdy niewinny odda życie za zdrajcę, śmierć się cofa."
+        },
+        {
+          "id": "pol-narnia-011",
+          "type": "single_choice",
+          "topic": "narnia-plot",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Co Łucja dostaje od Świętego Mikołaja?",
+          "options": [
+            "flakonik z leczniczym sokiem i sztylet",
+            "łuk i róg",
+            "miecz i tarczę",
+            "koronę"
+          ],
+          "answer": 0,
+          "explanation": "Łucja dostaje flakonik z sokiem, który leczy rany, i mały sztylet. Łuk i róg dostaje Zuzanna, a miecz i tarczę – Piotr."
+        }
+      ]
+    },
+    {
+      "id": "pol-narnia-l2",
+      "type": "regular",
+      "title": "Kto jest kim?",
+      "intro": {
+        "title": "Bohaterowie powieści",
+        "text": "Bohater to postać, która bierze udział w wydarzeniach. Zwróć uwagę, czy bohater się zmienia (bohater dynamiczny), czy przez cały czas jest taki sam (bohater statyczny)."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-012",
+          "type": "match_pairs",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz bohatera z przydomkiem, który otrzymał jako władca Narnii.",
+          "pairs": [
+            [
+              "Piotr",
+              "Wspaniały"
+            ],
+            [
+              "Zuzanna",
+              "Łagodna"
+            ],
+            [
+              "Edmund",
+              "Sprawiedliwy"
+            ],
+            [
+              "Łucja",
+              "Mężna"
+            ]
+          ],
+          "explanation": "Przydomki mówią o najważniejszych cechach: Piotr – Wspaniały, Zuzanna – Łagodna, Edmund – Sprawiedliwy, Łucja – Mężna."
+        },
+        {
+          "id": "pol-narnia-013",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Kim jest pan Tumnus?",
+          "options": [
+            "faunem",
+            "krasnoludem",
+            "centaurem",
+            "bobrem"
+          ],
+          "answer": 0,
+          "explanation": "Pan Tumnus to faun – pół człowiek, pół kozioł. To pierwsza istota, którą Łucja spotyka w Narnii."
+        },
+        {
+          "id": "pol-narnia-014",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Kim jest Aslan?",
+          "options": [
+            "lwem, prawowitym władcą Narnii",
+            "wilkiem, sługą Czarownicy",
+            "synem profesora",
+            "krasnoludem"
+          ],
+          "answer": 0,
+          "explanation": "Aslan to wielki lew, prawdziwy król Narnii. Jego powrót kończy wieczną zimę."
+        },
+        {
+          "id": "pol-narnia-015",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Który bohater zmienia się najbardziej w trakcie powieści?",
+          "options": [
+            "Edmund",
+            "Piotr",
+            "pan Bóbr",
+            "profesor Kirke"
+          ],
+          "answer": 0,
+          "explanation": "Edmund z samolubnego zdrajcy staje się odważnym i sprawiedliwym królem – to bohater dynamiczny."
+        },
+        {
+          "id": "pol-narnia-016",
+          "type": "true_false",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Pan Tumnus miał oddać Łucję Czarownicy, ale zmienił zdanie.",
+          "answer": true,
+          "explanation": "Prawda. Tumnus przyznaje się Łucji do planu i pozwala jej uciec, za co później zostaje ukarany przez Czarownicę."
+        },
+        {
+          "id": "pol-narnia-017",
+          "type": "multiple_choice",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zaznacz cechy, które pasują do Łucji.",
+          "options": [
+            "prawdomówna",
+            "odważna",
+            "zdradliwa",
+            "wrażliwa",
+            "chciwa"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Łucja mówi prawdę nawet wtedy, gdy nikt jej nie wierzy, jest odważna i wrażliwa na krzywdę innych."
+        },
+        {
+          "id": "pol-narnia-018",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Dlaczego rodzeństwo na początku nie wierzy Łucji?",
+          "options": [
+            "Gdy sprawdzają szafę, jest w niej tylko tylna ścianka.",
+            "Łucja często kłamie.",
+            "Profesor mówi, że Łucja zmyśla.",
+            "Zuzanna była już w Narnii i wie, że to nieprawda."
+          ],
+          "answer": 0,
+          "explanation": "Kiedy dzieci zaglądają do szafy, przejście nie działa – widzą tylko drewnianą ściankę."
+        },
+        {
+          "id": "pol-narnia-019",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jaką rolę pełni w powieści Biała Czarownica?",
+          "options": [
+            "Jest główną przeciwniczką bohaterów.",
+            "Jest narratorką.",
+            "Pomaga dzieciom wrócić do domu.",
+            "Jest przyjaciółką Aslana."
+          ],
+          "answer": 0,
+          "explanation": "Biała Czarownica to antagonistka – postać, która przeciwstawia się bohaterom."
+        },
+        {
+          "id": "pol-narnia-020",
+          "type": "type_answer",
+          "topic": "narnia-characters",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jak ma na imię najstarszy z rodzeństwa Pevensie?",
+          "answer": [
+            "Piotr"
+          ],
+          "explanation": "Najstarszy jest Piotr, potem Zuzanna, Edmund i najmłodsza Łucja."
+        },
+        {
+          "id": "pol-narnia-021",
+          "type": "true_false",
+          "topic": "narnia-characters",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Profesor Kirke radzi starszemu rodzeństwu, by poważnie rozważyło, że Łucja mówi prawdę.",
+          "answer": true,
+          "explanation": "Prawda. Profesor zauważa, że Łucja nie kłamie, a skoro nie jest też szalona, to logicznie rzecz biorąc – może mówić prawdę."
+        },
+        {
+          "id": "pol-narnia-022",
+          "type": "single_choice",
+          "topic": "narnia-characters",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Co Edmund przeżywa u Czarownicy po swojej zdradzie?",
+          "options": [
+            "Jest źle traktowany i zaczyna rozumieć swój błąd.",
+            "Zostaje księciem Narnii.",
+            "Dostaje skrzynię słodyczy.",
+            "Wraca do domu przez szafę."
+          ],
+          "answer": 0,
+          "explanation": "Czarownica nie dotrzymuje obietnic. Edmund jest głodny, zmarznięty i poniżany – wtedy zaczyna żałować."
+        }
+      ]
+    },
+    {
+      "id": "pol-narnia-l3",
+      "type": "regular",
+      "title": "Kto opowiada?",
+      "intro": {
+        "title": "Narrator i narracja",
+        "text": "Narrator to ten, kto opowiada historię – nie musi być autorem!\n• Narracja pierwszoosobowa: „poszłam”, „zobaczyłem” – narrator jest bohaterem.\n• Narracja trzecioosobowa: „poszła”, „zobaczył” – narrator opowiada o innych.\nNarrator wszechwiedzący zna myśli i uczucia wielu bohaterów."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-023",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Narrator to:",
+          "options": [
+            "osoba, która opowiada historię w utworze",
+            "zawsze autor książki",
+            "główny bohater",
+            "osoba czytająca książkę"
+          ],
+          "answer": 0,
+          "explanation": "Narrator to „głos”, który opowiada. Autor go wymyśla, ale to nie to samo."
+        },
+        {
+          "id": "pol-narnia-024",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "W powieści „Lew, czarownica i stara szafa” narracja jest prowadzona głównie:",
+          "options": [
+            "w trzeciej osobie",
+            "w pierwszej osobie",
+            "w drugiej osobie",
+            "wyłącznie w dialogach"
+          ],
+          "answer": 0,
+          "explanation": "Narrator opowiada o dzieciach z zewnątrz: „Łucja weszła”, „Edmund powiedział”."
+        },
+        {
+          "id": "pol-narnia-025",
+          "type": "true_false",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Narrator tej powieści czasem zwraca się bezpośrednio do czytelnika.",
+          "answer": true,
+          "explanation": "Prawda – narrator wtrąca uwagi skierowane do czytelnika, np. radzi, by nigdy nie zamykać się w szafie."
+        },
+        {
+          "id": "pol-narnia-026",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Fragment: „Weszłam do pokoju i od razu poczułam zapach lawendy”. Jaka to narracja?",
+          "options": [
+            "pierwszoosobowa",
+            "trzecioosobowa",
+            "wszechwiedząca",
+            "dialogowa"
+          ],
+          "answer": 0,
+          "explanation": "Czasowniki „weszłam”, „poczułam” są w 1. osobie – narrator jest bohaterem."
+        },
+        {
+          "id": "pol-narnia-027",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Narrator wszechwiedzący:",
+          "options": [
+            "zna myśli i uczucia wielu bohaterów",
+            "wie tylko to, co widzi jeden bohater",
+            "jest zawsze postacią z książki",
+            "nie opisuje wydarzeń"
+          ],
+          "answer": 0,
+          "explanation": "Wszechwiedzący narrator „widzi wszystko” – także to, co bohaterowie myślą i czują."
+        },
+        {
+          "id": "pol-narnia-028",
+          "type": "match_pairs",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz rodzaj narracji z przykładem.",
+          "pairs": [
+            [
+              "narracja pierwszoosobowa",
+              "Biegłem, ile sił w nogach."
+            ],
+            [
+              "narracja trzecioosobowa",
+              "Biegł, ile sił w nogach."
+            ],
+            [
+              "zwrot do czytelnika",
+              "Pewnie się domyślasz, co było dalej."
+            ]
+          ],
+          "explanation": "Forma czasownika zdradza osobę: „biegłem” – ja, „biegł” – on. Zwrot do czytelnika to bezpośrednie „ty”."
+        },
+        {
+          "id": "pol-narnia-029",
+          "type": "fill_gap",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Gdy narrator jest jednym z bohaterów, mówimy o narracji ___, a gdy opowiada o innych z boku – o narracji ___.",
+          "answer": [
+            "pierwszoosobowej",
+            "trzecioosobowej"
+          ],
+          "explanation": "Narrator-bohater mówi „ja” (1. osoba). Narrator z zewnątrz mówi „on, ona” (3. osoba).",
+          "gaps": [
+            [
+              "pierwszoosobowej",
+              "trzecioosobowej"
+            ],
+            [
+              "trzecioosobowej",
+              "pierwszoosobowej"
+            ]
+          ],
+          "instruction": "Wybierz właściwe słowa."
+        },
+        {
+          "id": "pol-narnia-030",
+          "type": "true_false",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Autor i narrator to zawsze ta sama osoba.",
+          "answer": false,
+          "explanation": "Fałsz. Autor to prawdziwy człowiek, który napisał książkę. Narrator to wymyślony przez niego głos opowiadający historię."
+        },
+        {
+          "id": "pol-narnia-031",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zamień na narrację trzecioosobową: „Otworzyłam szafę”.",
+          "options": [
+            "Otworzyła szafę.",
+            "Otworzyłam szafę.",
+            "Otwórz szafę.",
+            "Otworzyliśmy szafę."
+          ],
+          "answer": 0,
+          "explanation": "W narracji trzecioosobowej mówimy o kimś: „ona otworzyła”."
+        },
+        {
+          "id": "pol-narnia-032",
+          "type": "single_choice",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Który element NIE należy do świata przedstawionego?",
+          "options": [
+            "okładka książki",
+            "bohaterowie",
+            "miejsce akcji",
+            "wydarzenia"
+          ],
+          "answer": 0,
+          "explanation": "Świat przedstawiony to to, co dzieje się „w środku” utworu: bohaterowie, czas, miejsce, wydarzenia. Okładka to część książki jako przedmiotu."
+        },
+        {
+          "id": "pol-narnia-033",
+          "type": "type_answer",
+          "topic": "narration",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jak nazywamy narratora, który wie wszystko o bohaterach i wydarzeniach? Wpisz brakujące słowo: narrator …",
+          "answer": [
+            "wszechwiedzący"
+          ],
+          "explanation": "To narrator wszechwiedzący – zna przeszłość, przyszłość i myśli bohaterów."
+        }
+      ]
+    },
+    {
+      "id": "pol-narnia-l4",
+      "type": "regular",
+      "title": "Słownik czytelnika",
+      "intro": {
+        "title": "Pojęcia, które warto znać",
+        "text": "Na egzaminie przydają się nazwy: epika, powieść, fabuła, wątek, punkt kulminacyjny, motyw, bohater dynamiczny. Fantasy to odmiana fantastyki: wymyślony świat z własnymi prawami, istoty fantastyczne i często walka dobra ze złem."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-034",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "„Lew, czarownica i stara szafa” to przede wszystkim:",
+          "options": [
+            "powieść fantasy",
+            "wiersz",
+            "komedia",
+            "reportaż"
+          ],
+          "answer": 0,
+          "explanation": "To powieść (długi utwór epicki) z gatunku fantasy."
+        },
+        {
+          "id": "pol-narnia-035",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Do jakiego rodzaju literackiego należy powieść?",
+          "options": [
+            "epiki",
+            "liryki",
+            "dramatu",
+            "publicystyki"
+          ],
+          "answer": 0,
+          "explanation": "Powieść ma narratora i fabułę, więc należy do epiki."
+        },
+        {
+          "id": "pol-narnia-036",
+          "type": "match_pairs",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Połącz pojęcia z wyjaśnieniami.",
+          "pairs": [
+            [
+              "fabuła",
+              "ciąg wydarzeń w utworze"
+            ],
+            [
+              "wątek",
+              "jedna z linii wydarzeń"
+            ],
+            [
+              "punkt kulminacyjny",
+              "moment największego napięcia"
+            ],
+            [
+              "epilog",
+              "zakończenie po głównej akcji"
+            ]
+          ],
+          "explanation": "Fabuła składa się z wątków; najwyższe napięcie to punkt kulminacyjny; epilog domyka historię."
+        },
+        {
+          "id": "pol-narnia-037",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Które wydarzenie można uznać za punkt kulminacyjny powieści?",
+          "options": [
+            "bitwę z armią Czarownicy po powrocie Aslana",
+            "przyjazd dzieci do profesora",
+            "herbatę u pana Tumnusa",
+            "zabawę w chowanego"
+          ],
+          "answer": 0,
+          "explanation": "Napięcie rośnie od zdrady Edmunda przez śmierć Aslana aż do wielkiej bitwy – to szczyt akcji."
+        },
+        {
+          "id": "pol-narnia-038",
+          "type": "true_false",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "W powieści występuje motyw walki dobra ze złem.",
+          "answer": true,
+          "explanation": "Prawda – Aslan i dzieci walczą z Białą Czarownicą."
+        },
+        {
+          "id": "pol-narnia-039",
+          "type": "multiple_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Zaznacz cechy powieści fantasy.",
+          "options": [
+            "wymyślony świat z własnymi prawami",
+            "istoty fantastyczne",
+            "wszystko dzieje się zgodnie z prawami fizyki",
+            "często walka dobra ze złem"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "W fantasy obowiązują prawa wymyślonego świata (np. magia), a nie tylko prawa fizyki."
+        },
+        {
+          "id": "pol-narnia-040",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Bohater dynamiczny to taki, który:",
+          "options": [
+            "zmienia się pod wpływem wydarzeń",
+            "dużo biega",
+            "przez cały czas jest taki sam",
+            "pojawia się tylko raz"
+          ],
+          "answer": 0,
+          "explanation": "„Dynamiczny” znaczy „zmieniający się”. Przykład: Edmund."
+        },
+        {
+          "id": "pol-narnia-041",
+          "type": "flashcard",
+          "topic": "literary-terms",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "alegoria",
+          "back": "obraz, który oprócz dosłownego ma drugie, ukryte znaczenie",
+          "explanation": "Alegoria to np. postać lub zdarzenie, które coś symbolizuje."
+        },
+        {
+          "id": "pol-narnia-042",
+          "type": "flashcard",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "motyw",
+          "back": "powtarzający się w literaturze element: postać, sytuacja lub przedmiot (np. motyw podróży)",
+          "explanation": "Motyw to „cegiełka”, którą spotykamy w wielu utworach – np. podróż, przemiana, ofiara."
+        },
+        {
+          "id": "pol-narnia-043",
+          "type": "type_answer",
+          "topic": "literary-terms",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Jak nazywamy rozmowę bohaterów w utworze? (jedno słowo)",
+          "answer": [
+            "dialog"
+          ],
+          "explanation": "Rozmowa dwóch lub więcej postaci to dialog."
+        },
+        {
+          "id": "pol-narnia-044",
+          "type": "single_choice",
+          "topic": "literary-terms",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Który przykład to epitet?",
+          "options": [
+            "mroźna zima",
+            "biegł szybko",
+            "w szafie",
+            "zima nadeszła"
+          ],
+          "answer": 0,
+          "explanation": "Epitet to określenie rzeczownika, najczęściej przymiotnik: „mroźna” zima."
+        }
+      ]
+    },
+    {
+      "id": "pol-narnia-l5",
+      "type": "regular",
+      "title": "Czytamy fragment",
+      "length": 5,
+      "intro": {
+        "title": "Czytanie ze zrozumieniem",
+        "text": "Najpierw przeczytaj cały tekst. Potem czytaj pytania i wracaj do tekstu, szukając w nim dowodów. Tekst cały czas jest widoczny obok pytań."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-045",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Przeczytaj tekst i odpowiedz na pytania.",
+          "textTitle": "Drzwi na strychu",
+          "text": "Strych w domu babci pachniał kurzem i starymi jabłkami. Zosia weszła tam tylko po to, by znaleźć sanki, ale zatrzymała się przy małych, okrągłych drzwiach, których wcześniej nie widziała. Były pomalowane na kolor mchu, a zamiast klamki miały mosiężny guzik w kształcie żołędzia.\n\n– To pewnie schowek – mruknęła do siebie, choć serce biło jej coraz szybciej.\n\nNacisnęła guzik. Drzwi uchyliły się bez skrzypnięcia, a ze środka powiał ciepły wiatr, w którym czuć było zapach świeżo skoszonej trawy. A przecież za oknem leżał śnieg po kolana!\n\nZosia obejrzała się na schody. Mogła zawołać babcię. Mogła też tylko zajrzeć – na chwilę, na jedną malutką chwilę.",
+          "questions": [
+            {
+              "id": "pol-narnia-045a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Po co Zosia weszła na strych?",
+              "options": [
+                "żeby znaleźć sanki",
+                "żeby schować się przed babcią",
+                "żeby otworzyć tajemnicze drzwi",
+                "żeby zjeść jabłka"
+              ],
+              "answer": 0,
+              "explanation": "W tekście: „weszła tam tylko po to, by znaleźć sanki”."
+            },
+            {
+              "id": "pol-narnia-045b",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Oceń, czy zdania są zgodne z tekstem.",
+              "statements": [
+                {
+                  "text": "Drzwi skrzypiały przy otwieraniu.",
+                  "answer": false
+                },
+                {
+                  "text": "Za oknem była zima.",
+                  "answer": true
+                }
+              ],
+              "explanation": "Drzwi otworzyły się „bez skrzypnięcia”, a za oknem leżał „śnieg po kolana”."
+            },
+            {
+              "id": "pol-narnia-045c",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Jaki nastrój ma ostatni akapit?",
+              "options": [
+                "napięcia i wahania",
+                "smutku i żalu",
+                "złości",
+                "nudy"
+              ],
+              "answer": 0,
+              "explanation": "Zosia waha się: zawołać babcię czy zajrzeć? To buduje napięcie."
+            },
+            {
+              "id": "pol-narnia-045d",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Jaka to narracja?",
+              "options": [
+                "trzecioosobowa",
+                "pierwszoosobowa",
+                "drugoosobowa",
+                "nie ma narratora"
+              ],
+              "answer": 0,
+              "explanation": "„Zosia weszła”, „nacisnęła” – narrator opowiada o bohaterce w 3. osobie."
+            }
+          ],
+          "explanation": "Odpowiedzi znajdziesz bezpośrednio w tekście – warto wracać do konkretnych zdań.",
+          "points": 4
+        },
+        {
+          "id": "pol-narnia-046",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 1,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Co oznacza wyrażenie „serce biło jej coraz szybciej”?",
+          "options": [
+            "była podekscytowana lub zdenerwowana",
+            "była chora",
+            "biegła po schodach",
+            "było jej zimno"
+          ],
+          "answer": 0,
+          "explanation": "To sposób pokazania emocji bohaterki bez nazywania ich wprost."
+        },
+        {
+          "id": "pol-narnia-047",
+          "type": "fill_gap",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Drzwi były pomalowane na kolor ___, a guzik miał kształt ___.",
+          "answer": [
+            "mchu",
+            "żołędzia"
+          ],
+          "explanation": "W tekście: „pomalowane na kolor mchu”, „guzik w kształcie żołędzia”.",
+          "instruction": "Uzupełnij zdanie słowami z tekstu „Drzwi na strychu”."
+        },
+        {
+          "id": "pol-narnia-048",
+          "type": "true_false",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Tekst „Drzwi na strychu” można uznać za początek opowieści fantastycznej, bo dzieje się w nim coś niezwykłego.",
+          "answer": true,
+          "explanation": "Ciepły, letni wiatr zza drzwi w środku zimy to element fantastyczny."
+        },
+        {
+          "id": "pol-narnia-049",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Które zdanie najlepiej streszcza tekst „Drzwi na strychu”?",
+          "options": [
+            "Na strychu Zosia odkrywa tajemnicze drzwi i waha się, czy przez nie przejść.",
+            "Zosia szuka sanek i jedzie z babcią na sanki.",
+            "Babcia pokazuje Zosi ukryty schowek.",
+            "Zosia boi się strychu i ucieka."
+          ],
+          "answer": 0,
+          "explanation": "Streszczenie podaje najważniejsze: odkrycie drzwi i wahanie bohaterki."
+        },
+        {
+          "id": "pol-narnia-050",
+          "type": "single_choice",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Czym tekst „Drzwi na strychu” przypomina początek powieści o Narnii?",
+          "options": [
+            "Zwykły przedmiot w domu prowadzi do innego świata.",
+            "Bohaterka spotyka lwa.",
+            "Akcja dzieje się podczas wojny.",
+            "Bohaterów jest czworo."
+          ],
+          "answer": 0,
+          "explanation": "W obu tekstach codzienny przedmiot (szafa, drzwi na strychu) staje się przejściem do niezwykłego świata – to częsty motyw w fantasy."
+        }
+      ]
+    },
+    {
+      "id": "pol-narnia-l6",
+      "type": "exam",
+      "title": "Zadania egzaminacyjne",
+      "length": 2,
+      "intro": {
+        "title": "Jak na egzaminie",
+        "text": "Dwa zadania w stylu egzaminu ósmoklasisty: czytanie tekstu nieliterackiego i krótka wypowiedź pisemna. Przy zadaniu otwartym porównaj swoją odpowiedź ze wzorem i uczciwie przyznaj sobie punkty."
+      },
+      "questions": [
+        {
+          "id": "pol-narnia-051",
+          "type": "reading",
+          "topic": "reading",
+          "difficulty": 2,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Przeczytaj tekst i wykonaj zadania.",
+          "textTitle": "Dlaczego lubimy światy fantasy?",
+          "text": "Krainy, do których prowadzą szafy, lustra czy zaczarowane pociągi, od dawna przyciągają czytelników. Psychologowie tłumaczą, że wyprawa do wymyślonego świata pozwala bezpiecznie przeżyć strach, odwagę i przyjaźń. Bohater, który trafia do obcej krainy, zwykle musi nauczyć się nowych zasad – podobnie jak my, gdy idziemy do nowej szkoły.\n\nDlatego fantastyka nie jest ucieczką od życia, ale raczej treningiem przed nim. Ważne jest też to, że w takich opowieściach dobro często wygrywa dzięki zwykłym cechom: lojalności, uczciwości i umiejętności przyznania się do błędu.",
+          "questions": [
+            {
+              "id": "pol-narnia-051a",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Główna myśl tekstu to:",
+              "options": [
+                "Światy fantasy pomagają przygotować się do prawdziwego życia.",
+                "Fantastyka to ucieczka od problemów.",
+                "Psychologowie nie lubią książek fantasy.",
+                "krain fantasy prowadzą tylko szafy."
+              ],
+              "answer": 0,
+              "explanation": "Kluczowe zdanie: „fantastyka nie jest ucieczką od życia, ale raczej treningiem przed nim”."
+            },
+            {
+              "id": "pol-narnia-051b",
+              "type": "true_false",
+              "topic": "reading",
+              "difficulty": 2,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Oceń prawdziwość zdań.",
+              "statements": [
+                {
+                  "text": "Autor porównuje trafienie do obcej krainy z pójściem do nowej szkoły.",
+                  "answer": true
+                },
+                {
+                  "text": "Według tekstu dobro wygrywa dzięki magicznym mocom.",
+                  "answer": false
+                }
+              ],
+              "explanation": "Tekst mówi o „zwykłych cechach”: lojalności, uczciwości, przyznaniu się do błędu – nie o magii."
+            },
+            {
+              "id": "pol-narnia-051c",
+              "type": "single_choice",
+              "topic": "reading",
+              "difficulty": 1,
+              "grade": 8,
+              "semester": 1,
+              "prompt": "Które cechy tekst wskazuje jako ważne?",
+              "options": [
+                "lojalność i uczciwość",
+                "siłę i spryt",
+                "bogactwo",
+                "magiczne przedmioty"
+              ],
+              "answer": 0,
+              "explanation": "W ostatnim zdaniu wymieniono lojalność, uczciwość i umiejętność przyznania się do błędu."
+            }
+          ],
+          "explanation": "W zadaniach do tekstu szukaj zdań-kluczy i porównuj je z odpowiedziami.",
+          "points": 4
+        },
+        {
+          "id": "pol-narnia-052",
+          "type": "open",
+          "topic": "writing",
+          "difficulty": 3,
+          "grade": 8,
+          "semester": 1,
+          "prompt": "Edmund na początku powieści zdradza rodzeństwo, a pod koniec walczy u boku Aslana. Napisz 3–4 zdania: jak zmienia się Edmund i dlaczego nazywamy go bohaterem dynamicznym? Podaj jeden przykład z lektury.",
+          "modelAnswer": "Edmund jest bohaterem dynamicznym, ponieważ jego postawa zmienia się pod wpływem wydarzeń. Na początku jest złośliwy wobec Łucji i dla rachatłukum oraz obietnicy władzy zdradza rodzeństwo Białej Czarownicy. U Czarownicy przekonuje się, że został oszukany i jest źle traktowany, a Aslan oddaje za niego życie. Pod koniec Edmund odważnie walczy w bitwie – niszczy różdżkę Czarownicy – i zostaje królem Edmundem Sprawiedliwym.",
+          "points": 3,
+          "explanation": "Punktacja: 1 pkt – nazwanie zmiany (od zdrajcy do odważnego, sprawiedliwego bohatera), 1 pkt – wyjaśnienie pojęcia „bohater dynamiczny”, 1 pkt – trafny przykład z lektury."
+        }
+      ]
+    }
+  ]
+}
