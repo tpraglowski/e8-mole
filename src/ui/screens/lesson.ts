@@ -19,7 +19,7 @@ import {
 import { comboKey, comboOf, type ActiveLesson, type SaveState } from '../../state/state';
 import { save, state } from '../../state/store';
 import type { Difficulty, Question, Section, Subject } from '../../types';
-import { h, today } from '../../util';
+import { h, SUBJECT_NAMES, today } from '../../util';
 import { confirmDialog, dialog, go, register } from '../app';
 import { renderExercise, type ExerciseView } from '../exercises';
 import { icon } from '../icons';
@@ -32,6 +32,7 @@ export interface LessonParams {
   sectionId?: string;
   lessonId?: string;
   then?: LessonParams;   // co uruchomić po tej lekcji (np. lekcja po powtórce)
+  subject?: Subject;     // powtórka tylko z tego przedmiotu (powtórka przed lekcją)
 }
 
 /** Dane do ekranu podsumowania. */
@@ -68,8 +69,9 @@ export function reviewFilter(s: SaveState): (id: string) => boolean {
   };
 }
 
-export function dueIds(s: SaveState, max = 8): string[] {
-  return pickDue(s.history, today(), reviewFilter(s), max);
+export function dueIds(s: SaveState, max = 8, subject?: Subject): string[] {
+  const allowed = reviewFilter(s);
+  return pickDue(s.history, today(), (id) => allowed(id) && (!subject || questionById(id)?.subject === subject), max);
 }
 
 export function mistakeIds(s: SaveState, max = 10): string[] {
@@ -89,18 +91,21 @@ const QUICK_TYPES = new Set(['single_choice', 'multiple_choice', 'true_false', '
  * ukończonych lekcji bieżącego i wcześniejszych semestrów (nie z lekcji,
  * których uczeń jeszcze nie zrobił). Pomijamy pytania widziane dzisiaj.
  */
-export function recapCandidates(s: SaveState): RecapCandidate[] {
+export function recapCandidates(s: SaveState, subject?: Subject): RecapCandidate[] {
   const allowed = reviewFilter(s);
   const d = today();
   return allQuestionRefs()
-    .filter((r) => QUICK_TYPES.has(r.q.type) && allowed(r.q.id) && s.history[r.q.id]?.lastSeen !== d)
+    .filter((r) => (!subject || r.subject === subject) && QUICK_TYPES.has(r.q.type) && allowed(r.q.id) && s.history[r.q.id]?.lastSeen !== d)
     .filter((r) => r.review || comboOf(s, `${r.grade}-${r.semester}`).completedLessons.includes(r.lessonId))
     .map((r) => ({ id: r.q.id, source: r.review ? String(r.grade) : `${r.grade}-${r.semester}` }));
 }
 
-/** Pytania powtórki: najpierw zaległe, potem mieszanka z wcześniejszych klas i semestrów. */
-export function recapIds(s: SaveState, max = 8): string[] {
-  return buildRecap(dueIds(s, max), recapCandidates(s), max);
+/**
+ * Pytania powtórki: najpierw zaległe, potem mieszanka z wcześniejszych klas i semestrów.
+ * subject – powtórka przed lekcją bierze tylko przedmiot tej lekcji (polski przed polskim).
+ */
+export function recapIds(s: SaveState, max = 8, subject?: Subject): string[] {
+  return buildRecap(dueIds(s, max, subject), recapCandidates(s, subject), max);
 }
 
 /** Pytanie dnia: najpierw zaległe, potem najsłabiej opanowane, a na start – z powtórek. */
@@ -117,9 +122,9 @@ export function dailyQuestionId(s: SaveState): string | null {
   return pool[n % pool.length].id;
 }
 
-/** Powtórka na start każdej sesji nauki (jeśli jest z czego ją ułożyć). */
-export function needsRecap(s: SaveState): boolean {
-  return !sessionStorage.getItem(SESSION_RECAP) && recapIds(s).length >= 5;
+/** Powtórka na start każdej sesji nauki – z przedmiotu lekcji (jeśli jest z czego ją ułożyć). */
+export function needsRecap(s: SaveState, subject?: Subject): boolean {
+  return !sessionStorage.getItem(SESSION_RECAP) && recapIds(s, 8, subject).length >= 5;
 }
 
 function difficulties(ids: string[], local?: Map<string, Question>): Record<string, Difficulty> {
@@ -140,7 +145,7 @@ function buildLesson(s: SaveState, p: LessonParams): ActiveLesson | null {
     ids = lesson.questions.map((q) => q.id);
     target = lesson.length ?? (lesson.type === 'exam' ? ids.length : 8);
   } else if (p.kind === 'recap') {
-    ids = recapIds(s, 8); target = ids.length;
+    ids = recapIds(s, 8, p.subject); target = ids.length;
   } else if (p.kind === 'mistakes') {
     ids = mistakeIds(s, 10); target = ids.length;
   } else if (p.kind === 'daily') {
@@ -153,11 +158,12 @@ function buildLesson(s: SaveState, p: LessonParams): ActiveLesson | null {
     sectionId: p.sectionId ?? null, lessonId: p.lessonId ?? null,
     run: startRun(ids, target, difficulties(ids)),
     xp: 0, hintsUsed: [], wrongTopics: {}, startedAt: Date.now(),
+    subject: p.subject,
   };
 }
 
 function lessonTitle(a: ActiveLesson): string {
-  if (a.kind === 'recap') return 'Powtórka';
+  if (a.kind === 'recap') return a.subject ? `Powtórka przed lekcją: ${SUBJECT_NAMES[a.subject]}` : 'Powtórka';
   if (a.kind === 'mistakes') return 'Tryb błędów';
   if (a.kind === 'daily') return 'Wyzwanie dnia';
   const sec = sectionById(a.sectionId!);
@@ -165,6 +171,7 @@ function lessonTitle(a: ActiveLesson): string {
 }
 
 function subjectOf(a: ActiveLesson): Subject | 'mixed' {
+  if (a.subject) return a.subject;
   if (a.sectionId) return sectionById(a.sectionId)?.subject ?? 'mixed';
   return 'mixed';
 }
@@ -176,7 +183,10 @@ register('lesson', (root, params: LessonParams & { resume?: boolean }) => {
   let a = s.activeLesson;
 
   // Wznowienie przerwanej lekcji albo start nowej.
-  const sameLesson = a && (params.resume || (a.kind === params.kind && a.lessonId === (params.lessonId ?? null)));
+  // Sprawdzamy, czy zapisana lekcja to NA PEWNO ta, którą kliknięto (ta sama lekcja,
+  // a przy powtórce – ten sam przedmiot). Inaczej zaczynamy właściwą od nowa.
+  const sameLesson = a && (params.resume || (a.kind === params.kind && a.lessonId === (params.lessonId ?? null)
+    && (a.kind !== 'recap' || (a.subject ?? null) === (params.subject ?? null))));
   if (!a || !sameLesson) {
     a = buildLesson(s, params);
     if (!a) {
@@ -239,6 +249,28 @@ register('lesson', (root, params: LessonParams & { resume?: boolean }) => {
       h('p', { class: 'pre' }, lesson!.intro!.text)));
     footer.replaceChildren(h('button', { type: 'button', class: 'btn primary wide', onclick: () => showQuestion() }, 'Zaczynamy'));
     (footer.firstElementChild as HTMLElement).focus();
+  };
+
+  // --- karta przed powtórką na start sesji (z możliwością pominięcia) ---
+  const showRecapIntro = () => {
+    phase = 'intro';
+    const nextLesson = params.then?.sectionId ? sectionById(params.then.sectionId)?.lessons.find((l) => l.id === params.then!.lessonId) : undefined;
+    const n = active.run.target;
+    body.replaceChildren(h('div', { class: 'intro-card' },
+      h('p', { class: 'eyebrow' }, active.subject ? `Powtórka · ${SUBJECT_NAMES[active.subject]}` : 'Powtórka'),
+      h('h2', null, 'Najpierw krótka powtórka'),
+      h('p', { class: 'pre' }, (nextLesson ? `Zanim zaczniesz lekcję „${nextLesson.title}”, ` : '') +
+        `powtórzmy ${n} ${n === 1 ? 'pytanie' : n < 5 ? 'pytania' : 'pytań'}` +
+        (active.subject ? ` z przedmiotu: ${SUBJECT_NAMES[active.subject].toLowerCase()}` : '') +
+        ' – z wcześniejszych lekcji i z klas 4–6. To pomaga nie zapominać.')));
+    footer.replaceChildren(
+      ...(params.then ? [h('button', { type: 'button', class: 'btn soft', onclick: () => {
+        s.activeLesson = null;
+        save();
+        go('lesson', params.then);
+      } }, 'Pomiń powtórkę')] : []),
+      h('button', { type: 'button', class: 'btn primary wide', onclick: () => showQuestion() }, 'Zaczynamy'));
+    (footer.lastElementChild as HTMLElement).focus();
   };
 
   // --- pytanie ---
@@ -397,7 +429,8 @@ register('lesson', (root, params: LessonParams & { resume?: boolean }) => {
 
   // Start: karta wprowadzająca tylko przy świeżej lekcji z intro.
   const fresh = Object.keys(active.run.firstTry).length === 0 && !active.run.currentIsRetry;
-  if (fresh && lesson?.intro) showIntro();
+  if (fresh && active.kind === 'recap') showRecapIntro();
+  else if (fresh && lesson?.intro) showIntro();
   else showQuestion();
 
   return () => {
@@ -431,8 +464,10 @@ export async function startLesson(p: LessonParams) {
       if (want !== 0) return; // zamknięte okienko – zostajemy na mapie (zapytamy przez przycisk „Ściąga”)
     }
   }
-  if ((p.kind === 'regular' || p.kind === 'exam') && needsRecap(s)) {
-    go('lesson', { kind: 'recap', then: p });
+  // Powtórka na start sesji – tylko z przedmiotu klikniętej lekcji, żeby
+  // po wybraniu polskiego nie pojawiała się nagle matematyka.
+  if ((p.kind === 'regular' || p.kind === 'exam') && sec && needsRecap(s, sec.subject)) {
+    go('lesson', { kind: 'recap', subject: sec.subject, then: p });
     return;
   }
   go('lesson', p);

@@ -50,6 +50,7 @@ export interface ActiveLesson {
   wrongTopics: Record<string, number>;
   startedAt: number;
   bestStreak?: number; // najdłuższa seria idealnych odpowiedzi w tej lekcji
+  subject?: Subject;   // powtórka przed lekcją: z jakiego przedmiotu
 }
 
 export interface LessonLogEntry {
